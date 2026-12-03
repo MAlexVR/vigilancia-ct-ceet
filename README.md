@@ -1,5 +1,15 @@
 # Vigilancia Científico-Tecnológica CEET (`vigilancia-ct-ceet`)
 
+![Versión](https://img.shields.io/badge/versión-2.0.0-39A900?style=flat-square)
+![SENA CEET](https://img.shields.io/badge/SENA-CEET-00324D?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38BDF8?style=flat-square&logo=tailwindcss)
+![Vitest](https://img.shields.io/badge/Vitest-5-6E9F18?style=flat-square&logo=vitest)
+[![CI](https://github.com/MAlexVR/vigilancia-ct-ceet/actions/workflows/ci.yml/badge.svg)](https://github.com/MAlexVR/vigilancia-ct-ceet/actions/workflows/ci.yml)
+[![Sitio](https://img.shields.io/badge/sitio-vigilancia--ct--ceet.vercel.app-black?style=flat-square&logo=vercel)](https://vigilancia-ct-ceet.vercel.app/)
+
 Plataforma web unificada de vigilancia científico-tecnológica y prospectiva del **Centro de Electricidad, Electrónica y Telecomunicaciones (CEET)** del **Servicio Nacional de Aprendizaje (SENA)**, Regional Distrito Capital (Bogotá D.C., Colombia), desarrollada en el marco del Grupo de Investigación, Innovación y Producción Académica (**GICS**).
 
 ## Propósito
@@ -93,6 +103,18 @@ Consolida en un único radar y mapa de trayectoria (`public/data/ceet-teleinform
 ## Stack
 
 Next.js 16.5 · React 19.3 · TypeScript 6 · Tailwind CSS 4.3 · Zod 4 · Vitest 5 · Playwright 1.65 · Storybook 11 · Node.js 24 (integración continua).
+
+## Proyectos de origen
+
+La aplicación integra las vigilancias publicadas en estos repositorios:
+
+| Área | Repositorio |
+|---|---|
+| Electricidad | [![vigilancia-electricidad](https://img.shields.io/badge/repo-vigilancia--electricidad-FDC300?style=flat-square&logo=github)](https://github.com/MAlexVR/vigilancia-electricidad) |
+| Electrónica | [![vigilancia-electronica](https://img.shields.io/badge/repo-vigilancia--electronica-14532D?style=flat-square&logo=github)](https://github.com/MAlexVR/vigilancia-electronica) |
+| Telecomunicaciones | [![vigilancia-telecomunicaciones](https://img.shields.io/badge/repo-vigilancia--telecomunicaciones-00324D?style=flat-square&logo=github)](https://github.com/MAlexVR/vigilancia-telecomunicaciones) |
+| Teleinformática (Software) | [![plan-tecnologico-teleinformatica-software](https://img.shields.io/badge/repo-plan--tecnologico--teleinformatica--software-71277A?style=flat-square&logo=github)](https://github.com/Software-Factory-SENA/plan-tecnologico-teleinformatica-software) |
+| Teleinformática (Contenidos Digitales) | [![plan-tecnologico-teleinformatica-contenidos-dig](https://img.shields.io/badge/repo-plan--tecnologico--teleinformatica--contenidos--dig-71277A?style=flat-square&logo=github)](https://github.com/Software-Factory-SENA/plan-tecnologico-teleinformatica-contenidos-dig) |
 
 ## Rutas de la aplicación
 
