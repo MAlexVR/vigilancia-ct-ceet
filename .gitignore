@@ -8,3 +8,11 @@ docs/
 *.docx
 *.xlsx
 project/claims/
+coverage/
+test-results/
+playwright-report/
+storybook-static/
+dist/
+etc/
+*.tsbuildinfo
+next-env.d.ts
