@@ -17,3 +17,8 @@ etc/
 *.tsbuildinfo
 next-env.d.ts
 .atl/
+# Local design and coordination records
+odd/
+project/
+scripts/task.sh
+.atl/
