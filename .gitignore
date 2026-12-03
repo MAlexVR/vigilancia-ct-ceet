@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.codegraph/
+.env*
+# Source documents stay local, never in the remote
+docs/
+*.pdf
+*.docx
+*.xlsx
+project/claims/
