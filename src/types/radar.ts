@@ -18,6 +18,7 @@ export interface Technology {
   nameLines?: string[];
   sublines?: string[];
   tendencias?: string;
+  technologicalArea?: string;
 }
 
 export interface Ring {

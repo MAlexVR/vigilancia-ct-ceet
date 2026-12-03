@@ -14,7 +14,7 @@
       "borderColor": "#81C784",
       "labelColor": "#2E7D32",
       "description": "Implementación inmediata",
-      "recommendedAction": "",
+      "recommendedAction": "Implementación inmediata: actualización curricular, adquisición de equipos y capacitación a instructores prioritaria.",
       "maturityHint": "TRL 7-9"
     },
     {
@@ -28,7 +28,7 @@
       "borderColor": "#AED581",
       "labelColor": "#688C36",
       "description": "Pilotos y capacitación",
-      "recommendedAction": "",
+      "recommendedAction": "Programa piloto: desarrollar laboratorios de práctica, incluir en certificaciones y formar instructores.",
       "maturityHint": "TRL 7-8"
     },
     {
@@ -42,7 +42,7 @@
       "borderColor": "#FFD54F",
       "labelColor": "#B48C14",
       "description": "Investigación / formación",
-      "recommendedAction": "",
+      "recommendedAction": "Fase de investigación: incorporar en contenidos teóricos, monitorear evolución y establecer alianzas académicas.",
       "maturityHint": "TRL 6-7"
     },
     {
@@ -56,7 +56,7 @@
       "borderColor": "#FFAB91",
       "labelColor": "#BE643C",
       "description": "Seguimiento largo plazo",
-      "recommendedAction": "",
+      "recommendedAction": "Vigilancia activa: seguimiento semestral, participar en eventos y documentar avances del ecosistema.",
       "maturityHint": "TRL 1-3"
     }
   ],

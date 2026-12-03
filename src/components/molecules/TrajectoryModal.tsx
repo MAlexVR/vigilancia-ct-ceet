@@ -42,7 +42,7 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
   const t = useTranslations("trajectory");
   const tHeader = useTranslations("header");
 
-  const { trajectory, texts } = useArea().content;
+  const { trajectory, texts, horizon } = useArea().content;
   // Build dataset once per area — builders are pure
   const dataset = useMemo(() => trajectory.build(), [trajectory]);
 
@@ -128,7 +128,7 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
             id="trajectory-modal-description"
             className="text-xs text-sena-gray-dark/80 mt-1 sr-only"
           >
-            {t("description")}
+            {t("description", { horizon })}
           </DialogDescription>
 
           {exportError && (

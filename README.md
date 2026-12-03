@@ -92,7 +92,7 @@ Consolida en un único radar y mapa de trayectoria (`public/data/ceet-teleinform
 
 ## Rutas de la aplicación
 
-- `/` — Página principal (`src/app/page.tsx`): presenta en qué consiste la vigilancia científico-tecnológica, el Radar Tecnológico y el Mapa de Trayectoria Tecnológica (a partir de la presentación en `docs/`), junto con el selector estético de área (`AreaSelector`) y el modal consolidado con todos los autores (`AllAuthorsModal`).
+- `/` — Página principal (`src/app/page.tsx`): presenta en qué consiste la vigilancia científico-tecnológica, el Radar Tecnológico y el Mapa de Trayectoria Tecnológica (a partir de la presentación institucional del ejercicio), junto con el selector estético de área (`AreaSelector`) y el modal consolidado con todos los autores (`AllAuthorsModal`).
 - `/<area>` — Vista dedicada por área (`src/app/[area]/page.tsx`): acepta `electricidad`, `electronica`, `telecomunicaciones` y `teleinformatica`. Muestra el radar interactivo, la tabla de nomenclaturas, el detalle de cada tecnología y los modales del área (Ayuda, Acerca de con los autores/coautores del área y Mapa de Trayectoria Tecnológica). Si el parámetro no corresponde a un área registrada, se renderiza `AreaUnavailable`.
 - `/embed?area=<area>` — Vista embebible para iframes (`src/app/embed/page.tsx`), parametrizada por el query param `area` y compatible con radares de cuatro a seis direccionadores.
 
@@ -210,7 +210,7 @@ src/
     └── radar.ts
 ```
 
-Adicionalmente, existen `docs/` (fuentes locales, no versionadas en Git), `odd/` (decisiones y especificaciones de diseño), `project/` (plan WBS y `project/backlog/`), `scripts/` (coordinación y utilidades de datos) y `tools/ingest-xlsx/`.
+Adicionalmente, se incluyen `scripts/` (utilidades de datos y de disposición de etiquetas) y `tools/ingest-xlsx/`.
 
 ## Cómo agregar o actualizar un área
 
@@ -263,13 +263,31 @@ npm run build-storybook  # Compilación estática de Storybook (storybook build)
   - `v2.0.0` (2026, aplicaciones independientes de Software y Contenidos Digitales): Rediseño en Next.js 16 / React 19 / Tailwind CSS v4 sobre adaptador propio (`database.json`) con 25 líneas en Software (D1–D5) y 6 líneas en Contenidos Digitales (etiquetado originalmente como D2).
   - **Consolidación en `vigilancia-ct-ceet` (2026):** Unificación bajo un solo esquema compartido (`ceet-teleinformatica.json` y `trajectory-data.teleinformatica.ts`), integrando Contenidos Digitales como D6 (L26–L31, color `#00838F`) y conservando los 116 ítems únicos de trayectoria.
 
-## Registro de coordinación y trabajo multiagente
+## Uso de inteligencia artificial en el ejercicio investigativo
 
-La trazabilidad de decisiones, tareas y coordinación del proyecto unificado reside en:
+La integración de las vigilancias forma parte del ejercicio investigativo del CEET y se desarrolló con varios agentes de inteligencia artificial basados en modelos de frontera, coordinados en un repositorio compartido mediante estructura de desglose del trabajo (WBS), *backlog* con dependencias, reserva exclusiva de tareas y registro de resultados. Los agentes que lo tenían disponible utilizaron Engram como memoria complementaria.
 
-- `odd/` — Decisiones de diseño y consolidación (por ejemplo, la especificación de consolidación de Teleinformática).
-- `project/` y `project/backlog/` — Estructura de desglose del trabajo (WBS) y fichas individuales de tareas (`T01`–`T11`, etc.) donde se registra el estado de cada tarea.
-- `scripts/task.sh` — Utilidad de línea de comandos para consultar el estado del backlog (`scripts/task.sh list`) y gestionar la asignación (claiming) de tareas.
+| Herramienta | Modelo | Participación |
+|---|---|---|
+| Claude Code (orquestador y subagentes) | Claude Sonnet 5.5 | Análisis de las aplicaciones de origen, estructura multiárea, página principal, disposición de etiquetas, integración y pruebas |
+| OpenAI Codex | gpt-6.2-sol (esfuerzo medio) | Consolidación de Teleinformática (radar y mapas) y verificación independiente |
+| Kimi | k3.1-pro | Migración de Electricidad y Telecomunicaciones |
+| Google Antigravity | gemini-4-hydrogen-high | Contenido y diseño de la página principal, cotejo con la presentación fuente, README y revisión de redacción |
+
+## Declaración de uso de inteligencia artificial
+
+En atención a los lineamientos de transparencia y trazabilidad de la política institucional de inteligencia artificial del SENA (GTI-POL-001):
+
+- **Uso:** las herramientas mencionadas se emplearon como apoyo en el análisis, la escritura de código, la adaptación de datos, las pruebas, el diseño de la interfaz y la redacción. El contenido de la página principal se redactó con apoyo de IA a partir de una presentación del Centro.
+- **Insumos:** los agentes procesaron el código de las aplicaciones de origen, los informes y la presentación del ejercicio de vigilancia, los cuales incluyen nombres y cargos de sus autores.
+- **Verificación técnica:** verificación de tipos, pruebas automatizadas, pruebas de paridad frente a las aplicaciones de origen y revisión visual.
+- **Alcance:** el aplicativo publicado no ejecuta modelos de inteligencia artificial ni toma decisiones automatizadas.
+
+## Validación humana
+
+- **Revisión de los autores:** los autores de cada vigilancia revisaron los contenidos y asumen la responsabilidad sobre ellos.
+- **Validación por expertos:** se aplica la metodología del proyecto SENA Delphi del CEET, un método Delphi modificado de dos rondas con expertos internos (instructores del Centro) y externos (empresa y gremios, academia y centros de investigación, sector público y regulador, y observatorios). La competencia de cada experto se describe mediante el coeficiente K = (Kc + Ka)/2. Los criterios se definen antes de recolectar los datos: hay consenso cuando el rango intercuartílico es menor o igual a 1 y al menos el 70 % de las respuestas se concentra en dos categorías adyacentes.
+- **Reporte de errores:** cualquier error o incidente atribuible al uso de IA puede reportarse mediante los *issues* del repositorio.
 
 ---
 

@@ -76,13 +76,10 @@ jobs:
           node-version: "24"
           cache: "npm"
       - run: npm ci
+      # etc/ is gitignored: there is no committed API report to compare against,
+      # so this job only checks that the public API extracts cleanly.
+      - run: mkdir -p etc
       - run: npm run api:extract
-      - name: Detect breaking changes in public API
-        run: |
-          if ! git diff --exit-code etc/; then
-            echo "::error::Public API changed. Review and commit etc/radar-core.api.md or bump major."
-            exit 1
-          fi
 
   build:
     runs-on: ubuntu-latest

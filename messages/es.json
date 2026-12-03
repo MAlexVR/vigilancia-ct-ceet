@@ -96,7 +96,7 @@
   },
   "trajectory": {
     "title": "Mapa de Trayectoria Tecnológica",
-    "description": "Visualización de la hoja de ruta tecnológica CEET 2026-2036 por direccionadores estratégicos y capas de acción.",
+    "description": "Visualización de la hoja de ruta tecnológica CEET {horizon} por direccionadores estratégicos y capas de acción.",
     "sourcesTitle": "Fuentes teóricas",
     "exportPDF": "Exportar PDF",
     "exportingPDF": "Exportando…",

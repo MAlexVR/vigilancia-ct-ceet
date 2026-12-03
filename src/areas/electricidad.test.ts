@@ -1,6 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { electricidad } from "./electricidad";
 
+describe("Electricidad recommended actions", () => {
+  it("keeps the source app's four actions verbatim", () => {
+    expect(electricidad.content.radar.rings.map((ring) => ring.recommendedAction)).toEqual([
+      "Implementación inmediata: actualización curricular, adquisición de equipos y capacitación a instructores prioritaria.",
+      "Programa piloto: desarrollar laboratorios de práctica, incluir en certificaciones y formar instructores.",
+      "Fase de investigación: incorporar en contenidos teóricos, monitorear evolución y establecer alianzas académicas.",
+      "Vigilancia activa: seguimiento semestral, participar en eventos y documentar avances del ecosistema.",
+    ]);
+  });
+});
+
 const SOURCE_RINGS = [
   ["adopt", "ADOPTAR", 110, "TRL 7-9"],
   ["trial", "PROBAR", 210, "TRL 7-8"],

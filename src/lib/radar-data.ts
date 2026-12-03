@@ -43,6 +43,12 @@ export function getTrlLabel(
   return bucket?.label ?? thresholds[thresholds.length - 1].label;
 }
 
+/** Name of the technological area of a sector, for the datasets that declare one. */
+export function technologicalAreaOf(schema: RadarSchema, sectorId: string): string | undefined {
+  const areas = schema.metadata?.areas as Record<string, { label: string }> | undefined;
+  return areas?.[sectorId]?.label;
+}
+
 export function findTrlBand(trl: number, bands?: RadarMaturityBand[]) {
   return bands?.find(({ min, max }) => trl >= min && trl <= max);
 }
@@ -98,6 +104,7 @@ export function createRadarData(schema: RadarSchema) {
     horizon: (item.metadata?.horizon as string) ?? "",
     sublines: item.metadata?.sublines as string[] | undefined,
     tendencias: item.metadata?.tendencias as string | undefined,
+    technologicalArea: technologicalAreaOf(schema, item.sectorId),
   }));
 
   const excluded =

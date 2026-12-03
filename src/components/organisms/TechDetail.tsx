@@ -3,7 +3,7 @@
 import { useContext } from "react";
 import { useStore } from "zustand/react";
 import { Technology } from "@/types/radar";
-import { findTrlBand, getTrlColor, getTrlLabel } from "@/lib/radar-data";
+import { findTrlBand, getTrlColor, getTrlLabel, technologicalAreaOf } from "@/lib/radar-data";
 import { useArea } from "@/areas/context";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -106,7 +106,8 @@ function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRend
               >
                 <span
                   className="text-xl font-bold"
-                  style={{ color: ring.color }}
+                  // Pastel rings (colour equals fill) are unreadable as text.
+                  style={{ color: ring.color === ring.fillColor ? ring.labelColor : ring.color }}
                 >
                   {count}
                 </span>
@@ -151,6 +152,9 @@ function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRend
         </div>
         <h3 className="font-bold text-base leading-tight">{tech.name}</h3>
         <p className="text-[11px] text-muted-foreground mt-1">{sector.label}</p>
+        {tech.technologicalArea && (
+          <p className="text-[11px] text-muted-foreground mt-1">{tech.technologicalArea}</p>
+        )}
       </div>
 
       {/* Temperature gauge */}
@@ -297,7 +301,12 @@ function TechDetailStoreImpl() {
   const sectors = schema.sectors.map(convertSector);
   const technologies = schema.items.map((item) => convertItem(item, rings, sectors));
 
-  const tech = selectedItem ? convertItem(selectedItem, rings, sectors) : null;
+  const tech = selectedItem
+    ? {
+        ...convertItem(selectedItem, rings, sectors),
+        technologicalArea: technologicalAreaOf(schema, selectedItem.sectorId),
+      }
+    : null;
 
   return (
     <TechDetailRender
