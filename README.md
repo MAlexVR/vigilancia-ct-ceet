@@ -90,6 +90,10 @@ Consolida en un único radar y mapa de trayectoria (`public/data/ceet-teleinform
     - Ing. Víctor Claudio Vladimir Cortés Arévalo. Esp., Mg. — Instructor G20 — Área de Teleinformática (Arquitectura de Software · Vigilancia Tecnológica · Prospectiva Tecnológica · Diseño y elaboración del Radar Tecnológico)
     - Ing. Mauricio Alexander Vargas Rodríguez, MSc., MBA Esp. PM. — Instructor G14 — Área de Telecomunicaciones (Desarrollador Frontend · Diseño UX/UI (Arquitectura Base))
 
+## Stack
+
+Next.js 16.5 · React 19.3 · TypeScript 6 · Tailwind CSS 4.3 · Zod 4 · Vitest 5 · Playwright 1.65 · Storybook 11 · Node.js 24 (integración continua).
+
 ## Rutas de la aplicación
 
 - `/` — Página principal (`src/app/page.tsx`): presenta en qué consiste la vigilancia científico-tecnológica, el Radar Tecnológico y el Mapa de Trayectoria Tecnológica (a partir de la presentación institucional del ejercicio), junto con el selector estético de área (`AreaSelector`) y el modal consolidado con todos los autores (`AllAuthorsModal`).
@@ -254,11 +258,11 @@ npm run build-storybook  # Compilación estática de Storybook (storybook build)
 - **Electricidad:**
   - `v1.0.0` (2026): Migración inicial del dominio con 18 tecnologías (L01–L18) y 5 direccionadores (D1–D5).
   - `v1.1.0` (2026): Incorporación del motor genérico del Mapa de Trayectoria Tecnológica y modales duales.
-  - `v1.2.0` (2026): Ampliación de cobertura del mapa con ítems del GOR-F-012 y fuentes primarias colombianas. En la integración se corrige el título al horizonte 2026–2036 y se adopta `ceet-electricidad.json`.
+  - `v1.2.0` (2026): Ampliación de cobertura del mapa con ítems del informe de vigilancia y fuentes primarias colombianas. En la integración se corrige el título al horizonte 2026–2036 y se adopta `ceet-electricidad.json`.
 - **Telecomunicaciones:**
   - `v1.0.0` (2025): Radar SVG interactivo inicial con 24 tecnologías, filtros y exportación PNG/PDF.
   - `v2.0.0` – `v2.1.0` (2026): Rediseño UX/UI en Next.js 16 / React 19 / Tailwind CSS v4 y preparación arquitectónica v5.
-  - `v2.2.0` – `v2.3.0` (2026): Integración del Mapa de Trayectoria (motor genérico + dataset GOR-F-012 V03) y ampliación de cobertura en L2–L4 hasta 72 ítems totales, manteniendo el horizonte 2025–2035.
+  - `v2.2.0` – `v2.3.0` (2026): Integración del Mapa de Trayectoria (motor genérico + dataset del informe de vigilancia) y ampliación de cobertura en L2–L4 hasta 72 ítems totales, manteniendo el horizonte 2025–2035.
 - **Teleinformática:**
   - `v2.0.0` (2026, aplicaciones independientes de Software y Contenidos Digitales): Rediseño en Next.js 16 / React 19 / Tailwind CSS v4 sobre adaptador propio (`database.json`) con 25 líneas en Software (D1–D5) y 6 líneas en Contenidos Digitales (etiquetado originalmente como D2).
   - **Consolidación en `vigilancia-ct-ceet` (2026):** Unificación bajo un solo esquema compartido (`ceet-teleinformatica.json` y `trajectory-data.teleinformatica.ts`), integrando Contenidos Digitales como D6 (L26–L31, color `#00838F`) y conservando los 116 ítems únicos de trayectoria.
@@ -278,6 +282,7 @@ La integración de las vigilancias forma parte del ejercicio investigativo del C
 
 En atención a los lineamientos de transparencia y trazabilidad de la política institucional de inteligencia artificial del SENA (GTI-POL-001):
 
+- **Contexto:** las herramientas de IA se usan en el marco de una investigación.
 - **Uso:** las herramientas mencionadas se emplearon como apoyo en el análisis, la escritura de código, la adaptación de datos, las pruebas, el diseño de la interfaz y la redacción. El contenido de la página principal se redactó con apoyo de IA a partir de una presentación del Centro.
 - **Insumos:** los agentes procesaron el código de las aplicaciones de origen, los informes y la presentación del ejercicio de vigilancia, los cuales incluyen nombres y cargos de sus autores.
 - **Verificación técnica:** verificación de tipos, pruebas automatizadas, pruebas de paridad frente a las aplicaciones de origen y revisión visual.

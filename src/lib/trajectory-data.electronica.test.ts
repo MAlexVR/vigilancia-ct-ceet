@@ -110,7 +110,7 @@ describe("buildElectronicaTrajectory()", () => {
       expect(support.filter((i) => i.layer === layer).length).toBeGreaterThan(0);
     }
     for (const item of support) {
-      expect(item.source).toMatch(/Informe GOR-F-012/);
+      expect(item.source).toMatch(/Informe de Vigilancia científico-tecnológica/);
       expect(item.source).toMatch(/Tabla (8|9|10|11)|Numeral 6\.5/);
     }
   });

@@ -33,7 +33,7 @@ const fullItem: TrajectoryItem = {
     "Next-generation optical switching technology enabling sub-millisecond latency at terabit scale. Currently in laboratory validation phase.",
   metric: { label: "TRL", value: 4 },
   gap: "critical",
-  source: "GOR-F-012 Tabla 8 — Revisión 2025",
+  source: "Informe de vigilancia, Tabla 8 — Revisión 2025",
   meta: {
     kind: "tecnologia",
     priority: "P1",

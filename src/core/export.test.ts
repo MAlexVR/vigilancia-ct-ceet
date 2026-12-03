@@ -124,10 +124,9 @@ describe("downloadElementAsPDF (contract)", () => {
     const addImage = vi.fn();
     const { default: jsPDFCtor } = await import("jspdf");
     vi.mocked(jsPDFCtor).mockImplementation(
-      () =>
-        ({ save, setProperties, addImage }) as unknown as InstanceType<
-          typeof jsPDFCtor
-        >,
+      function () {
+        return { save, setProperties, addImage } as unknown as InstanceType<typeof jsPDFCtor>;
+      },
     );
 
     return { save, setProperties, addImage, jsPDFCtor };

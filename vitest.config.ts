@@ -2,6 +2,7 @@ import { defineConfig } from "vitest/config";
 import path from "path";
 import { fileURLToPath } from 'node:url';
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
+import { playwright } from '@vitest/browser-playwright';
 const dirname = typeof __dirname !== 'undefined' ? __dirname : path.dirname(fileURLToPath(import.meta.url));
 
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
@@ -17,7 +18,7 @@ export default defineConfig({
       reporter: ["text", "json", "html"]
     },
     exclude: ["node_modules", "e2e", ".next"],
-    workspace: [{
+    projects: [{
       extends: true,
       test: {
         environment: "jsdom",
@@ -37,7 +38,7 @@ export default defineConfig({
         browser: {
           enabled: true,
           headless: true,
-          provider: 'playwright',
+          provider: playwright(),
           instances: [{
             browser: 'chromium'
           }]

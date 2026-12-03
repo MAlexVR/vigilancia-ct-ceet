@@ -116,7 +116,7 @@ export const electronicaConfig: TrajectoryConfig = {
 // ── Fuente documental ────────────────────────────────────────────────────────
 
 const FUENTE_GOR =
-  "Informe GOR-F-012 — Vigilancia científico-tecnológica del área de Electrónica del CEET 2026-2036 (V5.8)";
+  "Informe de Vigilancia científico-tecnológica y prospectiva del área de Electrónica 2026-2036 (V5.8)";
 
 // ── Brecha heredada de la narrativa de cada línea ────────────────────────────
 

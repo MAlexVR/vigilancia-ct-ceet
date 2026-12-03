@@ -67,7 +67,7 @@ const RadarItemSchema = z.object({
     })
     .optional(),
   description: LocalizedStringSchema.optional(),
-  metadata: z.record(z.unknown()).optional(),
+  metadata: z.record(z.string(), z.unknown()).optional(),
 });
 
 // ── RadarLayout
@@ -101,7 +101,7 @@ export const RadarSchemaSchema = z.object({
       }),
     )
     .optional(),
-  metadata: z.record(z.unknown()).optional(),
+  metadata: z.record(z.string(), z.unknown()).optional(),
 });
 
 export type ValidationError = {

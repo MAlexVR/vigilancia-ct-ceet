@@ -22,3 +22,5 @@ odd/
 project/
 scripts/task.sh
 .atl/
+dist-types/
+temp/

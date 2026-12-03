@@ -33,7 +33,7 @@ import type {
 // Nombre del documento: "Vigilancia científico-tecnológica y prospectiva del área
 //   de telecomunicaciones 2025 - 2035" (GOR-F-012 V03)
 const FUENTE_GOR =
-  "Vigilancia científico-tecnológica y prospectiva del área de telecomunicaciones 2025-2035 (GOR-F-012 V03)";
+  "Informe de Vigilancia científico-tecnológica y prospectiva del área de Telecomunicaciones 2025-2035";
 
 // ── Paleta SENA / semántica de brecha ────────────────────────────────────────
 // Colores SENA institucionales + semántica de estado de brecha.
@@ -407,7 +407,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       "Tipo de aliado": "Empresa",
       País: "China/Col.",
       Fundamento:
-        "GOR Tabla 9 explícita; MinTIC lanzó Huawei ICT Competition 2025 con universidades colombianas — Presidencia.gov.co nov 2025; Huawei ICT Academy activa en Colombia — ACIS sep 2025 (sugerida, sin convenio SENA-Huawei formal confirmado)",
+        "Informe, Tabla 9 explícita; MinTIC lanzó Huawei ICT Competition 2025 con universidades colombianas — Presidencia.gov.co nov 2025; Huawei ICT Academy activa en Colombia — ACIS sep 2025 (sugerida, sin convenio SENA-Huawei formal confirmado)",
     },
   });
 
@@ -557,7 +557,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       Cierre: "Tabla 11 fila 11",
       Línea: "L13",
       Fundamento:
-        "GOR Tabla 11 fila 11: brecha Alta, 6-18 meses, integrable en lab SDN/NFV; CRC Monitoreo Tendencias 2025; Colombia Inteligente 2025 Research Themes",
+        "Informe, Tabla 11 fila 11: brecha Alta, 6-18 meses, integrable en lab SDN/NFV; CRC Monitoreo Tendencias 2025; Colombia Inteligente 2025 Research Themes",
     },
   });
 
@@ -589,7 +589,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       Cierre: "Tabla 11 fila 12",
       Línea: "L14",
       Fundamento:
-        "GOR Tabla 11 fila 12: brecha Alta, 12-24 meses, integrable en lab SDN/NFV; CRC Monitoreo Tendencias 2025: network slicing como próxima fase 5G SA; Movistar Colombia avanza 5G SA — TeleSemana ene 2026",
+        "Informe, Tabla 11 fila 12: brecha Alta, 12-24 meses, integrable en lab SDN/NFV; CRC Monitoreo Tendencias 2025: network slicing como próxima fase 5G SA; Movistar Colombia avanza 5G SA — TeleSemana ene 2026",
     },
   });
 
@@ -852,7 +852,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       Prioridad: "P1",
       Línea: "L09",
       Fundamento:
-        "L09 ring adopt en radar GOR; ANE Política Espectro 2029: FWA como caso de uso 5G rural; Decreto 1031 MinTIC 2024: nuevo reglamento despliegue redes rurales — TeleSemana ago 2024; meta 85% cobertura nacional antes 2026",
+        "L09 ring adopt en radar del informe; ANE Política Espectro 2029: FWA como caso de uso 5G rural; Decreto 1031 MinTIC 2024: nuevo reglamento despliegue redes rurales — TeleSemana ago 2024; meta 85% cobertura nacional antes 2026",
     },
   });
 
@@ -1118,7 +1118,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       Prioridad: "P2",
       Línea: "L21",
       Fundamento:
-        "GOR Tabla 8 P2: programa nuevo Ciberseguridad en Telecomunicaciones requiere lab dedicado; CCIT 2024: 36M eventos maliciosos Colombia, déficit 5K profesionales; posterior al kit mínimo P1 (d5-l2-kit-ciberseguridad)",
+        "Informe, Tabla 8 P2: programa nuevo Ciberseguridad en Telecomunicaciones requiere lab dedicado; CCIT 2024: 36M eventos maliciosos Colombia, déficit 5K profesionales; posterior al kit mínimo P1 (d5-l2-kit-ciberseguridad)",
     },
   });
 
@@ -1235,7 +1235,7 @@ export function buildTelecomTrajectory(): TrajectoryDataset {
       Cierre: "Tabla 11 fila 15",
       Línea: "L23",
       Fundamento:
-        "GOR Tabla 11 fila 15: brecha Alta, 12-24 meses, línea GICS IA+eficiencia energética; MinTIC Informe Gestión Ambiental 2024 (reducción 20% consumo, ISO 14001); Colombia Inteligente 2025 Research Themes; CEET: convergencia con lab electricidad existente",
+        "Informe, Tabla 11 fila 15: brecha Alta, 12-24 meses, línea GICS IA+eficiencia energética; MinTIC Informe Gestión Ambiental 2024 (reducción 20% consumo, ISO 14001); Colombia Inteligente 2025 Research Themes; CEET: convergencia con lab electricidad existente",
       "Portal SENNOVA": "http://sennova.senaedu.edu.co/",
     },
   });

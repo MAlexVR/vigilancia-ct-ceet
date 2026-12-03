@@ -94,7 +94,7 @@ export function MobileLayout({
           </div>
 
           <Card>
-            <CardContent className="p-2">
+            <CardContent className="p-0.5">
               <div
                 ref={setMobileRef}
                 className="relative overflow-hidden aspect-square flex items-center justify-center bg-sena-gray-light/40 rounded-lg border touch-none"

@@ -107,7 +107,7 @@ function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRend
                 <span
                   className="text-xl font-bold"
                   // Pastel rings (colour equals fill) are unreadable as text.
-                  style={{ color: ring.color === ring.fillColor ? ring.labelColor : ring.color }}
+                  style={{ color: ring.color === ring.fillColor ? darken(ring.labelColor ?? ring.color) : ring.color }}
                 >
                   {count}
                 </span>
@@ -319,6 +319,11 @@ function TechDetailStoreImpl() {
 }
 
 /* ── Public component ───────────────────────────────────────── */
+
+/** Pastel label colours (e.g. yellow) are still faint on the muted card. */
+export function darken(hex: string, factor = 0.65): string {
+  return hex.replace(/[0-9a-f]{2}/gi, (c) => Math.round(parseInt(c, 16) * factor).toString(16).padStart(2, "0"));
+}
 
 export function TechDetail({ tech }: TechDetailProps = {}) {
   const store = useContext(RadarStoreContext);

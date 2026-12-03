@@ -36,7 +36,7 @@ import type {
 // "Vigilancia científico-tecnológica y prospectiva del área de electricidad 2026 - 2036"
 // Presentado por: Luz Mayerly Amaya Romero, Instructora, CEET — SENA, Mayo 2026
 export const FUENTE_GOR =
-  "Vigilancia científico-tecnológica y prospectiva del área de electricidad 2026-2036 (GOR-F-012)";
+  "Informe de Vigilancia científico-tecnológica y prospectiva del área de Electricidad 2026-2036";
 
 // ── Paleta semántica de brecha ────────────────────────────────────────────────
 // GOR Tabla 11: Rojo = Crítica (acción inmediata 0-12 meses); Amarillo = Alta (6-24 meses).
@@ -676,7 +676,7 @@ export function buildElectricidadTrajectory(): TrajectoryDataset {
     horizon: "medio1", // JUICIO: formalización de convenio académico ABB — 6-18 meses; depende de gestión con representante local
     title: "ABB (relés REF615 + plataforma PCM600 — equipamiento laboratorio IEC 61850) — alianza sugerida",
     detail:
-      "ABB es fabricante de relés de protección REF615 y plataforma de configuración PCM600 mencionados en GOR Tabla 11 fila 2 para el laboratorio IEC 61850. ABB ofrece cursos técnicos especializados en protección y automatización de subestaciones (curso P246: IEC 61850 in Power Utility Automation). Tipo de alianza sugerida: dotación de relés REF615 y licencias PCM600 a precio académico + capacitación de instructores en protección con IEC 61850.",
+      "ABB es fabricante de relés de protección REF615 y plataforma de configuración PCM600 mencionados en Informe, Tabla 11 fila 2 para el laboratorio IEC 61850. ABB ofrece cursos técnicos especializados en protección y automatización de subestaciones (curso P246: IEC 61850 in Power Utility Automation). Tipo de alianza sugerida: dotación de relés REF615 y licencias PCM600 a precio académico + capacitación de instructores en protección con IEC 61850.",
     gap: "Crítica", // Tabla 11 fila 2: laboratorio IEC 61850 es brecha Crítica; ABB es proveedor clave
     source: `${FUENTE_GOR}, Tabla 11 (fila 2); ABB curso P246 IEC 61850`,
     meta: {
