@@ -45,7 +45,7 @@ import type {
 
 const GAP_COLORS: Record<string, string> = {
   "Crítica": "bg-red-700 text-white",
-  "Alta": "bg-amber-500 text-white",
+  "Alta": "bg-amber-500 text-slate-900",
   "Moderada": "bg-green-300 text-green-900",
 };
 

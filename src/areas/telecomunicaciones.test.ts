@@ -150,12 +150,12 @@ describe("telecomunicaciones source parity", () => {
   });
 
   it("keeps the source horizon and titles", () => {
-    expect(telecomunicaciones.content.horizon).toBe("2025-2035");
+    expect(telecomunicaciones.content.horizon).toBe("2026-2036");
     expect(telecomunicaciones.content.texts.radarTitle).toBe(
-      "Radar Tecnológico — Telecomunicaciones CEET 2025-2035",
+      "Radar Tecnológico — Telecomunicaciones CEET 2026-2036",
     );
     expect(telecomunicaciones.content.radar.schema.title).toBe(
-      "Radar Tecnológico — Telecomunicaciones CEET 2025-2035",
+      "Radar Tecnológico — Telecomunicaciones CEET 2026-2036",
     );
   });
 });

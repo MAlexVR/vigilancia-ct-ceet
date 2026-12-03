@@ -41,6 +41,6 @@ describe("area-specific detail and dialog text", () => {
         </AreaProvider>
       </NextIntlClientProvider>,
     );
-    expect(screen.getByRole("dialog")).toHaveAccessibleDescription(/CEET 2025-2035/);
+    expect(screen.getByRole("dialog")).toHaveAccessibleDescription(/CEET 2026-2036/);
   });
 });

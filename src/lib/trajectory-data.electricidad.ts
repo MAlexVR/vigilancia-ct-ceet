@@ -44,7 +44,7 @@ export const FUENTE_GOR =
 
 const GAP_COLORS: Record<string, string> = {
   "Crítica":  "bg-red-700 text-white",       // Rojo — brecha crítica (acción 0-12 meses, Tabla 11)
-  "Alta":     "bg-amber-500 text-white",      // Ámbar — brecha alta (acción 6-24 meses, Tabla 11)
+  "Alta":     "bg-amber-500 text-slate-900",      // Ámbar — brecha alta (acción 6-24 meses, Tabla 11)
   "Moderada": "bg-green-300 text-green-900",  // Verde claro — brecha moderada
 };
 

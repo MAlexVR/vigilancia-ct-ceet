@@ -31,9 +31,9 @@ import type {
 // ── Constante: título oficial del documento GOR ───────────────────────────────
 // Fuente: GOR-F-012_V03_Formato_de_Vigilancia_Cientifico_Tecnologica.md
 // Nombre del documento: "Vigilancia científico-tecnológica y prospectiva del área
-//   de telecomunicaciones 2025 - 2035" (GOR-F-012 V03)
+//   de telecomunicaciones 2026 - 2036" (GOR-F-012 V03)
 const FUENTE_GOR =
-  "Informe de Vigilancia científico-tecnológica y prospectiva del área de Telecomunicaciones 2025-2035";
+  "Informe de Vigilancia científico-tecnológica y prospectiva del área de Telecomunicaciones 2026-2036";
 
 // ── Paleta SENA / semántica de brecha ────────────────────────────────────────
 // Colores SENA institucionales + semántica de estado de brecha.
@@ -41,7 +41,7 @@ const FUENTE_GOR =
 
 const GAP_COLORS: Record<string, string> = {
   "Crítica":  "bg-red-700 text-white",         // Rojo SENA — brecha crítica (Tabla 11)
-  "Alta":     "bg-amber-500 text-white",        // Ámbar — brecha alta (Tabla 11)
+  "Alta":     "bg-amber-500 text-slate-900",        // Ámbar — brecha alta (Tabla 11)
   "Moderada": "bg-green-300 text-green-900",    // Verde claro — brecha moderada
 };
 

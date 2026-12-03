@@ -123,8 +123,8 @@ export function TrajectoryMap({
                 >
                   {/* Line 1: driver code in bold */}
                   <span className="font-bold text-xs leading-tight">{driver.key}</span>
-                  {/* Line 2: driver label, up to 2 lines, no overflow */}
-                  <span className="line-clamp-2 text-[11px] leading-tight text-center whitespace-normal max-w-full">
+                  {/* Line 2: full driver label */}
+                  <span className="text-[11px] leading-tight text-center whitespace-normal break-words max-w-full">
                     {driver.label}
                   </span>
                 </TabsTrigger>

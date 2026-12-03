@@ -112,6 +112,7 @@ export const homeContent: HomeContent = {
     body: [
       "Los radares tecnológicos tipo Gartner ubican cada tecnología según su nivel de madurez TRL (ISO 16290:2013) y su anillo de prioridad, con actualización periódica.",
       "El color codifica la madurez tecnológica y el estado normativo de cada tendencia, no su urgencia formativa; la prioridad resulta de cruzar el nivel de madurez con la severidad de la brecha identificada en el Mapa de Trayectoria Tecnológica.",
+      "Los rangos TRL que se muestran aquí son la referencia general de la metodología; cada radar indica en su leyenda los rangos de su área.",
     ],
     rings: [
       {

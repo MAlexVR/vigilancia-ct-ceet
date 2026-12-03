@@ -19,7 +19,7 @@ La aplicación unificada ofrece un selector estético de área desde la página 
 | --- | --- | --- | --- | --- | --- | --- |
 | **Electricidad** | `electricidad` | 2026–2036 | 5 (D1–D5) | 18 (L01–L18) | — | 74 |
 | **Electrónica** | `electronica` | 2026–2036 | 4 (D1–D4) | 26 (L01–L26) | — | 79 |
-| **Telecomunicaciones** | `telecomunicaciones` | 2025–2035 | 5 (D1–D5) | 24 graficadas (L01–L25) | 1 excluida (L18) | 72 |
+| **Telecomunicaciones** | `telecomunicaciones` | 2026–2036 | 5 (D1–D5) | 24 graficadas (L01–L25) | 1 excluida (L18) | 72 |
 | **Teleinformática** | `teleinformatica` | 2026–2036 | 6 (D1–D6) | 31 (L01–L31) | 124 sublíneas | 116 |
 
 ### 1. Electricidad (`2026–2036`)
@@ -53,9 +53,9 @@ Constituye la arquitectura de referencia de la plataforma integrada (`public/dat
   - **Autores:** Ing. Óscar Andrés Pulido Casallas; Ing. Diana Cristina Limas Ramirez — Instructores — Área de Electrónica
   - **Coautor:** Ing. Mauricio Alexander Vargas Rodríguez, MSc., MBA Esp. PM. — Instructor G14 — Área de Telecomunicaciones
 
-### 3. Telecomunicaciones (`2025–2035`)
+### 3. Telecomunicaciones (`2026–2036`)
 
-Conserva su horizonte prospectivo **2025–2035** (`public/data/ceet-telecom.json`).
+En la integración su horizonte se actualiza a **2026–2036** (`public/data/ceet-telecom.json`).
 
 - **Direccionadores y líneas (5 direccionadores, 25 líneas identificadas L01–L25; 24 graficadas y 1 excluida — L18):**
   - **D1:** Inteligencia Nativa y Redes Autónomas (5 líneas)

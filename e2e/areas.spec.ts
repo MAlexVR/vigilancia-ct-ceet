@@ -3,7 +3,7 @@ import { test, expect } from "@playwright/test";
 const AREAS = [
   { id: "electricidad", title: "Radar Tecnológico — Electricidad CEET 2026-2036" },
   { id: "electronica", title: "Radar Tecnológico — Electrónica CEET 2026-2036" },
-  { id: "telecomunicaciones", title: "Radar Tecnológico — Telecomunicaciones CEET 2025-2035" },
+  { id: "telecomunicaciones", title: "Radar Tecnológico — Telecomunicaciones CEET 2026-2036" },
   { id: "teleinformatica", title: "Radar Tecnológico — Teleinformática CEET 2026-2036" },
 ];
 
