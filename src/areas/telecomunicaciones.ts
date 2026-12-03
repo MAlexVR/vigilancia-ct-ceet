@@ -45,7 +45,7 @@ export const telecomunicaciones: ReadyArea = {
       headerSubtitle: "Radar y Mapa de Trayectoria · Telecomunicaciones · SENA",
       radarTitle: "Radar Tecnológico — Telecomunicaciones CEET 2025-2035",
       radarSource:
-        "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
       sidebarDescription:
         "Aplicación web interactiva de vigilancia científico-tecnológica para el área de telecomunicaciones del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA.",
       mobileIntro: "Vigilancia científico-tecnológica — Telecomunicaciones CEET 2025-2035",

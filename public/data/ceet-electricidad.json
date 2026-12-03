@@ -109,7 +109,7 @@
       "shortLabel": "D4: Electrificación Digital Descentralizada con Gobernanza de Datos",
       "labelLines": [
         "D4: Electrificación Digital",
-        "Descentralizada con Gobernanza"
+        "Descentralizada con Gobernanza de Datos"
       ],
       "startAngle": 198,
       "color": "#6A1B9A",
@@ -143,7 +143,7 @@
       "code": "L01",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": -8,
+      "angleOff": 18,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -153,8 +153,7 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 45,
-      "labelDy": 12
+      "labelDy": 22
     },
     {
       "id": "T02",
@@ -167,7 +166,6 @@
       "sectorId": "D1",
       "ringId": "adopt",
       "angleOff": 0,
-      "labelDy": -22,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -177,7 +175,7 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 55
+      "labelDy": -24
     },
     {
       "id": "T03",
@@ -189,7 +187,7 @@
       "code": "L03",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": 8,
+      "angleOff": -22,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -199,21 +197,18 @@
         "impact": "Disruptivo",
         "horizon": "Corto-mediano (2025-2030)"
       },
-      "labelDx": 55,
-      "labelDy": 28
+      "labelDy": -24
     },
     {
       "id": "T04",
       "name": "Generación de Energía Comunitaria",
       "nameLines": [
-        "Generación de Energía",
-        "Comunitaria"
+        "Generación de Energía Comunitaria"
       ],
       "code": "L04",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": -24,
-      "labelDy": -18,
+      "angleOff": -14,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -223,19 +218,18 @@
         "impact": "Social Alto",
         "horizon": "Medio (2-5 años)"
       },
-      "labelDx": 25
+      "labelDy": 22
     },
     {
       "id": "T05",
       "name": "Sistemas Híbridos de Generación",
       "nameLines": [
-        "Sistemas Híbridos",
-        "de Generación"
+        "Sistemas Híbridos de Generación"
       ],
       "code": "L05",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": 24,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -245,21 +239,19 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 35,
-      "labelDy": 30
+      "labelDy": 22
     },
     {
       "id": "T06",
       "name": "Infraestructura de Medición Avanzada (AMI)",
       "nameLines": [
-        "Infraestructura de Medición",
-        "Avanzada (AMI)"
+        "Infraestructura de",
+        "Medición Avanzada (AMI)"
       ],
       "code": "L06",
       "sectorId": "D2",
       "ringId": "adopt",
-      "angleOff": -20,
-      "labelDy": -12,
+      "angleOff": 22,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -269,7 +261,8 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 70
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T07",
@@ -281,7 +274,7 @@
       "code": "L07",
       "sectorId": "D2",
       "ringId": "adopt",
-      "angleOff": 20,
+      "angleOff": -26,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -291,8 +284,8 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 75,
-      "labelDy": 24
+      "labelDx": -20,
+      "labelDy": -24
     },
     {
       "id": "T08",
@@ -314,15 +307,13 @@
         "impact": "Alto",
         "horizon": "Corto-mediano (2-5 años)"
       },
-      "labelDx": 20,
-      "labelDy": 24
+      "labelDy": 22
     },
     {
       "id": "T09",
       "name": "Gemelos Digitales (Digital Twins)",
       "nameLines": [
-        "Gemelos Digitales",
-        "(Digital Twins)"
+        "Gemelos Digitales (Digital Twins)"
       ],
       "code": "L09",
       "sectorId": "D2",
@@ -336,19 +327,19 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T10",
       "name": "Plantas de Energía Virtuales (VPP)",
       "nameLines": [
-        "Plantas de Energía",
-        "Virtuales (VPP)"
+        "Plantas de Energía Virtuales (VPP)"
       ],
       "code": "L10",
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": -12,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -358,8 +349,7 @@
         "impact": "Muy Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": -65,
-      "labelDy": 28
+      "labelDy": 22
     },
     {
       "id": "T11",
@@ -371,7 +361,7 @@
       "code": "L11",
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": 15,
+      "angleOff": -14,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -381,8 +371,7 @@
         "impact": "Muy Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": -85,
-      "labelDy": -18
+      "labelDy": 22
     },
     {
       "id": "T12",
@@ -394,7 +383,7 @@
       "code": "L12",
       "sectorId": "D3",
       "ringId": "adopt",
-      "angleOff": 22,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -404,8 +393,8 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": -55,
-      "labelDy": -45
+      "labelDx": -20,
+      "labelDy": -24
     },
     {
       "id": "T13",
@@ -417,7 +406,7 @@
       "code": "L13",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": -24,
+      "angleOff": -6,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -427,21 +416,19 @@
         "impact": "Crítico",
         "horizon": "Corto-mediano (2025-2030)"
       },
-      "labelDx": -75,
-      "labelDy": 12
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T14",
       "name": "Infraestructura de Carga Inteligente",
       "nameLines": [
-        "Infraestructura de",
-        "Carga Inteligente"
+        "Infraestructura de Carga Inteligente"
       ],
       "code": "L14",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": 4,
-      "labelDy": -18,
+      "angleOff": -28,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -451,19 +438,20 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": -55
+      "labelDy": 22
     },
     {
       "id": "T15",
       "name": "Sistemas de Gestión de Energía en Edificios (BEMS)",
       "nameLines": [
         "Sistemas de Gestión de",
-        "Energía en Edificios (BEMS)"
+        "Energía en Edificios",
+        "(BEMS)"
       ],
       "code": "L15",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": -8,
+      "angleOff": 26,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -473,15 +461,14 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": -85,
-      "labelDy": -12
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T16",
       "name": "Domótica y Hogares Inteligentes",
       "nameLines": [
-        "Domótica y",
-        "Hogares Inteligentes"
+        "Domótica y Hogares Inteligentes"
       ],
       "code": "L16",
       "sectorId": "D4",
@@ -496,8 +483,7 @@
         "impact": "Alto",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 65,
-      "labelDy": 18
+      "labelDy": 22
     },
     {
       "id": "T17",
@@ -509,8 +495,7 @@
       "code": "L17",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": 28,
-      "labelDy": -18,
+      "angleOff": 6,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -520,14 +505,14 @@
         "impact": "Medio",
         "horizon": "Corto (1-3 años)"
       },
-      "labelDx": 35
+      "labelDx": -20,
+      "labelDy": -24
     },
     {
       "id": "T18",
       "name": "Gobernanza y Privacidad de Datos",
       "nameLines": [
-        "Gobernanza y Privacidad",
-        "de Datos"
+        "Gobernanza y Privacidad de Datos"
       ],
       "code": "L18",
       "sectorId": "D5",
@@ -541,7 +526,8 @@
       "metadata": {
         "impact": "Regulatorio",
         "horizon": "Medio (2-5 años)"
-      }
+      },
+      "labelDy": 22
     }
   ],
   "scales": [

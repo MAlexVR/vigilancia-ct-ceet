@@ -54,7 +54,7 @@ export const electricidad: ReadyArea = {
       headerSubtitle: "Electricidad · Radar y Mapa de Trayectoria · SENA · 2026-2036",
       radarTitle: "Radar Tecnológico — Electricidad CEET 2026-2036",
       radarSource:
-        "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
       sidebarDescription:
         "Aplicación web interactiva de vigilancia científico-tecnológica para el área de electricidad del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA.",
       mobileIntro: "Vigilancia científico-tecnológica — Electricidad CEET 2026-2036",

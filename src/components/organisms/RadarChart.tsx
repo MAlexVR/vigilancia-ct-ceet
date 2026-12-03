@@ -203,6 +203,13 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
           const pos = polarToXY(CX, CY, labelR, midAngle);
 
           let textX = pos.x;
+          // A title centred above the circle grows upwards, so its extra lines
+          // never run into the outermost ring caption.
+          const extraHeight = ((s.labelLines?.length ?? 1) - 1) * 12 * 1.2;
+          const textY =
+            Math.abs(pos.x - CX) <= 60 && pos.y < CY
+              ? Math.min(pos.y, CY - outerRadius - 8 - extraHeight)
+              : pos.y;
           const shift = 60;
           if (pos.x > CX + 60) textX += shift;
           else if (pos.x < CX - 60) textX -= shift;
@@ -213,7 +220,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
             <text
               key={`sl-${s.id}`}
               x={textX}
-              y={pos.y}
+              y={textY}
               textAnchor="middle"
               fill={isActive ? s.color : "#9e9e9e"}
               fontSize={12}

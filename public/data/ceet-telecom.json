@@ -137,13 +137,13 @@
       "id": "T01",
       "name": "Machine Learning / Deep Learning para Optimización",
       "nameLines": [
-        "Machine Learning / Deep Learning",
-        "para Optimización"
+        "Machine Learning / Deep",
+        "Learning para Optimización"
       ],
       "code": "L04",
       "sectorId": "D1",
       "ringId": "adopt",
-      "angleOff": 0,
+      "angleOff": -12,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -152,7 +152,9 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Corto (1-2 años)"
-      }
+      },
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T02",
@@ -164,7 +166,7 @@
       "code": "L02",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": 10,
+      "angleOff": -6,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -173,7 +175,8 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T03",
@@ -185,7 +188,7 @@
       "code": "L01",
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": -24,
+      "angleOff": 12,
       "maturity": {
         "scaleId": "trl",
         "value": 4
@@ -194,7 +197,9 @@
       "metadata": {
         "impact": "Disruptivo",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T04",
@@ -206,7 +211,7 @@
       "code": "L03",
       "sectorId": "D1",
       "ringId": "assess",
-      "angleOff": 15,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 3
@@ -215,7 +220,8 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (3-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T05",
@@ -227,7 +233,7 @@
       "code": "L05",
       "sectorId": "D1",
       "ringId": "monitor",
-      "angleOff": 15,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 2
@@ -236,19 +242,20 @@
       "metadata": {
         "impact": "Exploratorio",
         "horizon": "Largo (5-10 años)"
-      }
+      },
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T06",
       "name": "5G-Advanced (3GPP Releases 18-19)",
       "nameLines": [
-        "5G-Advanced",
-        "(3GPP Releases 18-19)"
+        "5G-Advanced (3GPP Releases 18-19)"
       ],
       "code": "L06",
       "sectorId": "D2",
       "ringId": "adopt",
-      "angleOff": -15,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -258,20 +265,19 @@
         "impact": "Alto",
         "horizon": "Corto (1-2 años)"
       },
-      "labelDx": 35,
-      "labelDy": 24
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T07",
       "name": "Acceso Fijo Inalámbrico (FWA)",
       "nameLines": [
-        "FWA",
-        ""
+        "FWA"
       ],
       "code": "L09",
       "sectorId": "D2",
       "ringId": "adopt",
-      "angleOff": 30,
+      "angleOff": 20,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -281,20 +287,19 @@
         "impact": "Medio",
         "horizon": "Corto (1-2 años)"
       },
-      "labelDx": -45,
-      "labelDy": -12
+      "labelDx": -20,
+      "labelDy": 4
     },
     {
       "id": "T08",
       "name": "Redes Ópticas Avanzadas (F5G/F6G)",
       "nameLines": [
-        "Redes Ópticas Avanzadas",
-        "(F5G/F6G)"
+        "Redes Ópticas Avanzadas (F5G/F6G)"
       ],
       "code": "L10",
       "sectorId": "D2",
       "ringId": "trial",
-      "angleOff": -30,
+      "angleOff": -28,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -303,7 +308,9 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T09",
@@ -315,7 +322,7 @@
       "code": "L08",
       "sectorId": "D2",
       "ringId": "trial",
-      "angleOff": 18,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 5
@@ -324,7 +331,8 @@
       "metadata": {
         "impact": "Disruptivo",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T10",
@@ -345,19 +353,19 @@
       "metadata": {
         "impact": "Disruptivo",
         "horizon": "Largo (2030+)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T11",
       "name": "SDN/NFV y Redes Cloud-Native",
       "nameLines": [
-        "SDN/NFV y",
-        "Redes Cloud-Native"
+        "SDN/NFV y Redes Cloud-Native"
       ],
       "code": "L12",
       "sectorId": "D3",
       "ringId": "adopt",
-      "angleOff": 18,
+      "angleOff": 4,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -367,20 +375,19 @@
         "impact": "Alto",
         "horizon": "Corto (1-2 años)"
       },
-      "labelDx": -55,
-      "labelDy": -16
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T12",
       "name": "Open RAN / Desagregación de la RAN",
       "nameLines": [
-        "Open RAN /",
-        "Desagregación de la RAN"
+        "Open RAN / Desagregación de la RAN"
       ],
       "code": "L11",
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": 5,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -389,7 +396,9 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T13",
@@ -410,19 +419,19 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-3 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T14",
       "name": "Network Slicing End-to-End",
       "nameLines": [
-        "Network Slicing",
-        "End-to-End"
+        "Network Slicing End-to-End"
       ],
       "code": "L14",
       "sectorId": "D3",
       "ringId": "assess",
-      "angleOff": 15,
+      "angleOff": -8,
       "maturity": {
         "scaleId": "trl",
         "value": 4
@@ -431,7 +440,8 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (3-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T15",
@@ -443,7 +453,7 @@
       "code": "L15",
       "sectorId": "D3",
       "ringId": "monitor",
-      "angleOff": -12,
+      "angleOff": -6,
       "maturity": {
         "scaleId": "trl",
         "value": 2
@@ -452,7 +462,8 @@
       "metadata": {
         "impact": "Exploratorio",
         "horizon": "Largo (5-8 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T16",
@@ -464,7 +475,7 @@
       "code": "L17",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": -15,
+      "angleOff": 20,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -473,7 +484,9 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (2-4 años)"
-      }
+      },
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T17",
@@ -485,7 +498,7 @@
       "code": "L16",
       "sectorId": "D4",
       "ringId": "assess",
-      "angleOff": 8,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 4
@@ -494,7 +507,8 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (3-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T18",
@@ -506,7 +520,7 @@
       "code": "L19",
       "sectorId": "D4",
       "ringId": "trial",
-      "angleOff": 15,
+      "angleOff": -2,
       "maturity": {
         "scaleId": "trl",
         "value": 5
@@ -515,7 +529,9 @@
       "metadata": {
         "impact": "Social Alto",
         "horizon": "Continuo"
-      }
+      },
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "T19",
@@ -536,7 +552,8 @@
       "metadata": {
         "impact": "Disruptivo",
         "horizon": "Largo (5-10 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T20",
@@ -548,7 +565,7 @@
       "code": "L21",
       "sectorId": "D5",
       "ringId": "trial",
-      "angleOff": -13,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -557,19 +574,20 @@
       "metadata": {
         "impact": "Crítico",
         "horizon": "Corto (1-2 años)"
-      }
+      },
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "T21",
       "name": "Redes Verdes / Eficiencia Energética",
       "nameLines": [
-        "Redes Verdes /",
-        "Eficiencia Energética"
+        "Redes Verdes / Eficiencia Energética"
       ],
       "code": "L23",
       "sectorId": "D5",
       "ringId": "trial",
-      "angleOff": 18,
+      "angleOff": 24,
       "maturity": {
         "scaleId": "trl",
         "value": 4
@@ -578,19 +596,19 @@
       "metadata": {
         "impact": "Alto",
         "horizon": "Medio (3-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T22",
       "name": "Criptografía Post-Cuántica (PQC)",
       "nameLines": [
-        "Criptografía",
-        "Post-Cuántica (PQC)"
+        "Criptografía Post-Cuántica (PQC)"
       ],
       "code": "L22",
       "sectorId": "D5",
       "ringId": "assess",
-      "angleOff": -10,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 3
@@ -599,14 +617,14 @@
       "metadata": {
         "impact": "Crítico",
         "horizon": "Medio (3-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T23",
       "name": "Gobernanza de Datos / IA Responsable",
       "nameLines": [
-        "Gobernanza de Datos /",
-        "IA Responsable"
+        "Gobernanza de Datos / IA Responsable"
       ],
       "code": "L25",
       "sectorId": "D5",
@@ -620,19 +638,19 @@
       "metadata": {
         "impact": "Regulatorio",
         "horizon": "Medio (2-5 años)"
-      }
+      },
+      "labelDy": 22
     },
     {
       "id": "T24",
       "name": "Blockchain para Telecomunicaciones",
       "nameLines": [
-        "Blockchain para",
-        "Telecomunicaciones"
+        "Blockchain para Telecomunicaciones"
       ],
       "code": "L24",
       "sectorId": "D5",
       "ringId": "monitor",
-      "angleOff": -8,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 2
@@ -641,7 +659,8 @@
       "metadata": {
         "impact": "Exploratorio",
         "horizon": "Largo (5-8 años)"
-      }
+      },
+      "labelDy": 22
     }
   ],
   "scales": [

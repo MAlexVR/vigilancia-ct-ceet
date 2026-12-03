@@ -3,7 +3,7 @@
   "id": "ceet-teleinformatica",
   "title": "Radar Tecnológico — Teleinformática CEET 2026-2036",
   "subtitle": "Software y Producción de Contenidos Digitales · CEET · SENA",
-  "attribution": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+  "attribution": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
   "rings": [
     {
       "id": "adopt",
@@ -68,7 +68,7 @@
       "label": "ACELERACIÓN DE LA INTELIGENCIA ARTIFICIAL (Superciclo IA)",
       "shortLabel": "D1",
       "labelLines": [
-        "ACELERACIÓN DE LA",
+        "D1: ACELERACIÓN DE LA",
         "INTELIGENCIA ARTIFICIAL",
         "(Superciclo IA)"
       ],
@@ -83,7 +83,7 @@
       "label": "DATO COMO INFRAESTRUCTURA ESTRATÉGICA",
       "shortLabel": "D2",
       "labelLines": [
-        "DATO COMO",
+        "D2: DATO COMO",
         "INFRAESTRUCTURA",
         "ESTRATÉGICA"
       ],
@@ -98,7 +98,7 @@
       "label": "INGENIERÍA DE SOFTWARE AUMENTADA POR IA",
       "shortLabel": "D3",
       "labelLines": [
-        "INGENIERÍA DE SOFTWARE",
+        "D3: INGENIERÍA DE SOFTWARE",
         "AUMENTADA POR IA"
       ],
       "startAngle": 0,
@@ -112,7 +112,7 @@
       "label": "CONVERGENCIA CIBERFÍSICA Y AUMENTO HUMANO",
       "shortLabel": "D4",
       "labelLines": [
-        "CONVERGENCIA",
+        "D4: CONVERGENCIA",
         "CIBERFÍSICA Y AUMENTO",
         "HUMANO"
       ],
@@ -127,7 +127,7 @@
       "label": "CONFIANZA DIGITAL, SOBERANÍA Y GOBERNANZA",
       "shortLabel": "D5",
       "labelLines": [
-        "CONFIANZA DIGITAL,",
+        "D5: CONFIANZA DIGITAL,",
         "SOBERANÍA Y GOBERNANZA"
       ],
       "startAngle": 120,
@@ -141,7 +141,7 @@
       "label": "Experiencias Inmersivas y Espaciales",
       "shortLabel": "D6",
       "labelLines": [
-        "Experiencias Inmersivas",
+        "D6: Experiencias Inmersivas",
         "y Espaciales"
       ],
       "startAngle": 180,
@@ -157,13 +157,12 @@
       "code": "L01",
       "name": "Modelos Fundacionales e IA Generativa (GenAI)",
       "nameLines": [
-        "Modelos Fundacionales",
-        "e IA Generativa",
-        "(GenAI)"
+        "Modelos Fundacionales e",
+        "IA Generativa (GenAI)"
       ],
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": -23.0,
+      "angleOff": -24,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -194,8 +193,8 @@
           "horizon"
         ]
       },
-      "labelDx": 12,
-      "labelDy": 63
+      "labelDx": -20,
+      "labelDy": -24
     },
     {
       "id": "L02",
@@ -207,7 +206,7 @@
       ],
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": 0.0,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -238,8 +237,7 @@
           "horizon"
         ]
       },
-      "labelDx": 72,
-      "labelDy": 78
+      "labelDy": 22
     },
     {
       "id": "L03",
@@ -247,12 +245,11 @@
       "name": "Aprendizaje Automático Aplicado (ML/DL) y AutoML",
       "nameLines": [
         "Aprendizaje Automático",
-        "Aplicado (ML/DL) y",
-        "AutoML"
+        "Aplicado (ML/DL) y AutoML"
       ],
       "sectorId": "D1",
       "ringId": "adopt",
-      "angleOff": 18,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -283,8 +280,7 @@
           "horizon"
         ]
       },
-      "labelDx": -24,
-      "labelDy": 66
+      "labelDy": 22
     },
     {
       "id": "L04",
@@ -298,7 +294,7 @@
       ],
       "sectorId": "D1",
       "ringId": "trial",
-      "angleOff": 23.0,
+      "angleOff": 24,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -329,8 +325,7 @@
           "horizon"
         ]
       },
-      "labelDx": -60,
-      "labelDy": -99
+      "labelDy": -46
     },
     {
       "id": "L05",
@@ -342,7 +337,7 @@
       ],
       "sectorId": "D1",
       "ringId": "assess",
-      "angleOff": 18,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -373,8 +368,7 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": -69
+      "labelDy": 22
     },
     {
       "id": "L06",
@@ -418,20 +412,19 @@
           "horizon"
         ]
       },
-      "labelDx": 36,
-      "labelDy": -45
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L07",
       "code": "L07",
       "name": "MLOps / DataOps y Feature Stores",
       "nameLines": [
-        "MLOps / DataOps y",
-        "Feature Stores"
+        "MLOps / DataOps y Feature Stores"
       ],
       "sectorId": "D2",
       "ringId": "trial",
-      "angleOff": -23.0,
+      "angleOff": -20,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -462,21 +455,19 @@
           "horizon"
         ]
       },
-      "labelDx": 24,
-      "labelDy": -33
+      "labelDy": 22
     },
     {
       "id": "L08",
       "code": "L08",
       "name": "Observabilidad y Gobernanza de Datos (DataGovOps)",
       "nameLines": [
-        "Observabilidad y",
-        "Gobernanza de Datos",
-        "(DataGovOps)"
+        "Observabilidad y Gobernanza de",
+        "Datos (DataGovOps)"
       ],
       "sectorId": "D2",
       "ringId": "assess",
-      "angleOff": -23.0,
+      "angleOff": -12,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -507,22 +498,20 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": -45
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L09",
       "code": "L09",
       "name": "Analítica Aumentada e Inteligencia Decisional (Decision Intelligence)",
       "nameLines": [
-        "Analítica Aumentada e",
-        "Inteligencia",
-        "Decisional (Decision",
-        "Intelligence)"
+        "Analítica Aumentada e Inteligencia",
+        "Decisional (Decision Intelligence)"
       ],
       "sectorId": "D2",
       "ringId": "assess",
-      "angleOff": 23.0,
+      "angleOff": 12,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -553,20 +542,18 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L10",
       "code": "L10",
       "name": "Datos Sintéticos y Bases Vectoriales",
       "nameLines": [
-        "Datos Sintéticos y",
-        "Bases Vectoriales"
+        "Datos Sintéticos y Bases Vectoriales"
       ],
       "sectorId": "D2",
       "ringId": "trial",
-      "angleOff": 23.0,
+      "angleOff": -2,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -597,21 +584,20 @@
           "horizon"
         ]
       },
-      "labelDx": 42,
-      "labelDy": -42
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "L11",
       "code": "L11",
       "name": "Desarrollo AI-Native y Generación de Código (Vibe Coding)",
       "nameLines": [
-        "Desarrollo AI-Native y",
-        "Generación de Código",
-        "(Vibe Coding)"
+        "Desarrollo AI-Native y Generación de",
+        "Código (Vibe Coding)"
       ],
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": -23.0,
+      "angleOff": -20,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -642,8 +628,7 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L12",
@@ -656,7 +641,7 @@
       ],
       "sectorId": "D3",
       "ringId": "adopt",
-      "angleOff": -23.0,
+      "angleOff": 16,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -687,8 +672,8 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 87
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L13",
@@ -700,7 +685,7 @@
       ],
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": 0.0,
+      "angleOff": 2,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -731,20 +716,18 @@
           "horizon"
         ]
       },
-      "labelDx": 30,
-      "labelDy": 45
+      "labelDy": 22
     },
     {
       "id": "L14",
       "code": "L14",
       "name": "AIOps, Observabilidad y FinOps",
       "nameLines": [
-        "AIOps, Observabilidad",
-        "y FinOps"
+        "AIOps, Observabilidad y FinOps"
       ],
       "sectorId": "D3",
       "ringId": "trial",
-      "angleOff": 23.0,
+      "angleOff": 20,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -775,21 +758,19 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L15",
       "code": "L15",
       "name": "Arquitecturas Cloud-Native y Serverless",
       "nameLines": [
-        "Arquitecturas",
-        "Cloud-Native y",
+        "Arquitecturas Cloud-Native y",
         "Serverless"
       ],
       "sectorId": "D3",
       "ringId": "adopt",
-      "angleOff": 23.0,
+      "angleOff": -2,
       "maturity": {
         "scaleId": "trl",
         "value": 9
@@ -820,20 +801,18 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 72
+      "labelDy": -24
     },
     {
       "id": "L16",
       "code": "L16",
       "name": "Gemelos Digitales y Simulación",
       "nameLines": [
-        "Gemelos Digitales y",
-        "Simulación"
+        "Gemelos Digitales y Simulación"
       ],
       "sectorId": "D4",
       "ringId": "adopt",
-      "angleOff": 0,
+      "angleOff": 24,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -864,8 +843,8 @@
           "horizon"
         ]
       },
-      "labelDx": -54,
-      "labelDy": 27
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "L17",
@@ -873,8 +852,7 @@
       "name": "Computación Espacial y Realidad Extendida (XR)",
       "nameLines": [
         "Computación Espacial y",
-        "Realidad Extendida",
-        "(XR)"
+        "Realidad Extendida (XR)"
       ],
       "sectorId": "D4",
       "ringId": "assess",
@@ -909,8 +887,7 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L18",
@@ -953,20 +930,18 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 33
+      "labelDy": 22
     },
     {
       "id": "L19",
       "code": "L19",
       "name": "IA Física y Robótica Humanoide",
       "nameLines": [
-        "IA Física y Robótica",
-        "Humanoide"
+        "IA Física y Robótica Humanoide"
       ],
       "sectorId": "D4",
       "ringId": "monitor",
-      "angleOff": -23.0,
+      "angleOff": -18,
       "maturity": {
         "scaleId": "trl",
         "value": 5
@@ -997,22 +972,20 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L20",
       "code": "L20",
       "name": "Interfaces Cerebro-Computador (BCI) y Neurotecnología",
       "nameLines": [
-        "Interfaces",
-        "Cerebro-Computador",
-        "(BCI) y",
-        "Neurotecnología"
+        "Interfaces Cerebro-Computador",
+        "(BCI) y Neurotecnología"
       ],
       "sectorId": "D4",
       "ringId": "monitor",
-      "angleOff": 23.0,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 4
@@ -1043,21 +1016,19 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L21",
       "code": "L21",
       "name": "Zero Trust y Ciberseguridad Preventiva con IA",
       "nameLines": [
-        "Zero Trust y",
-        "Ciberseguridad",
+        "Zero Trust y Ciberseguridad",
         "Preventiva con IA"
       ],
       "sectorId": "D5",
       "ringId": "trial",
-      "angleOff": -23.0,
+      "angleOff": 16,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1088,21 +1059,19 @@
           "horizon"
         ]
       },
-      "labelDx": 18,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L22",
       "code": "L22",
       "name": "Criptografía Post-Cuántica (PQC) y Crypto-Agility",
       "nameLines": [
-        "Criptografía",
-        "Post-Cuántica (PQC) y",
-        "Crypto-Agility"
+        "Criptografía Post-Cuántica",
+        "(PQC) y Crypto-Agility"
       ],
       "sectorId": "D5",
       "ringId": "trial",
-      "angleOff": 0.0,
+      "angleOff": -20,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -1133,8 +1102,8 @@
           "horizon"
         ]
       },
-      "labelDx": -30,
-      "labelDy": 27
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L23",
@@ -1142,12 +1111,11 @@
       "name": "Gobernanza de IA y Cumplimiento Regulatorio",
       "nameLines": [
         "Gobernanza de IA y",
-        "Cumplimiento",
-        "Regulatorio"
+        "Cumplimiento Regulatorio"
       ],
       "sectorId": "D5",
       "ringId": "trial",
-      "angleOff": 23.0,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -1178,21 +1146,20 @@
           "horizon"
         ]
       },
-      "labelDx": 72,
-      "labelDy": -42
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L24",
       "code": "L24",
       "name": "Computación Confidencial y Privacidad",
       "nameLines": [
-        "Computación",
-        "Confidencial y",
-        "Privacidad"
+        "Computación Confidencial",
+        "y Privacidad"
       ],
       "sectorId": "D5",
       "ringId": "assess",
-      "angleOff": -23.0,
+      "angleOff": -14,
       "maturity": {
         "scaleId": "trl",
         "value": 7
@@ -1223,21 +1190,19 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": 27
+      "labelDy": 22
     },
     {
       "id": "L25",
       "code": "L25",
       "name": "Soberanía Digital y Seguridad de Sistemas Agénticos",
       "nameLines": [
-        "Soberanía Digital y",
-        "Seguridad de Sistemas",
-        "Agénticos"
+        "Soberanía Digital y Seguridad",
+        "de Sistemas Agénticos"
       ],
       "sectorId": "D5",
       "ringId": "assess",
-      "angleOff": 23.0,
+      "angleOff": 0,
       "maturity": {
         "scaleId": "trl",
         "value": 6
@@ -1268,21 +1233,20 @@
           "horizon"
         ]
       },
-      "labelDx": 0,
-      "labelDy": -45
+      "labelDx": -20,
+      "labelDy": 22
     },
     {
       "id": "L26",
       "code": "L26",
       "name": "Producción volumétrica y video 3D con passthrough MR",
       "nameLines": [
-        "Producción volumétrica",
-        "y video 3D con",
-        "passthrough MR"
+        "Producción volumétrica y video",
+        "3D con passthrough MR"
       ],
       "sectorId": "D6",
       "ringId": "trial",
-      "angleOff": -23.0,
+      "angleOff": 20,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1322,8 +1286,8 @@
           "SL01d"
         ]
       },
-      "labelDx": 6,
-      "labelDy": 75
+      "labelDx": -48,
+      "labelDy": -24
     },
     {
       "id": "L27",
@@ -1335,7 +1299,7 @@
       ],
       "sectorId": "D6",
       "ringId": "trial",
-      "angleOff": -11.5,
+      "angleOff": -22,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1375,8 +1339,7 @@
           "SL02d"
         ]
       },
-      "labelDx": -60,
-      "labelDy": -33
+      "labelDy": 22
     },
     {
       "id": "L28",
@@ -1389,7 +1352,7 @@
       ],
       "sectorId": "D6",
       "ringId": "trial",
-      "angleOff": 0.0,
+      "angleOff": 12,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1429,17 +1392,16 @@
           "SL03d"
         ]
       },
-      "labelDx": -60,
-      "labelDy": -45
+      "labelDx": 48,
+      "labelDy": 22
     },
     {
       "id": "L29",
       "code": "L29",
       "name": "Motores 3D en tiempo real y pipelines de virtual production",
       "nameLines": [
-        "Motores 3D en tiempo",
-        "real y pipelines de",
-        "virtual production"
+        "Motores 3D en tiempo real y",
+        "pipelines de virtual production"
       ],
       "sectorId": "D6",
       "ringId": "adopt",
@@ -1483,22 +1445,21 @@
           "SL04d"
         ]
       },
-      "labelDx": 18,
-      "labelDy": 72
+      "labelDx": 20,
+      "labelDy": 22
     },
     {
       "id": "L30",
       "code": "L30",
       "name": "Mapeo espacial y anclajes persistentes en dispositivos de consumo",
       "nameLines": [
-        "Mapeo espacial y",
-        "anclajes persistentes",
-        "en dispositivos de",
+        "Mapeo espacial y anclajes",
+        "persistentes en dispositivos de",
         "consumo"
       ],
       "sectorId": "D6",
       "ringId": "trial",
-      "angleOff": 11.5,
+      "angleOff": 2,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1538,21 +1499,20 @@
           "SL05d"
         ]
       },
-      "labelDx": -12,
-      "labelDy": -84
+      "labelDx": -90,
+      "labelDy": -24
     },
     {
       "id": "L31",
       "code": "L31",
       "name": "Motion/face/eye tracking markerless y analytics XR",
       "nameLines": [
-        "Motion/face/eye",
-        "tracking markerless y",
-        "analytics XR"
+        "Motion/face/eye tracking",
+        "markerless y analytics XR"
       ],
       "sectorId": "D6",
       "ringId": "trial",
-      "angleOff": 23.0,
+      "angleOff": -6,
       "maturity": {
         "scaleId": "trl",
         "value": 8
@@ -1592,8 +1552,7 @@
           "SL06d"
         ]
       },
-      "labelDx": -12,
-      "labelDy": -102
+      "labelDy": 22
     }
   ],
   "scales": [
@@ -1653,7 +1612,7 @@
           "Scopus ASJC / WoS Categories (literatura)",
           "3GPP/IEEE/NIST/ISO (estándares)"
         ],
-        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
         "autores": [
           "Víctor Claudio Vladimir Cortés Arévalo - Vigía Tecnológico"
         ]
@@ -1678,7 +1637,7 @@
           "Scopus ASJC / WoS Categories (literatura)",
           "OpenXR/W3C/ISO-MPEG/Khronos (estándares)"
         ],
-        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
         "autores": [
           "Jhon Fernando Suárez Suárez. Vigía Tecnológico"
         ]

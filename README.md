@@ -240,7 +240,11 @@ npm run storybook        # Servidor de Storybook en el puerto 6006 (storybook de
 npm run build-storybook  # Compilación estática de Storybook (storybook build)
 ```
 
-## Historial de versiones por área
+## Historial de versiones
+
+- **Aplicativo integrado `v2.0.0`** (3 de diciembre de 2026): integración de las cuatro vigilancias, página principal, selector de área y modal de autores. El historial siguiente corresponde a las aplicaciones de origen.
+
+### Por área
 
 - **Electrónica:**
   - `v1.0.0` (2026): Radar SVG interactivo inicial (25 tecnologías), zoom/pan, filtros y exportación PNG/PDF.
