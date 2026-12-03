@@ -16,3 +16,4 @@ dist/
 etc/
 *.tsbuildinfo
 next-env.d.ts
+.atl/

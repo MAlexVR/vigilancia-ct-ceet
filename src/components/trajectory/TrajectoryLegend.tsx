@@ -30,6 +30,26 @@ export interface TrajectoryLegendProps {
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
+export function TrajectoryMaturityLegend({
+  levels,
+}: { levels: NonNullable<TrajectoryConfig["maturityLegend"]> }) {
+  return (
+    <section>
+      <h4 className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+        Madurez tecnológica
+      </h4>
+      <ul className="space-y-1.5">
+        {levels.map(({ id, label, color }) => (
+          <li key={id} className="flex items-center gap-2 text-xs">
+            <span aria-hidden className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: color }} />
+            {label}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 /**
  * Legend component showing layers and their associated colors.
  * Colors are sampled by calling `config.colorFor` with a synthetic
@@ -87,24 +107,27 @@ export function TrajectoryLegend({ config, className }: TrajectoryLegendProps) {
 
       <Separator />
 
-      {/* 2. Brecha (gap severity) section */}
-      <section>
-        <h4 className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-          Brecha
-        </h4>
-        <ul className="space-y-1.5" role="list">
-          {Object.entries(GAP_DOT_COLORS).map(([gapKey, dotColor]) => (
-            <li key={gapKey} className="flex items-center gap-2">
-              <span
-                aria-hidden="true"
-                className="h-2.5 w-2.5 shrink-0 rounded-full"
-                style={{ backgroundColor: dotColor }}
-              />
-              <span className="text-xs capitalize">{gapKey}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {config.maturityLegend ? (
+        <TrajectoryMaturityLegend levels={config.maturityLegend} />
+      ) : (
+        <section>
+          <h4 className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            Brecha
+          </h4>
+          <ul className="space-y-1.5" role="list">
+            {Object.entries(GAP_DOT_COLORS).map(([gapKey, dotColor]) => (
+              <li key={gapKey} className="flex items-center gap-2">
+                <span
+                  aria-hidden="true"
+                  className="h-2.5 w-2.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: dotColor }}
+                />
+                <span className="text-xs capitalize">{gapKey}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <Separator />
 

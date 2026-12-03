@@ -66,12 +66,15 @@ export function TrajectoryNode({ item, onSelect, selected = false, className }: 
   // Gap indicator dot (critica = red, alta = amber)
   const gapDotColor = item.gap ? GAP_DOT_COLORS[item.gap] : undefined;
 
+  const maturity = config.maturityLegend?.find((level) => level.id === item.maturity);
+
   // Build a fully descriptive aria-label
   const ariaLabel = [
     layerLabel,
     horizonLabel,
     label,
-    item.gap ? item.gap : null,
+    item.gap,
+    maturity?.label,
   ]
     .filter(Boolean)
     .join(" | ");
@@ -99,16 +102,16 @@ export function TrajectoryNode({ item, onSelect, selected = false, className }: 
       onClick={() => onSelect?.(item)}
     >
       {/* Gap severity dot — top-right corner */}
-      {gapDotColor && (
+      {(maturity || gapDotColor) && (
         <span
           aria-hidden
           title={
-            item.gap === "Crítica" || item.gap === "critica"
+            maturity?.label ?? (item.gap === "Crítica" || item.gap === "critica"
               ? "Brecha Crítica"
-              : "Brecha Alta"
+              : "Brecha Alta")
           }
           className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full shrink-0"
-          style={{ backgroundColor: gapDotColor }}
+          style={{ backgroundColor: maturity?.color ?? gapDotColor }}
         />
       )}
 

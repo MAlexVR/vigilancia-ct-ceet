@@ -45,6 +45,8 @@ export interface TrajectoryItem {
   metric?: { label: string; value: number | string };
   /** Estado de brecha / urgencia. El config decide cómo colorearlo. */
   gap?: string;
+  /** Key into the optional maturity legend; independent of gap and metric. */
+  maturity?: string;
   /** IDs de otros ítems relacionados (para cross-linking futuro). */
   relatedIds?: string[];
   /** Trazabilidad institucional (fuente del dato). */
@@ -100,7 +102,7 @@ export interface TrajectoryConfig {
    * `color` es hex opcional para acentos visuales del selector de driver.
    * `icon` es el nombre/URL del icono del driver (Lucide u otro sistema).
    */
-  drivers: { key: string; label: string; icon?: string; color?: string }[];
+  drivers: { key: string; label: string; icon?: string; color?: string; description?: string }[];
   /** Lista de swimlanes. Al menos una requerida. Sin claves duplicadas. */
   layers: TrajectoryLayer[];
   /** Lista de buckets de horizonte. Al menos uno requerido. Sin claves duplicadas. */
@@ -121,6 +123,8 @@ export interface TrajectoryConfig {
    * Retorna `null` si el ítem no debe mostrar badge.
    */
   metricBadge?: (item: TrajectoryItem) => string | null;
+  /** When present, display maturity instead of the default gap legend. */
+  maturityLegend?: { id: string; label: string; color: string }[];
   /**
    * Render-prop opcional para reemplazar el panel de detalle genérico
    * por uno específico de dominio (p. ej. TechDetail del radar para ítems L1).
@@ -136,4 +140,10 @@ export interface TrajectoryConfig {
  */
 export interface TrajectoryDataset {
   items: TrajectoryItem[];
+  references?: {
+    contexts: { title: string; subtitle: string; horizon: string; description: string }[];
+    notes: string[];
+    glossary: { term: string; definition: string }[];
+    sources: { text: string; url: string }[];
+  };
 }

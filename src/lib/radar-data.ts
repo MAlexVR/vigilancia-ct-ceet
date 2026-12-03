@@ -1,6 +1,6 @@
 import schemaJson from "../../public/data/ceet-electronica.json";
 import type { RadarSchema } from "@/core";
-import type { Ring, Sector, Technology } from "@/types/radar";
+import type { RadarMaturityBand, Ring, Sector, Technology } from "@/types/radar";
 
 // ═══════════════════════════════════════════════════════════════
 // HELPERS
@@ -41,6 +41,10 @@ export function getTrlLabel(
 ): string {
   const bucket = thresholds.find((t) => trl >= t.min);
   return bucket?.label ?? thresholds[thresholds.length - 1].label;
+}
+
+export function findTrlBand(trl: number, bands?: RadarMaturityBand[]) {
+  return bands?.find(({ min, max }) => trl >= min && trl <= max);
 }
 
 // ═══════════════════════════════════════════════════════════════

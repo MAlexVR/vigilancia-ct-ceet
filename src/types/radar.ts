@@ -49,3 +49,11 @@ export interface ActiveFilters {
   sectors: Set<number>;
   rings: Set<number>;
 }
+export interface RadarMaturityBand {
+  min: number;
+  max: number;
+  label: string;
+  title: string;
+  color: string;
+}
+

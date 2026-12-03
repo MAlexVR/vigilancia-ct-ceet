@@ -44,7 +44,10 @@ const TRL_LEVELS = [
 ];
 
 export function HelpModal({ open, onOpenChange }: HelpModalProps) {
-  const { radar, texts, horizon, trajectory } = useArea().content;
+  const { radar, radarMaturityBands, texts, horizon, trajectory } = useArea().content;
+  const trlLevels = radarMaturityBands?.map(({ min, max, title, label, color }) => ({
+    range: `TRL ${min}-${max}`, title, desc: label, color,
+  })) ?? TRL_LEVELS;
   const codes = radar.technologies.map((t) => t.code).sort();
   const lineRange = `${codes[0]}–${codes[codes.length - 1]}`;
   const driverRange = `${radar.sectors[0].id}–${radar.sectors[radar.sectors.length - 1].id}`;
@@ -84,7 +87,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
             </p>
 
             <div className="grid gap-2 text-sm border border-sena-gray-light rounded-lg p-3 bg-sena-gray-light/20">
-              {TRL_LEVELS.map((item) => (
+              {trlLevels.map((item) => (
                 <div
                   key={item.range}
                   className="grid grid-cols-[80px_1fr] gap-2 items-start"

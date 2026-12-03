@@ -3,7 +3,7 @@
 import { useContext } from "react";
 import { useStore } from "zustand/react";
 import { Technology } from "@/types/radar";
-import { getTrlColor, getTrlLabel } from "@/lib/radar-data";
+import { findTrlBand, getTrlColor, getTrlLabel } from "@/lib/radar-data";
 import { useArea } from "@/areas/context";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -80,6 +80,7 @@ interface TechDetailRenderProps {
 }
 
 function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRenderProps) {
+  const { radarMaturityBands } = useArea().content;
   if (!tech) {
     return (
       <div className="flex flex-col items-center justify-center h-full p-4 text-center">
@@ -122,7 +123,8 @@ function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRend
 
   const sector = sectors[tech.sector];
   const ring = rings[tech.ring];
-  const tempColor = getTrlColor(tech.trl);
+  const band = findTrlBand(tech.trl, radarMaturityBands);
+  const tempColor = band?.color ?? getTrlColor(tech.trl);
 
   return (
     <div className="p-4 space-y-4 animate-fade-in">
@@ -162,7 +164,7 @@ function TechDetailRender({ tech, rings, sectors, technologies }: TechDetailRend
               </span>
             </div>
             <span className="text-xs font-bold" style={{ color: tempColor }}>
-              {getTrlLabel(tech.trl)}
+              {band ? `TRL ${band.min}-${band.max} (${band.label})` : getTrlLabel(tech.trl)}
             </span>
           </div>
           {/* Bar */}

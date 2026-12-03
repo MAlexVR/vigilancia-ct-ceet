@@ -3,7 +3,7 @@
 import { useContext } from "react";
 import { useStore } from "zustand/react";
 import { Technology } from "@/types/radar";
-import { getTrlColor } from "@/lib/radar-data";
+import { findTrlBand, getTrlColor } from "@/lib/radar-data";
 import { useArea } from "@/areas/context";
 import { RadarStoreContext } from "@/core/store";
 import { useRadarSelection, useRadarFilters } from "@/core/hooks";
@@ -88,6 +88,7 @@ function NomenclatureTableRender({
   sectors,
   excludedTechnologies,
 }: NomenclatureTableRenderProps) {
+  const { radarMaturityBands } = useArea().content;
   // Group by sector
   const grouped = sectors
     .map((sector, si) => ({
@@ -123,7 +124,7 @@ function NomenclatureTableRender({
           <div className="space-y-px">
             {techs.map((tech) => {
               const isSelected = selectedTech?.id === tech.id;
-              const trlColor = getTrlColor(tech.trl);
+              const trlColor = findTrlBand(tech.trl, radarMaturityBands)?.color ?? getTrlColor(tech.trl);
               return (
                 <button
                   key={tech.id}

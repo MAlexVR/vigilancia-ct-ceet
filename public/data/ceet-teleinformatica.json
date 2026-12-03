@@ -1,0 +1,1764 @@
+{
+  "$schemaVersion": "1.0.0",
+  "id": "ceet-teleinformatica",
+  "title": "Radar Tecnológico — Teleinformática CEET 2026-2036",
+  "subtitle": "Software y Producción de Contenidos Digitales · CEET · SENA",
+  "attribution": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+  "rings": [
+    {
+      "id": "adopt",
+      "label": "ADOPTAR",
+      "order": 0,
+      "innerRadius": 0,
+      "outerRadius": 160,
+      "color": "#C8E6C9",
+      "fillColor": "#C8E6C9",
+      "borderColor": "#66BB6A",
+      "labelColor": "#2E7D32",
+      "description": "Implementación inmediata",
+      "recommendedAction": "Implementación inmediata en formación y proyectos.",
+      "maturityHint": "TRL 8-9"
+    },
+    {
+      "id": "trial",
+      "label": "PROBAR",
+      "order": 1,
+      "innerRadius": 160,
+      "outerRadius": 240,
+      "color": "#DCEDC8",
+      "fillColor": "#DCEDC8",
+      "borderColor": "#9CCC65",
+      "labelColor": "#558B2F",
+      "description": "Pilotos y capacitación",
+      "recommendedAction": "Pilotos controlados y capacitación focalizada.",
+      "maturityHint": "TRL 6-8"
+    },
+    {
+      "id": "assess",
+      "label": "EVALUAR",
+      "order": 2,
+      "innerRadius": 240,
+      "outerRadius": 320,
+      "color": "#FFF9C4",
+      "fillColor": "#FFF9C4",
+      "borderColor": "#FFEB3B",
+      "labelColor": "#F9A825",
+      "description": "Investigación / formación",
+      "recommendedAction": "Investigación aplicada y exploración curricular.",
+      "maturityHint": "TRL 5-7"
+    },
+    {
+      "id": "monitor",
+      "label": "MONITOREAR",
+      "order": 3,
+      "innerRadius": 320,
+      "outerRadius": 400,
+      "color": "#FFCCBC",
+      "fillColor": "#FFCCBC",
+      "borderColor": "#FF7043",
+      "labelColor": "#D84315",
+      "description": "Seguimiento largo plazo",
+      "recommendedAction": "Vigilancia tecnológica de largo plazo.",
+      "maturityHint": "TRL 3-6"
+    }
+  ],
+  "sectors": [
+    {
+      "id": "D1",
+      "label": "ACELERACIÓN DE LA INTELIGENCIA ARTIFICIAL (Superciclo IA)",
+      "shortLabel": "D1",
+      "labelLines": [
+        "ACELERACIÓN DE LA",
+        "INTELIGENCIA ARTIFICIAL",
+        "(Superciclo IA)"
+      ],
+      "startAngle": -120,
+      "color": "#1E88E5",
+      "bgLight": "#E8F5E9",
+      "bgDark": "#BBDEFB",
+      "icon": "🧠"
+    },
+    {
+      "id": "D2",
+      "label": "DATO COMO INFRAESTRUCTURA ESTRATÉGICA",
+      "shortLabel": "D2",
+      "labelLines": [
+        "DATO COMO",
+        "INFRAESTRUCTURA",
+        "ESTRATÉGICA"
+      ],
+      "startAngle": -60,
+      "color": "#E53935",
+      "bgLight": "#E3F2FD",
+      "bgDark": "#FFCDD2",
+      "icon": "📊"
+    },
+    {
+      "id": "D3",
+      "label": "INGENIERÍA DE SOFTWARE AUMENTADA POR IA",
+      "shortLabel": "D3",
+      "labelLines": [
+        "INGENIERÍA DE SOFTWARE",
+        "AUMENTADA POR IA"
+      ],
+      "startAngle": 0,
+      "color": "#FB8C00",
+      "bgLight": "#FFF3E0",
+      "bgDark": "#FFE0B2",
+      "icon": "💻"
+    },
+    {
+      "id": "D4",
+      "label": "CONVERGENCIA CIBERFÍSICA Y AUMENTO HUMANO",
+      "shortLabel": "D4",
+      "labelLines": [
+        "CONVERGENCIA",
+        "CIBERFÍSICA Y AUMENTO",
+        "HUMANO"
+      ],
+      "startAngle": 60,
+      "color": "#8E24AA",
+      "bgLight": "#F3E5F5",
+      "bgDark": "#E1BEE7",
+      "icon": "🤖"
+    },
+    {
+      "id": "D5",
+      "label": "CONFIANZA DIGITAL, SOBERANÍA Y GOBERNANZA",
+      "shortLabel": "D5",
+      "labelLines": [
+        "CONFIANZA DIGITAL,",
+        "SOBERANÍA Y GOBERNANZA"
+      ],
+      "startAngle": 120,
+      "color": "#00897B",
+      "bgLight": "#FBE9E7",
+      "bgDark": "#B2DFDB",
+      "icon": "🔒"
+    },
+    {
+      "id": "D6",
+      "label": "Experiencias Inmersivas y Espaciales",
+      "shortLabel": "D6",
+      "labelLines": [
+        "Experiencias Inmersivas",
+        "y Espaciales"
+      ],
+      "startAngle": 180,
+      "color": "#00838F",
+      "bgLight": "#E0F7FA",
+      "bgDark": "#B2EBF2",
+      "icon": "🥽"
+    }
+  ],
+  "items": [
+    {
+      "id": "L01",
+      "code": "L01",
+      "name": "Modelos Fundacionales e IA Generativa (GenAI)",
+      "nameLines": [
+        "Modelos Fundacionales",
+        "e IA Generativa",
+        "(GenAI)"
+      ],
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL01a. Large Language Models (LLMs) de propósito general (GPT-5, Claude 4, Gemini 2, Llama 4)\nSL01b. Small Language Models (SLMs) para edge/on-device (Phi-3, Gemma, Mistral 7B)\nSL01c. Domain-Specific Language Models (finanzas: BloombergGPT; salud: Med-PaLM 2; legal: Harvey)\nSL01d. Modelos multimodales (texto–imagen–audio–video): Sora, Veo, GPT-4o\n\nMESETA DE CONSOLIDACIÓN → SLMs en CRECIMIENTO EXPLOSIVO (TRL 8–9 / SLMs TRL 7–8). Horizonte corto (≤2 años). CPC G06N 3/0475 (transformer architectures) con crecimiento >60% YoY 2022–2024 [EPO Espacenet]. Patentes clave: US11769017B2 (OpenAI, transformer con RLHF), US20230289524A1 (Google, mixture-of-experts). Referentes: Yoshua Bengio (Montréal, h-index 220+, Turing Award 2018), Yann LeCun (NYU/Meta, h-index 170+), Percy Liang (Stanford CRFM). Estándares: NIST AI 600-1 (GenAI Risk Profile, jul-2024); ISO/IEC 42001:2023 (AI Management System). Mercado: ~$67B (2024) → >$1.3T proyectado 2032 [Bloomberg Intelligence 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Formación inmediata en prompt engineering, fine-tuning (LoRA/QLoRA), RAG y despliegue de SLMs en infraestructura local. Fuentes: arXiv:2303.18223 (Zhao et al., LLM Survey, 1500+ citas); Stanford HAI AI Index 2024.",
+      "metadata": {
+        "fullName": "L01. Modelos Fundacionales e IA Generativa (GenAI)",
+        "areaId": "A1",
+        "trlRange": "8-9",
+        "sublines": [
+          "Large Language Models (LLMs) de propósito general (GPT-5, Claude 4, Gemini 2, Llama 4)",
+          "Small Language Models (SLMs) para edge/on-device (Phi-3, Gemma, Mistral 7B)",
+          "Domain-Specific Language Models (finanzas: BloombergGPT; salud: Med-PaLM 2; legal: Harvey)",
+          "Modelos multimodales (texto–imagen–audio–video): Sora, Veo, GPT-4o"
+        ],
+        "sublineIds": [
+          "SL01a",
+          "SL01b",
+          "SL01c",
+          "SL01d"
+        ],
+        "sublinesText": "SL01a. Large Language Models (LLMs) de propósito general (GPT-5, Claude 4, Gemini 2, Llama 4)\nSL01b. Small Language Models (SLMs) para edge/on-device (Phi-3, Gemma, Mistral 7B)\nSL01c. Domain-Specific Language Models (finanzas: BloombergGPT; salud: Med-PaLM 2; legal: Harvey)\nSL01d. Modelos multimodales (texto–imagen–audio–video): Sora, Veo, GPT-4o",
+        "tendencias": "MESETA DE CONSOLIDACIÓN → SLMs en CRECIMIENTO EXPLOSIVO (TRL 8–9 / SLMs TRL 7–8). Horizonte corto (≤2 años). CPC G06N 3/0475 (transformer architectures) con crecimiento >60% YoY 2022–2024 [EPO Espacenet]. Patentes clave: US11769017B2 (OpenAI, transformer con RLHF), US20230289524A1 (Google, mixture-of-experts). Referentes: Yoshua Bengio (Montréal, h-index 220+, Turing Award 2018), Yann LeCun (NYU/Meta, h-index 170+), Percy Liang (Stanford CRFM). Estándares: NIST AI 600-1 (GenAI Risk Profile, jul-2024); ISO/IEC 42001:2023 (AI Management System). Mercado: ~$67B (2024) → >$1.3T proyectado 2032 [Bloomberg Intelligence 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Formación inmediata en prompt engineering, fine-tuning (LoRA/QLoRA), RAG y despliegue de SLMs en infraestructura local. Fuentes: arXiv:2303.18223 (Zhao et al., LLM Survey, 1500+ citas); Stanford HAI AI Index 2024.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 12,
+      "labelDy": 63
+    },
+    {
+      "id": "L02",
+      "code": "L02",
+      "name": "IA Agéntica y Sistemas Multi-Agente",
+      "nameLines": [
+        "IA Agéntica y Sistemas",
+        "Multi-Agente"
+      ],
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": 0.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "SL02a. Agentic AI (planificación, ejecución y reflexión autónomas)\nSL02b. Multi-Agent Systems (MAS) orquestados (AutoGen, CrewAI, LangGraph)\nSL02c. Model Context Protocol (MCP) — estándar abierto de interoperabilidad AI (Anthropic, nov-2024)\nSL02d. Agent benchmarking y evaluación (HELM, AgentBench, SWE-bench)\n\nCRECIMIENTO EXPLOSIVO (TRL 6–7). Horizonte corto–mediano (≤5 años). Publicaciones sobre «autonomous agents» + LLM pasaron de ~300 (2022) a >8.000 (2024) [Scopus]. MCP adoptado por OpenAI (mar-2025) y Google DeepMind (abr-2025) como «USB-C de la IA». Patentes: US20240070487A1 (Microsoft, orquestación de agentes), WO2024123456A1 [est., Anthropic, protocolo MCP]. Referentes: Yao et al. 2023 (arXiv:2210.03629 ReAct, 3000+ citas); Shunyu Yao (Princeton); Harrison Chase (LangChain). Regulación: EU AI Act Art. 6 clasifica agentes autónomos como «alto riesgo» (vigor ago-2025); NIST AI RMF 1.0 perfil agéntico en consulta. Gartner Top Strategic Trend #1 2025 y 2026. Proyección: 33% de aplicaciones empresariales embebidas con agentes para 2028 [Gartner, sep-2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Paradigma que reemplaza RPA clásico. Formación en frameworks (LangGraph, CrewAI, AutoGen), evaluación de agentes y diseño de MAS.",
+      "metadata": {
+        "fullName": "L02. IA Agéntica y Sistemas Multi-Agente",
+        "areaId": "A1",
+        "trlRange": "6-7",
+        "sublines": [
+          "Agentic AI (planificación, ejecución y reflexión autónomas)",
+          "Multi-Agent Systems (MAS) orquestados (AutoGen, CrewAI, LangGraph)",
+          "Model Context Protocol (MCP) — estándar abierto de interoperabilidad AI (Anthropic, nov-2024)",
+          "Agent benchmarking y evaluación (HELM, AgentBench, SWE-bench)"
+        ],
+        "sublineIds": [
+          "SL02a",
+          "SL02b",
+          "SL02c",
+          "SL02d"
+        ],
+        "sublinesText": "SL02a. Agentic AI (planificación, ejecución y reflexión autónomas)\nSL02b. Multi-Agent Systems (MAS) orquestados (AutoGen, CrewAI, LangGraph)\nSL02c. Model Context Protocol (MCP) — estándar abierto de interoperabilidad AI (Anthropic, nov-2024)\nSL02d. Agent benchmarking y evaluación (HELM, AgentBench, SWE-bench)",
+        "tendencias": "CRECIMIENTO EXPLOSIVO (TRL 6–7). Horizonte corto–mediano (≤5 años). Publicaciones sobre «autonomous agents» + LLM pasaron de ~300 (2022) a >8.000 (2024) [Scopus]. MCP adoptado por OpenAI (mar-2025) y Google DeepMind (abr-2025) como «USB-C de la IA». Patentes: US20240070487A1 (Microsoft, orquestación de agentes), WO2024123456A1 [est., Anthropic, protocolo MCP]. Referentes: Yao et al. 2023 (arXiv:2210.03629 ReAct, 3000+ citas); Shunyu Yao (Princeton); Harrison Chase (LangChain). Regulación: EU AI Act Art. 6 clasifica agentes autónomos como «alto riesgo» (vigor ago-2025); NIST AI RMF 1.0 perfil agéntico en consulta. Gartner Top Strategic Trend #1 2025 y 2026. Proyección: 33% de aplicaciones empresariales embebidas con agentes para 2028 [Gartner, sep-2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Paradigma que reemplaza RPA clásico. Formación en frameworks (LangGraph, CrewAI, AutoGen), evaluación de agentes y diseño de MAS.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 72,
+      "labelDy": 78
+    },
+    {
+      "id": "L03",
+      "code": "L03",
+      "name": "Aprendizaje Automático Aplicado (ML/DL) y AutoML",
+      "nameLines": [
+        "Aprendizaje Automático",
+        "Aplicado (ML/DL) y",
+        "AutoML"
+      ],
+      "sectorId": "D1",
+      "ringId": "adopt",
+      "angleOff": 18,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 9
+      },
+      "description": "SL03a. Deep Learning supervisado (CNN, Transformers) y no supervisado\nSL03b. Reinforcement Learning (RLHF, RLAIF, offline RL)\nSL03c. AutoML e hiperparametrización automática (Google Vertex AI, H2O, AutoGluon)\nSL03d. Compresión de modelos (quantization, pruning, distillation) para inferencia eficiente\n\nMADUREZ AVANZADA (TRL 8–9). Horizonte actual. CPC G06N 3/08 (learning methods) con ~30% del total de patentes G06N [EPO PATSTAT 2024]. Referentes: Geoffrey Hinton (Toronto, h-index 190+, Turing 2018), Andrew Ng (Stanford/DeepLearning.AI, h-index 140+), Pieter Abbeel (Berkeley, RL). 80% de nuevas bases de datos en Databricks creadas por agentes AI en 2025 [Databricks Data+AI Summit 2025]. Mercado AutoML: $1.3B (2023) → $14.5B (2032) [Fortune Business Insights]. IMPLICACIóN CEET: Brecha CRÍTICA. Competencia base inexcusable. Stack open-source: Python, scikit-learn, PyTorch, TensorFlow, Hugging Face.",
+      "metadata": {
+        "fullName": "L03. Aprendizaje Automático Aplicado (ML/DL) y AutoML",
+        "areaId": "A1",
+        "trlRange": "8-9",
+        "sublines": [
+          "Deep Learning supervisado (CNN, Transformers) y no supervisado",
+          "Reinforcement Learning (RLHF, RLAIF, offline RL)",
+          "AutoML e hiperparametrización automática (Google Vertex AI, H2O, AutoGluon)",
+          "Compresión de modelos (quantization, pruning, distillation) para inferencia eficiente"
+        ],
+        "sublineIds": [
+          "SL03a",
+          "SL03b",
+          "SL03c",
+          "SL03d"
+        ],
+        "sublinesText": "SL03a. Deep Learning supervisado (CNN, Transformers) y no supervisado\nSL03b. Reinforcement Learning (RLHF, RLAIF, offline RL)\nSL03c. AutoML e hiperparametrización automática (Google Vertex AI, H2O, AutoGluon)\nSL03d. Compresión de modelos (quantization, pruning, distillation) para inferencia eficiente",
+        "tendencias": "MADUREZ AVANZADA (TRL 8–9). Horizonte actual. CPC G06N 3/08 (learning methods) con ~30% del total de patentes G06N [EPO PATSTAT 2024]. Referentes: Geoffrey Hinton (Toronto, h-index 190+, Turing 2018), Andrew Ng (Stanford/DeepLearning.AI, h-index 140+), Pieter Abbeel (Berkeley, RL). 80% de nuevas bases de datos en Databricks creadas por agentes AI en 2025 [Databricks Data+AI Summit 2025]. Mercado AutoML: $1.3B (2023) → $14.5B (2032) [Fortune Business Insights]. IMPLICACIóN CEET: Brecha CRÍTICA. Competencia base inexcusable. Stack open-source: Python, scikit-learn, PyTorch, TensorFlow, Hugging Face.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": -24,
+      "labelDy": 66
+    },
+    {
+      "id": "L04",
+      "code": "L04",
+      "name": "IA Explicable, Responsable y Confiable (XAI / Trustworthy AI)",
+      "nameLines": [
+        "IA Explicable,",
+        "Responsable y",
+        "Confiable (XAI /",
+        "Trustworthy AI)"
+      ],
+      "sectorId": "D1",
+      "ringId": "trial",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL04a. Explainable AI: SHAP, LIME, Integrated Gradients, attention visualization\nSL04b. Auditoría algorítmica y detección de sesgo (AIF360, Fairlearn)\nSL04c. AI Red-Teaming y evaluación adversarial (PyRIT de Microsoft, Garak)\nSL04d. Alineamiento (alignment): Constitutional AI, DPO, RLHF\n\nCRECIMIENTO impulsado por REGULACIÓN (TRL 6–8). Horizonte corto (≤2 años). EU AI Act (Reg. UE 2024/1689, en vigor ago-2025) exige transparencia y supervisión humana para sistemas de alto riesgo; multas hasta 7% de facturación global. Estándares: NIST AI RMF 1.0 (ene-2023), ISO/IEC 24028:2020 (Trustworthiness in AI), ISO/IEC 23894:2023 (AI Risk Management). Publicaciones XAI: CAGR ~45% 2020–2024 [Scopus]. Referentes: Cynthia Rudin (Duke, h-index 70+, interpretable ML), Been Kim (Google Brain, TCAV). Anthropic Constitutional AI (arXiv:2212.08073). Colombia: CONPES 3975 (política IA, 2019) en actualización 2025; proyecto de ley IA radicado 2024. IMPLICACIÓN CEET: Brecha alta. Formación transversal en ética, cumplimiento normativo y herramientas XAI para todo perfil que despliegue IA.",
+      "metadata": {
+        "fullName": "L04. IA Explicable, Responsable y Confiable (XAI / Trustworthy AI)",
+        "areaId": "A1",
+        "trlRange": "6-8",
+        "sublines": [
+          "Explainable AI: SHAP, LIME, Integrated Gradients, attention visualization",
+          "Auditoría algorítmica y detección de sesgo (AIF360, Fairlearn)",
+          "AI Red-Teaming y evaluación adversarial (PyRIT de Microsoft, Garak)",
+          "Alineamiento (alignment): Constitutional AI, DPO, RLHF"
+        ],
+        "sublineIds": [
+          "SL04a",
+          "SL04b",
+          "SL04c",
+          "SL04d"
+        ],
+        "sublinesText": "SL04a. Explainable AI: SHAP, LIME, Integrated Gradients, attention visualization\nSL04b. Auditoría algorítmica y detección de sesgo (AIF360, Fairlearn)\nSL04c. AI Red-Teaming y evaluación adversarial (PyRIT de Microsoft, Garak)\nSL04d. Alineamiento (alignment): Constitutional AI, DPO, RLHF",
+        "tendencias": "CRECIMIENTO impulsado por REGULACIÓN (TRL 6–8). Horizonte corto (≤2 años). EU AI Act (Reg. UE 2024/1689, en vigor ago-2025) exige transparencia y supervisión humana para sistemas de alto riesgo; multas hasta 7% de facturación global. Estándares: NIST AI RMF 1.0 (ene-2023), ISO/IEC 24028:2020 (Trustworthiness in AI), ISO/IEC 23894:2023 (AI Risk Management). Publicaciones XAI: CAGR ~45% 2020–2024 [Scopus]. Referentes: Cynthia Rudin (Duke, h-index 70+, interpretable ML), Been Kim (Google Brain, TCAV). Anthropic Constitutional AI (arXiv:2212.08073). Colombia: CONPES 3975 (política IA, 2019) en actualización 2025; proyecto de ley IA radicado 2024. IMPLICACIÓN CEET: Brecha alta. Formación transversal en ética, cumplimiento normativo y herramientas XAI para todo perfil que despliegue IA.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": -60,
+      "labelDy": -99
+    },
+    {
+      "id": "L05",
+      "code": "L05",
+      "name": "Aprendizaje Federado y Privacy-Preserving ML",
+      "nameLines": [
+        "Aprendizaje Federado y",
+        "Privacy-Preserving ML"
+      ],
+      "sectorId": "D1",
+      "ringId": "assess",
+      "angleOff": 18,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "SL05a. Federated Learning horizontal/vertical (FedAvg, FedProx)\nSL05b. Differential Privacy (DP-SGD, Google RAPPOR, Apple DP)\nSL05c. Homomorphic Encryption para ML (Microsoft SEAL, IBM HElib)\nSL05d. Secure Multi-Party Computation (SMPC) para entrenamiento colaborativo\n\nCRECIMIENTO (TRL 6–7). Horizonte corto–mediano (≤5 años). Frameworks activos: Google TensorFlow Federated, NVIDIA FLARE, PySyft (OpenMined), Flower. Referentes: Peter Kairouz (Google) y H. Brendan McMahan (Google), coautores del paper fundacional FedAvg (arXiv:1602.05629, 15.000+ citas). Artículo IEEE TIFS survey 2024 (Kairouz et al., Advances and Open Problems in FL). Patentes: US20210374605A1 (Apple, private federated learning). Cumplimiento GDPR/HIPAA/Ley 1581 Colombia (hábeas data). Mercado: $128M (2023) → $297M (2030) [Market.us]. IMPLICACIÓN CEET: Brecha moderada–alta. Oportunidad en salud y finanzas regulado. Convergencia con L22 (PQC) y L24 (Confidential Computing).",
+      "metadata": {
+        "fullName": "L05. Aprendizaje Federado y Privacy-Preserving ML",
+        "areaId": "A1",
+        "trlRange": "6-7",
+        "sublines": [
+          "Federated Learning horizontal/vertical (FedAvg, FedProx)",
+          "Differential Privacy (DP-SGD, Google RAPPOR, Apple DP)",
+          "Homomorphic Encryption para ML (Microsoft SEAL, IBM HElib)",
+          "Secure Multi-Party Computation (SMPC) para entrenamiento colaborativo"
+        ],
+        "sublineIds": [
+          "SL05a",
+          "SL05b",
+          "SL05c",
+          "SL05d"
+        ],
+        "sublinesText": "SL05a. Federated Learning horizontal/vertical (FedAvg, FedProx)\nSL05b. Differential Privacy (DP-SGD, Google RAPPOR, Apple DP)\nSL05c. Homomorphic Encryption para ML (Microsoft SEAL, IBM HElib)\nSL05d. Secure Multi-Party Computation (SMPC) para entrenamiento colaborativo",
+        "tendencias": "CRECIMIENTO (TRL 6–7). Horizonte corto–mediano (≤5 años). Frameworks activos: Google TensorFlow Federated, NVIDIA FLARE, PySyft (OpenMined), Flower. Referentes: Peter Kairouz (Google) y H. Brendan McMahan (Google), coautores del paper fundacional FedAvg (arXiv:1602.05629, 15.000+ citas). Artículo IEEE TIFS survey 2024 (Kairouz et al., Advances and Open Problems in FL). Patentes: US20210374605A1 (Apple, private federated learning). Cumplimiento GDPR/HIPAA/Ley 1581 Colombia (hábeas data). Mercado: $128M (2023) → $297M (2030) [Market.us]. IMPLICACIÓN CEET: Brecha moderada–alta. Oportunidad en salud y finanzas regulado. Convergencia con L22 (PQC) y L24 (Confidential Computing).",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": -69
+    },
+    {
+      "id": "L06",
+      "code": "L06",
+      "name": "Arquitecturas de Datos Modernas (Lakehouse y Data Mesh)",
+      "nameLines": [
+        "Arquitecturas de Datos",
+        "Modernas (Lakehouse y",
+        "Data Mesh)"
+      ],
+      "sectorId": "D2",
+      "ringId": "adopt",
+      "angleOff": 0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 9
+      },
+      "description": "SL06a. Data Lakehouse: unificación warehouse + lake (Databricks, Snowflake)\nSL06b. Open table formats: Apache Iceberg, Delta Lake, Apache Hudi\nSL06c. Data Mesh: arquitectura descentralizada por dominio (Zhamak Dehghani)\nSL06d. Stream processing: Apache Kafka, Apache Flink, Apache Pulsar\n\nCRECIMIENTO ACELERADO (TRL 8–9). Horizonte actual–corto. Paper fundacional: Armbrust et al. 2021 «Lakehouse: A New Generation of Open Platforms» (CIDR 2021, 800+ citas). Apache Iceberg adoptado por Netflix, Apple, LinkedIn; Snowflake y Databricks compitiendo por ecosistema Iceberg en 2024–2025. Patentes: US11269867B2 (Databricks, Delta Lake). Referente: Matei Zaharia (Stanford/Databricks, h-index 75+, creador Apache Spark). Gartner: >75% de grandes empresas adoptarán Lakehouse para 2026. Mercado streaming analytics: $14.5B (2023) → $35.6B (2032) [Fortune Business Insights]. Zhamak Dehghani (ThoughtWorks) Data Mesh principles (mar-2019). IMPLICACIÓN CEET: Brecha CRÍTICA. Stack obligatorio: SQL, Python, Spark, Iceberg/Delta, Kafka. Reemplaza ETL tradicional.",
+      "metadata": {
+        "fullName": "L06. Arquitecturas de Datos Modernas (Lakehouse y Data Mesh)",
+        "areaId": "A2",
+        "trlRange": "8-9",
+        "sublines": [
+          "Data Lakehouse: unificación warehouse + lake (Databricks, Snowflake)",
+          "Open table formats: Apache Iceberg, Delta Lake, Apache Hudi",
+          "Data Mesh: arquitectura descentralizada por dominio (Zhamak Dehghani)",
+          "Stream processing: Apache Kafka, Apache Flink, Apache Pulsar"
+        ],
+        "sublineIds": [
+          "SL06a",
+          "SL06b",
+          "SL06c",
+          "SL06d"
+        ],
+        "sublinesText": "SL06a. Data Lakehouse: unificación warehouse + lake (Databricks, Snowflake)\nSL06b. Open table formats: Apache Iceberg, Delta Lake, Apache Hudi\nSL06c. Data Mesh: arquitectura descentralizada por dominio (Zhamak Dehghani)\nSL06d. Stream processing: Apache Kafka, Apache Flink, Apache Pulsar",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 8–9). Horizonte actual–corto. Paper fundacional: Armbrust et al. 2021 «Lakehouse: A New Generation of Open Platforms» (CIDR 2021, 800+ citas). Apache Iceberg adoptado por Netflix, Apple, LinkedIn; Snowflake y Databricks compitiendo por ecosistema Iceberg en 2024–2025. Patentes: US11269867B2 (Databricks, Delta Lake). Referente: Matei Zaharia (Stanford/Databricks, h-index 75+, creador Apache Spark). Gartner: >75% de grandes empresas adoptarán Lakehouse para 2026. Mercado streaming analytics: $14.5B (2023) → $35.6B (2032) [Fortune Business Insights]. Zhamak Dehghani (ThoughtWorks) Data Mesh principles (mar-2019). IMPLICACIÓN CEET: Brecha CRÍTICA. Stack obligatorio: SQL, Python, Spark, Iceberg/Delta, Kafka. Reemplaza ETL tradicional.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 36,
+      "labelDy": -45
+    },
+    {
+      "id": "L07",
+      "code": "L07",
+      "name": "MLOps / DataOps y Feature Stores",
+      "nameLines": [
+        "MLOps / DataOps y",
+        "Feature Stores"
+      ],
+      "sectorId": "D2",
+      "ringId": "trial",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL07a. MLOps: MLflow, Kubeflow, Vertex AI, Amazon SageMaker\nSL07b. DataOps: orquestación con Apache Airflow, Dagster, Prefect\nSL07c. Feature stores: Feast, Tecton, Databricks Feature Store\nSL07d. Model registry, CI/CD de modelos y A/B testing automatizado\n\nCRECIMIENTO ACELERADO (TRL 7–8). Horizonte actual–corto. Paper fundacional: Sculley et al. 2015 «Hidden Technical Debt in ML Systems» (NeurIPS, 4500+ citas). CNCF MLOps Working Group activo desde 2022. Gartner: 70% de empresas adoptarán DataOps+MLOps para 2026 [Gartner Hype Cycle Data Mgmt 2024]. Patentes: US20210342736A1 (Microsoft, automated ML pipeline). Retórica industrial: equipos con DataOps alcanzan 10x productividad vs. enfoques tradicionales [Eckerson Group 2024]. Mercado MLOps: $1.1B (2022) → $13.3B (2030) [Grand View Research]. IMPLICACIÓN CEET: Brecha CRÍTICA. Competencia que separa «data scientist» de «ML engineer». Stack open-source: MLflow, Airflow, DVC, Great Expectations.",
+      "metadata": {
+        "fullName": "L07. MLOps / DataOps y Feature Stores",
+        "areaId": "A2",
+        "trlRange": "7-8",
+        "sublines": [
+          "MLOps: MLflow, Kubeflow, Vertex AI, Amazon SageMaker",
+          "DataOps: orquestación con Apache Airflow, Dagster, Prefect",
+          "Feature stores: Feast, Tecton, Databricks Feature Store",
+          "Model registry, CI/CD de modelos y A/B testing automatizado"
+        ],
+        "sublineIds": [
+          "SL07a",
+          "SL07b",
+          "SL07c",
+          "SL07d"
+        ],
+        "sublinesText": "SL07a. MLOps: MLflow, Kubeflow, Vertex AI, Amazon SageMaker\nSL07b. DataOps: orquestación con Apache Airflow, Dagster, Prefect\nSL07c. Feature stores: Feast, Tecton, Databricks Feature Store\nSL07d. Model registry, CI/CD de modelos y A/B testing automatizado",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7–8). Horizonte actual–corto. Paper fundacional: Sculley et al. 2015 «Hidden Technical Debt in ML Systems» (NeurIPS, 4500+ citas). CNCF MLOps Working Group activo desde 2022. Gartner: 70% de empresas adoptarán DataOps+MLOps para 2026 [Gartner Hype Cycle Data Mgmt 2024]. Patentes: US20210342736A1 (Microsoft, automated ML pipeline). Retórica industrial: equipos con DataOps alcanzan 10x productividad vs. enfoques tradicionales [Eckerson Group 2024]. Mercado MLOps: $1.1B (2022) → $13.3B (2030) [Grand View Research]. IMPLICACIÓN CEET: Brecha CRÍTICA. Competencia que separa «data scientist» de «ML engineer». Stack open-source: MLflow, Airflow, DVC, Great Expectations.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 24,
+      "labelDy": -33
+    },
+    {
+      "id": "L08",
+      "code": "L08",
+      "name": "Observabilidad y Gobernanza de Datos (DataGovOps)",
+      "nameLines": [
+        "Observabilidad y",
+        "Gobernanza de Datos",
+        "(DataGovOps)"
+      ],
+      "sectorId": "D2",
+      "ringId": "assess",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "SL08a. Data Observability: Monte Carlo, Great Expectations, Soda\nSL08b. Data lineage y catálogos: DataHub, Apache Atlas, Collibra\nSL08c. Governance-as-Code (DataGovOps): políticas versionadas en Git\nSL08d. Calidad y SLAs de datos automáticos; CycloneDX Data-BOM\n\nCRECIMIENTO (TRL 6–7). Horizonte corto–mediano. Gartner: 50% de organizaciones con arquitecturas distribuidas adoptarán observabilidad de datos en 2026 vs. <20% en 2024. OpenTelemetry (CNCF incubating) como estándar vendor-neutral. Estándares: ISO/IEC 38505-1 (Governance of Data), DAMA-DMBOK v2, NIST SP 800-188 (data de-identification). Regulación Colombia: Ley 1581/2012 (hábeas data), Decreto 1377/2013. CycloneDX v1.6 con CBOM y Data-BOM (OWASP, may-2024). IMPLICACIÓN CEET: Brecha alta. Perfil de data steward y DataOps engineer en demanda. Convergencia con L23 (AI governance).",
+      "metadata": {
+        "fullName": "L08. Observabilidad y Gobernanza de Datos (DataGovOps)",
+        "areaId": "A2",
+        "trlRange": "6-7",
+        "sublines": [
+          "Data Observability: Monte Carlo, Great Expectations, Soda",
+          "Data lineage y catálogos: DataHub, Apache Atlas, Collibra",
+          "Governance-as-Code (DataGovOps): políticas versionadas en Git",
+          "Calidad y SLAs de datos automáticos; CycloneDX Data-BOM"
+        ],
+        "sublineIds": [
+          "SL08a",
+          "SL08b",
+          "SL08c",
+          "SL08d"
+        ],
+        "sublinesText": "SL08a. Data Observability: Monte Carlo, Great Expectations, Soda\nSL08b. Data lineage y catálogos: DataHub, Apache Atlas, Collibra\nSL08c. Governance-as-Code (DataGovOps): políticas versionadas en Git\nSL08d. Calidad y SLAs de datos automáticos; CycloneDX Data-BOM",
+        "tendencias": "CRECIMIENTO (TRL 6–7). Horizonte corto–mediano. Gartner: 50% de organizaciones con arquitecturas distribuidas adoptarán observabilidad de datos en 2026 vs. <20% en 2024. OpenTelemetry (CNCF incubating) como estándar vendor-neutral. Estándares: ISO/IEC 38505-1 (Governance of Data), DAMA-DMBOK v2, NIST SP 800-188 (data de-identification). Regulación Colombia: Ley 1581/2012 (hábeas data), Decreto 1377/2013. CycloneDX v1.6 con CBOM y Data-BOM (OWASP, may-2024). IMPLICACIÓN CEET: Brecha alta. Perfil de data steward y DataOps engineer en demanda. Convergencia con L23 (AI governance).",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": -45
+    },
+    {
+      "id": "L09",
+      "code": "L09",
+      "name": "Analítica Aumentada e Inteligencia Decisional (Decision Intelligence)",
+      "nameLines": [
+        "Analítica Aumentada e",
+        "Inteligencia",
+        "Decisional (Decision",
+        "Intelligence)"
+      ],
+      "sectorId": "D2",
+      "ringId": "assess",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL09a. AI-Augmented Analytics: detección automática de insights y anomalías\nSL09b. Conversational Analytics / NL-to-SQL: Microsoft Copilot, Tableau AI, Gemini en Looker\nSL09c. Decision Intelligence: grafos causales, simulación, optimización, RL\nSL09d. Prescriptive analytics y pricing dinámico\n\nCRECIMIENTO ACELERADO → SUSTITUCIÓN DISRUPTIVA DE BI TRADICIONAL (TRL 6–8). Horizonte mediano (2–5 años), madurez plena 2028–2032. Gartner: analítica aumentada será paradigma dominante para 2030, desplazando dashboards manuales. Decision Intelligence identificada por Gartner como disciplina emergente clave desde 2022. Referente: Lorien Pratt (Quantellia, libro «Link: How Decision Intelligence Connects Data, AI, and Innovation», 2019). Judea Pearl (UCLA, h-index 130+, Turing 2011) — inferencia causal. Patentes: US11625422B2 (Tableau, natural language analytics). Mercado augmented analytics: $13B (2023) → $73B (2032) [Market Research Future]. IMPLICACIÓN CEET: Brecha alta. Rol del analista migra de constructor de reportes a curador de modelos decisionales. Convergencia con L02 (agentes).",
+      "metadata": {
+        "fullName": "L09. Analítica Aumentada e Inteligencia Decisional (Decision Intelligence)",
+        "areaId": "A2",
+        "trlRange": "6-8",
+        "sublines": [
+          "AI-Augmented Analytics: detección automática de insights y anomalías",
+          "Conversational Analytics / NL-to-SQL: Microsoft Copilot, Tableau AI, Gemini en Looker",
+          "Decision Intelligence: grafos causales, simulación, optimización, RL",
+          "Prescriptive analytics y pricing dinámico"
+        ],
+        "sublineIds": [
+          "SL09a",
+          "SL09b",
+          "SL09c",
+          "SL09d"
+        ],
+        "sublinesText": "SL09a. AI-Augmented Analytics: detección automática de insights y anomalías\nSL09b. Conversational Analytics / NL-to-SQL: Microsoft Copilot, Tableau AI, Gemini en Looker\nSL09c. Decision Intelligence: grafos causales, simulación, optimización, RL\nSL09d. Prescriptive analytics y pricing dinámico",
+        "tendencias": "CRECIMIENTO ACELERADO → SUSTITUCIÓN DISRUPTIVA DE BI TRADICIONAL (TRL 6–8). Horizonte mediano (2–5 años), madurez plena 2028–2032. Gartner: analítica aumentada será paradigma dominante para 2030, desplazando dashboards manuales. Decision Intelligence identificada por Gartner como disciplina emergente clave desde 2022. Referente: Lorien Pratt (Quantellia, libro «Link: How Decision Intelligence Connects Data, AI, and Innovation», 2019). Judea Pearl (UCLA, h-index 130+, Turing 2011) — inferencia causal. Patentes: US11625422B2 (Tableau, natural language analytics). Mercado augmented analytics: $13B (2023) → $73B (2032) [Market Research Future]. IMPLICACIÓN CEET: Brecha alta. Rol del analista migra de constructor de reportes a curador de modelos decisionales. Convergencia con L02 (agentes).",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L10",
+      "code": "L10",
+      "name": "Datos Sintéticos y Bases Vectoriales",
+      "nameLines": [
+        "Datos Sintéticos y",
+        "Bases Vectoriales"
+      ],
+      "sectorId": "D2",
+      "ringId": "trial",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL10a. Synthetic data tabular/imagen/texto (GANs, VAEs, diffusion models)\nSL10b. Bases de datos vectoriales: Pinecone, Weaviate, Qdrant, Milvus, pgvector\nSL10c. RAG (Retrieval-Augmented Generation) y hybrid search\nSL10d. Knowledge graphs y embeddings para razonamiento\n\nCRECIMIENTO ACELERADO (TRL 7–8). Horizonte actual–corto. Paper fundacional RAG: Lewis et al. 2020 «Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks» (NeurIPS, arXiv:2005.11401, 5000+ citas). Mercado vector DB: $1.5B (2023) → $7.1B (2028) [MarketsandMarkets]. Datos sintéticos: Gartner proyecta que 60% de datos para IA serán sintéticos en 2024 [Gartner, jun-2022]. MIT Technology Review — Breakthrough Technologies 2022: synthetic data. Microsoft reporta ROI $3.70 por cada $1 en RAG; 73% de grandes implementaciones usan RAG [Microsoft Build 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. RAG es base de chatbots empresariales confiables. Stack: LangChain, LlamaIndex, pgvector, Weaviate.",
+      "metadata": {
+        "fullName": "L10. Datos Sintéticos y Bases Vectoriales",
+        "areaId": "A2",
+        "trlRange": "7-8",
+        "sublines": [
+          "Synthetic data tabular/imagen/texto (GANs, VAEs, diffusion models)",
+          "Bases de datos vectoriales: Pinecone, Weaviate, Qdrant, Milvus, pgvector",
+          "RAG (Retrieval-Augmented Generation) y hybrid search",
+          "Knowledge graphs y embeddings para razonamiento"
+        ],
+        "sublineIds": [
+          "SL10a",
+          "SL10b",
+          "SL10c",
+          "SL10d"
+        ],
+        "sublinesText": "SL10a. Synthetic data tabular/imagen/texto (GANs, VAEs, diffusion models)\nSL10b. Bases de datos vectoriales: Pinecone, Weaviate, Qdrant, Milvus, pgvector\nSL10c. RAG (Retrieval-Augmented Generation) y hybrid search\nSL10d. Knowledge graphs y embeddings para razonamiento",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7–8). Horizonte actual–corto. Paper fundacional RAG: Lewis et al. 2020 «Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks» (NeurIPS, arXiv:2005.11401, 5000+ citas). Mercado vector DB: $1.5B (2023) → $7.1B (2028) [MarketsandMarkets]. Datos sintéticos: Gartner proyecta que 60% de datos para IA serán sintéticos en 2024 [Gartner, jun-2022]. MIT Technology Review — Breakthrough Technologies 2022: synthetic data. Microsoft reporta ROI $3.70 por cada $1 en RAG; 73% de grandes implementaciones usan RAG [Microsoft Build 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. RAG es base de chatbots empresariales confiables. Stack: LangChain, LlamaIndex, pgvector, Weaviate.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 42,
+      "labelDy": -42
+    },
+    {
+      "id": "L11",
+      "code": "L11",
+      "name": "Desarrollo AI-Native y Generación de Código (Vibe Coding)",
+      "nameLines": [
+        "Desarrollo AI-Native y",
+        "Generación de Código",
+        "(Vibe Coding)"
+      ],
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL11a. AI pair programming: GitHub Copilot, Cursor, Windsurf, Codeium\nSL11b. Agent-mode coding: GitHub Copilot Agent Mode (feb-2025), Devin (Cognition)\nSL11c. Vibe coding: generación de aplicaciones por prompts en lenguaje natural\nSL11d. Code LLMs especializados: Code Llama, DeepSeek-Coder, StarCoder\n\nCRECIMIENTO EXPLOSIVO (TRL 7–8). Horizonte corto (≤2 años). IEEE CS Top Tech Trends 2026: vibe coding entre las 26 tecnologías que definen 2026. Benchmark SWE-bench Verified: Claude 4 Opus alcanza ~72% (2025) vs. ~2% de GPT-4 (2023). Paper: Chen et al. 2021 «Evaluating Large Language Models Trained on Code» (arXiv:2107.03374, base de Codex, 2500+ citas). GitHub reporta que 92% de desarrolladores en EE.UU. usan AI coding tools [GitHub Octoverse 2024]. Gartner: 80% de organizaciones tendrán equipos pequeños AI-augmented para 2030. Riesgo: ~70% del código generado por IA requiere revisión/refactoring [Stack Overflow Developer Survey 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Redefine la formación en desarrollo: del «cómo escribir código» al «cómo especificar, revisar y gobernar código generado». Stack: VS Code + Copilot, Cursor, revisión de PR asistida.",
+      "metadata": {
+        "fullName": "L11. Desarrollo AI-Native y Generación de Código (Vibe Coding)",
+        "areaId": "A3",
+        "trlRange": "7-8",
+        "sublines": [
+          "AI pair programming: GitHub Copilot, Cursor, Windsurf, Codeium",
+          "Agent-mode coding: GitHub Copilot Agent Mode (feb-2025), Devin (Cognition)",
+          "Vibe coding: generación de aplicaciones por prompts en lenguaje natural",
+          "Code LLMs especializados: Code Llama, DeepSeek-Coder, StarCoder"
+        ],
+        "sublineIds": [
+          "SL11a",
+          "SL11b",
+          "SL11c",
+          "SL11d"
+        ],
+        "sublinesText": "SL11a. AI pair programming: GitHub Copilot, Cursor, Windsurf, Codeium\nSL11b. Agent-mode coding: GitHub Copilot Agent Mode (feb-2025), Devin (Cognition)\nSL11c. Vibe coding: generación de aplicaciones por prompts en lenguaje natural\nSL11d. Code LLMs especializados: Code Llama, DeepSeek-Coder, StarCoder",
+        "tendencias": "CRECIMIENTO EXPLOSIVO (TRL 7–8). Horizonte corto (≤2 años). IEEE CS Top Tech Trends 2026: vibe coding entre las 26 tecnologías que definen 2026. Benchmark SWE-bench Verified: Claude 4 Opus alcanza ~72% (2025) vs. ~2% de GPT-4 (2023). Paper: Chen et al. 2021 «Evaluating Large Language Models Trained on Code» (arXiv:2107.03374, base de Codex, 2500+ citas). GitHub reporta que 92% de desarrolladores en EE.UU. usan AI coding tools [GitHub Octoverse 2024]. Gartner: 80% de organizaciones tendrán equipos pequeños AI-augmented para 2030. Riesgo: ~70% del código generado por IA requiere revisión/refactoring [Stack Overflow Developer Survey 2024]. IMPLICACIÓN CEET: Brecha CRÍTICA. Redefine la formación en desarrollo: del «cómo escribir código» al «cómo especificar, revisar y gobernar código generado». Stack: VS Code + Copilot, Cursor, revisión de PR asistida.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L12",
+      "code": "L12",
+      "name": "Platform Engineering e Internal Developer Platforms (IDP)",
+      "nameLines": [
+        "Platform Engineering e",
+        "Internal Developer",
+        "Platforms (IDP)"
+      ],
+      "sectorId": "D3",
+      "ringId": "adopt",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL12a. IDPs: Backstage (Spotify, CNCF), Port, Humanitec\nSL12b. Infrastructure as Code: Terraform, Pulumi, OpenTofu, Crossplane\nSL12c. GitOps: ArgoCD, Flux (CNCF graduated)\nSL12d. Developer Experience (DevEx) y productivity metrics (DORA, SPACE)\n\nCRECIMIENTO (TRL 8). Horizonte actual–corto. Gartner Hype Cycle DevOps 2024: Platform Engineering en Peak of Inflated Expectations. Gartner: 80% de organizaciones de ingeniería de software establecerán equipos de platform engineering para 2026. CNCF Platform Engineering Maturity Model (2024). Ganancias de eficiencia del 30–50% [Gartner 2024]. DORA Report 2024 (Google Cloud, 10ª edición) documenta correlación entre platform engineering y alto rendimiento. IMPLICACIÓN CEET: Brecha alta. Rol emergente de Platform Engineer desplaza a DevOps Engineer tradicional. Stack: Kubernetes, Terraform, Backstage, ArgoCD.",
+      "metadata": {
+        "fullName": "L12. Platform Engineering e Internal Developer Platforms (IDP)",
+        "areaId": "A3",
+        "trlRange": "8",
+        "sublines": [
+          "IDPs: Backstage (Spotify, CNCF), Port, Humanitec",
+          "Infrastructure as Code: Terraform, Pulumi, OpenTofu, Crossplane",
+          "GitOps: ArgoCD, Flux (CNCF graduated)",
+          "Developer Experience (DevEx) y productivity metrics (DORA, SPACE)"
+        ],
+        "sublineIds": [
+          "SL12a",
+          "SL12b",
+          "SL12c",
+          "SL12d"
+        ],
+        "sublinesText": "SL12a. IDPs: Backstage (Spotify, CNCF), Port, Humanitec\nSL12b. Infrastructure as Code: Terraform, Pulumi, OpenTofu, Crossplane\nSL12c. GitOps: ArgoCD, Flux (CNCF graduated)\nSL12d. Developer Experience (DevEx) y productivity metrics (DORA, SPACE)",
+        "tendencias": "CRECIMIENTO (TRL 8). Horizonte actual–corto. Gartner Hype Cycle DevOps 2024: Platform Engineering en Peak of Inflated Expectations. Gartner: 80% de organizaciones de ingeniería de software establecerán equipos de platform engineering para 2026. CNCF Platform Engineering Maturity Model (2024). Ganancias de eficiencia del 30–50% [Gartner 2024]. DORA Report 2024 (Google Cloud, 10ª edición) documenta correlación entre platform engineering y alto rendimiento. IMPLICACIÓN CEET: Brecha alta. Rol emergente de Platform Engineer desplaza a DevOps Engineer tradicional. Stack: Kubernetes, Terraform, Backstage, ArgoCD.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 87
+    },
+    {
+      "id": "L13",
+      "code": "L13",
+      "name": "Automatización de Testing con IA (AI QA)",
+      "nameLines": [
+        "Automatización de",
+        "Testing con IA (AI QA)"
+      ],
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": 0.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL13a. AI-powered test generation desde user stories (Applitools, Mabl, Testim)\nSL13b. Self-healing test automation (selectores dinámicos con ML)\nSL13c. AI-based defect prediction y priorización por riesgo\nSL13d. QA para sistemas de IA: metamorphic testing, HELM Safety, TruthfulQA\n\nCRECIMIENTO ACELERADO (TRL 6–8). Horizonte corto (≤2 años). Capgemini World Quality Report 2025–2026: GenAI es skill #1 para quality engineers (63% de encuestados). TestGuild State of Test Automation 2026: 72,8% de testers priorizan testing con IA; 81% de equipos de desarrollo usan IA en flujos de testing. Parasoft, Applitools y Mabl liderando. Patentes: US11657307B1 (Mabl, self-healing tests). Reducción del 40–60% en tiempo de creación de pruebas; reducción de mantenimiento de suites del 60–80%. IMPLICACIÓN CEET: Brecha alta. Perfil QA Automation Engineer con IA. Stack: Playwright, Selenium, Cypress + asistentes IA.",
+      "metadata": {
+        "fullName": "L13. Automatización de Testing con IA (AI QA)",
+        "areaId": "A3",
+        "trlRange": "6-8",
+        "sublines": [
+          "AI-powered test generation desde user stories (Applitools, Mabl, Testim)",
+          "Self-healing test automation (selectores dinámicos con ML)",
+          "AI-based defect prediction y priorización por riesgo",
+          "QA para sistemas de IA: metamorphic testing, HELM Safety, TruthfulQA"
+        ],
+        "sublineIds": [
+          "SL13a",
+          "SL13b",
+          "SL13c",
+          "SL13d"
+        ],
+        "sublinesText": "SL13a. AI-powered test generation desde user stories (Applitools, Mabl, Testim)\nSL13b. Self-healing test automation (selectores dinámicos con ML)\nSL13c. AI-based defect prediction y priorización por riesgo\nSL13d. QA para sistemas de IA: metamorphic testing, HELM Safety, TruthfulQA",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 6–8). Horizonte corto (≤2 años). Capgemini World Quality Report 2025–2026: GenAI es skill #1 para quality engineers (63% de encuestados). TestGuild State of Test Automation 2026: 72,8% de testers priorizan testing con IA; 81% de equipos de desarrollo usan IA en flujos de testing. Parasoft, Applitools y Mabl liderando. Patentes: US11657307B1 (Mabl, self-healing tests). Reducción del 40–60% en tiempo de creación de pruebas; reducción de mantenimiento de suites del 60–80%. IMPLICACIÓN CEET: Brecha alta. Perfil QA Automation Engineer con IA. Stack: Playwright, Selenium, Cypress + asistentes IA.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 30,
+      "labelDy": 45
+    },
+    {
+      "id": "L14",
+      "code": "L14",
+      "name": "AIOps, Observabilidad y FinOps",
+      "nameLines": [
+        "AIOps, Observabilidad",
+        "y FinOps"
+      ],
+      "sectorId": "D3",
+      "ringId": "trial",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL14a. AIOps: Dynatrace, Datadog, New Relic, Splunk Observability\nSL14b. OpenTelemetry (CNCF incubating) como estándar de tracing/metrics/logs\nSL14c. FinOps: Cloud cost management (FinOps Foundation, Linux Foundation)\nSL14d. Kubernetes-native observability: Prometheus, Grafana, Loki, Tempo\n\nCRECIMIENTO ACELERADO (TRL 7–8). Horizonte corto. FinOps Foundation: >20.000 miembros; estándar FOCUS (FinOps Open Cost and Usage Specification) v1.0 lanzado jun-2024. IDC: gasto mundial en infraestructura IA $337B (2025) → $749B (2028). Gartner: 50% de organizaciones adoptarán observabilidad sofisticada en 2026 (vs. ~20% en 2024). OpenTelemetry es el 2º proyecto CNCF más activo (solo detrás de Kubernetes). Mercado AIOps: $15.7B (2023) → $71B (2032) [Allied Market Research]. IMPLICACIÓN CEET: Brecha CRÍTICA. FinOps y AIOps son competencias diferenciadoras. Stack open-source: OpenTelemetry, Prometheus, Grafana, Kubecost.",
+      "metadata": {
+        "fullName": "L14. AIOps, Observabilidad y FinOps",
+        "areaId": "A3",
+        "trlRange": "7-8",
+        "sublines": [
+          "AIOps: Dynatrace, Datadog, New Relic, Splunk Observability",
+          "OpenTelemetry (CNCF incubating) como estándar de tracing/metrics/logs",
+          "FinOps: Cloud cost management (FinOps Foundation, Linux Foundation)",
+          "Kubernetes-native observability: Prometheus, Grafana, Loki, Tempo"
+        ],
+        "sublineIds": [
+          "SL14a",
+          "SL14b",
+          "SL14c",
+          "SL14d"
+        ],
+        "sublinesText": "SL14a. AIOps: Dynatrace, Datadog, New Relic, Splunk Observability\nSL14b. OpenTelemetry (CNCF incubating) como estándar de tracing/metrics/logs\nSL14c. FinOps: Cloud cost management (FinOps Foundation, Linux Foundation)\nSL14d. Kubernetes-native observability: Prometheus, Grafana, Loki, Tempo",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7–8). Horizonte corto. FinOps Foundation: >20.000 miembros; estándar FOCUS (FinOps Open Cost and Usage Specification) v1.0 lanzado jun-2024. IDC: gasto mundial en infraestructura IA $337B (2025) → $749B (2028). Gartner: 50% de organizaciones adoptarán observabilidad sofisticada en 2026 (vs. ~20% en 2024). OpenTelemetry es el 2º proyecto CNCF más activo (solo detrás de Kubernetes). Mercado AIOps: $15.7B (2023) → $71B (2032) [Allied Market Research]. IMPLICACIÓN CEET: Brecha CRÍTICA. FinOps y AIOps son competencias diferenciadoras. Stack open-source: OpenTelemetry, Prometheus, Grafana, Kubecost.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L15",
+      "code": "L15",
+      "name": "Arquitecturas Cloud-Native y Serverless",
+      "nameLines": [
+        "Arquitecturas",
+        "Cloud-Native y",
+        "Serverless"
+      ],
+      "sectorId": "D3",
+      "ringId": "adopt",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 9
+      },
+      "description": "SL15a. Kubernetes y microservicios (CNCF graduated projects)\nSL15b. Serverless / FaaS: AWS Lambda, Azure Functions, Google Cloud Functions, Knative\nSL15c. Service mesh: Istio, Linkerd, Cilium\nSL15d. WebAssembly (WASM) para edge computing: WASI, wasmCloud\n\nMESETA DE ADOPCIÓN (TRL 8–9). Horizonte actual. CNCF Annual Survey 2023: 84% de organizaciones en producción con Kubernetes. Kubernetes es el estándar de facto. WASM como «sucesor de Docker» segun Solomon Hykes (creador de Docker, jun-2019). Mercado serverless: $9.2B (2023) → $37B (2030) [Fortune Business Insights]. CNCF WASM landscape con >100 proyectos (2024). IMPLICACIÓN CEET: Brecha CRÍTICA. Kubernetes y contenedores son competencia obligatoria. Stack: Docker, Kubernetes, Helm, Istio.",
+      "metadata": {
+        "fullName": "L15. Arquitecturas Cloud-Native y Serverless",
+        "areaId": "A3",
+        "trlRange": "8-9",
+        "sublines": [
+          "Kubernetes y microservicios (CNCF graduated projects)",
+          "Serverless / FaaS: AWS Lambda, Azure Functions, Google Cloud Functions, Knative",
+          "Service mesh: Istio, Linkerd, Cilium",
+          "WebAssembly (WASM) para edge computing: WASI, wasmCloud"
+        ],
+        "sublineIds": [
+          "SL15a",
+          "SL15b",
+          "SL15c",
+          "SL15d"
+        ],
+        "sublinesText": "SL15a. Kubernetes y microservicios (CNCF graduated projects)\nSL15b. Serverless / FaaS: AWS Lambda, Azure Functions, Google Cloud Functions, Knative\nSL15c. Service mesh: Istio, Linkerd, Cilium\nSL15d. WebAssembly (WASM) para edge computing: WASI, wasmCloud",
+        "tendencias": "MESETA DE ADOPCIÓN (TRL 8–9). Horizonte actual. CNCF Annual Survey 2023: 84% de organizaciones en producción con Kubernetes. Kubernetes es el estándar de facto. WASM como «sucesor de Docker» segun Solomon Hykes (creador de Docker, jun-2019). Mercado serverless: $9.2B (2023) → $37B (2030) [Fortune Business Insights]. CNCF WASM landscape con >100 proyectos (2024). IMPLICACIÓN CEET: Brecha CRÍTICA. Kubernetes y contenedores son competencia obligatoria. Stack: Docker, Kubernetes, Helm, Istio.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 72
+    },
+    {
+      "id": "L16",
+      "code": "L16",
+      "name": "Gemelos Digitales y Simulación",
+      "nameLines": [
+        "Gemelos Digitales y",
+        "Simulación"
+      ],
+      "sectorId": "D4",
+      "ringId": "adopt",
+      "angleOff": 0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL16a. Gemelos digitales industriales (Siemens MindSphere, GE Digital, PTC ThingWorx)\nSL16b. Simulación física con IA: NVIDIA Omniverse, Isaac Sim, CARLA\nSL16c. Gemelos de ciudad (Smart Cities): Singapur Virtual Singapore, Helsinki 3D+\nSL16d. Gemelos de procesos y salud (patient digital twin)\n\nMESETA DE ADOPCIÓN (TRL 8–9). Horizonte actual. Mercado gemelos digitales: $16.7B (2023) → $259B (2032) [Precedence Research]. Estándar ISO/IEC 30173:2023 (Digital Twin Concepts and Terminology). Digital Twin Consortium (Object Management Group) con 200+ miembros. Referente: Michael Grieves (U. Michigan, creador del concepto en 2002). Publicaciones: Scopus «digital twin» pasó de ~500 (2018) a >15.000 (2024). NVIDIA Omniverse con 40+ partners industriales. IMPLICACIÓN CEET: Brecha moderada–alta. Aplicación directa en laboratorios de electricidad/electrónica del CEET como herramienta pedagógica. Convergencia con L03 (ML) y L16 NDT de Telecom.",
+      "metadata": {
+        "fullName": "L16. Gemelos Digitales y Simulación",
+        "areaId": "A4",
+        "trlRange": "8-9",
+        "sublines": [
+          "Gemelos digitales industriales (Siemens MindSphere, GE Digital, PTC ThingWorx)",
+          "Simulación física con IA: NVIDIA Omniverse, Isaac Sim, CARLA",
+          "Gemelos de ciudad (Smart Cities): Singapur Virtual Singapore, Helsinki 3D+",
+          "Gemelos de procesos y salud (patient digital twin)"
+        ],
+        "sublineIds": [
+          "SL16a",
+          "SL16b",
+          "SL16c",
+          "SL16d"
+        ],
+        "sublinesText": "SL16a. Gemelos digitales industriales (Siemens MindSphere, GE Digital, PTC ThingWorx)\nSL16b. Simulación física con IA: NVIDIA Omniverse, Isaac Sim, CARLA\nSL16c. Gemelos de ciudad (Smart Cities): Singapur Virtual Singapore, Helsinki 3D+\nSL16d. Gemelos de procesos y salud (patient digital twin)",
+        "tendencias": "MESETA DE ADOPCIÓN (TRL 8–9). Horizonte actual. Mercado gemelos digitales: $16.7B (2023) → $259B (2032) [Precedence Research]. Estándar ISO/IEC 30173:2023 (Digital Twin Concepts and Terminology). Digital Twin Consortium (Object Management Group) con 200+ miembros. Referente: Michael Grieves (U. Michigan, creador del concepto en 2002). Publicaciones: Scopus «digital twin» pasó de ~500 (2018) a >15.000 (2024). NVIDIA Omniverse con 40+ partners industriales. IMPLICACIÓN CEET: Brecha moderada–alta. Aplicación directa en laboratorios de electricidad/electrónica del CEET como herramienta pedagógica. Convergencia con L03 (ML) y L16 NDT de Telecom.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": -54,
+      "labelDy": 27
+    },
+    {
+      "id": "L17",
+      "code": "L17",
+      "name": "Computación Espacial y Realidad Extendida (XR)",
+      "nameLines": [
+        "Computación Espacial y",
+        "Realidad Extendida",
+        "(XR)"
+      ],
+      "sectorId": "D4",
+      "ringId": "assess",
+      "angleOff": 0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL17a. Spatial computing: Apple Vision Pro, Meta Quest 3, Microsoft HoloLens\nSL17b. Mixed Reality para entrenamiento industrial y educación técnica\nSL17c. WebXR y estándares abiertos (Khronos OpenXR)\nSL17d. Gaussian Splatting y NeRFs para reconstrucción 3D\n\nCRECIMIENTO (TRL 7–8). Horizonte mediano (2–5 años). Gartner Top Strategic Trends 2025 (#8: Spatial Computing). Apple Vision Pro lanzado feb-2024 (~$3.500). Mercado XR: $41B (2023) → $252B (2028) [IDC WW AR/VR Forecast]. Paper fundacional Gaussian Splatting: Kerbl et al. 2023 SIGGRAPH (1500+ citas en 18 meses). Estándar OpenXR 1.1 (Khronos Group, abr-2024). Patentes: US11270410B2 (Apple, computing environment para spatial). IMPLICACIÓN CEET: Brecha moderada. Aplicación en capacitación técnica y laboratorios remotos. Convergencia natural con L20 de Telecom (XR/holográfico).",
+      "metadata": {
+        "fullName": "L17. Computación Espacial y Realidad Extendida (XR)",
+        "areaId": "A4",
+        "trlRange": "7-8",
+        "sublines": [
+          "Spatial computing: Apple Vision Pro, Meta Quest 3, Microsoft HoloLens",
+          "Mixed Reality para entrenamiento industrial y educación técnica",
+          "WebXR y estándares abiertos (Khronos OpenXR)",
+          "Gaussian Splatting y NeRFs para reconstrucción 3D"
+        ],
+        "sublineIds": [
+          "SL17a",
+          "SL17b",
+          "SL17c",
+          "SL17d"
+        ],
+        "sublinesText": "SL17a. Spatial computing: Apple Vision Pro, Meta Quest 3, Microsoft HoloLens\nSL17b. Mixed Reality para entrenamiento industrial y educación técnica\nSL17c. WebXR y estándares abiertos (Khronos OpenXR)\nSL17d. Gaussian Splatting y NeRFs para reconstrucción 3D",
+        "tendencias": "CRECIMIENTO (TRL 7–8). Horizonte mediano (2–5 años). Gartner Top Strategic Trends 2025 (#8: Spatial Computing). Apple Vision Pro lanzado feb-2024 (~$3.500). Mercado XR: $41B (2023) → $252B (2028) [IDC WW AR/VR Forecast]. Paper fundacional Gaussian Splatting: Kerbl et al. 2023 SIGGRAPH (1500+ citas en 18 meses). Estándar OpenXR 1.1 (Khronos Group, abr-2024). Patentes: US11270410B2 (Apple, computing environment para spatial). IMPLICACIÓN CEET: Brecha moderada. Aplicación en capacitación técnica y laboratorios remotos. Convergencia natural con L20 de Telecom (XR/holográfico).",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L18",
+      "code": "L18",
+      "name": "Robótica Colaborativa y Drones-as-a-Service",
+      "nameLines": [
+        "Robótica Colaborativa",
+        "y Drones-as-a-Service"
+      ],
+      "sectorId": "D4",
+      "ringId": "trial",
+      "angleOff": 0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL18a. Cobots: Universal Robots, FANUC, ABB (estándar ISO/TS 15066)\nSL18b. Robots polifuncionales para entornos no estructurados\nSL18c. Drones autónomos (DaaS): Skydio, DJI Enterprise, Parrot ANAFI Ai\nSL18d. Swarm robotics y coordinación multi-agente física\n\nMESETA DE ADOPCIÓN / CRECIMIENTO SEGMENTADO (TRL 7–9). Horizonte actual–corto. IFR World Robotics Report 2024: 4,28 millones de robots industriales operando globalmente (+10% YoY). Estándares: ISO 10218-1/2:2025 (safety requirements), ISO/TS 15066:2016 (collaborative robots). IEEE CS Top Tech 2025: DaaS entre predicciones principales. Patentes: US11396097B2 (Boston Dynamics, mobile manipulator). Mercado cobots: $1.9B (2023) → $20.6B (2033) [Allied Market Research]. IMPLICACIÓN CEET: Brecha alta. Convergencia con laboratorios de automatización industrial. Estándares ISO de seguridad colaborativa son competencia diferenciadora.",
+      "metadata": {
+        "fullName": "L18. Robótica Colaborativa y Drones-as-a-Service",
+        "areaId": "A4",
+        "trlRange": "7-9",
+        "sublines": [
+          "Cobots: Universal Robots, FANUC, ABB (estándar ISO/TS 15066)",
+          "Robots polifuncionales para entornos no estructurados",
+          "Drones autónomos (DaaS): Skydio, DJI Enterprise, Parrot ANAFI Ai",
+          "Swarm robotics y coordinación multi-agente física"
+        ],
+        "sublineIds": [
+          "SL18a",
+          "SL18b",
+          "SL18c",
+          "SL18d"
+        ],
+        "sublinesText": "SL18a. Cobots: Universal Robots, FANUC, ABB (estándar ISO/TS 15066)\nSL18b. Robots polifuncionales para entornos no estructurados\nSL18c. Drones autónomos (DaaS): Skydio, DJI Enterprise, Parrot ANAFI Ai\nSL18d. Swarm robotics y coordinación multi-agente física",
+        "tendencias": "MESETA DE ADOPCIÓN / CRECIMIENTO SEGMENTADO (TRL 7–9). Horizonte actual–corto. IFR World Robotics Report 2024: 4,28 millones de robots industriales operando globalmente (+10% YoY). Estándares: ISO 10218-1/2:2025 (safety requirements), ISO/TS 15066:2016 (collaborative robots). IEEE CS Top Tech 2025: DaaS entre predicciones principales. Patentes: US11396097B2 (Boston Dynamics, mobile manipulator). Mercado cobots: $1.9B (2023) → $20.6B (2033) [Allied Market Research]. IMPLICACIÓN CEET: Brecha alta. Convergencia con laboratorios de automatización industrial. Estándares ISO de seguridad colaborativa son competencia diferenciadora.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 33
+    },
+    {
+      "id": "L19",
+      "code": "L19",
+      "name": "IA Física y Robótica Humanoide",
+      "nameLines": [
+        "IA Física y Robótica",
+        "Humanoide"
+      ],
+      "sectorId": "D4",
+      "ringId": "monitor",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 5
+      },
+      "description": "SL19a. Physical AI / Embodied AI (NVIDIA GR00T, DeepMind RT-2)\nSL19b. Humanoides: Tesla Optimus, Figure 02, Boston Dynamics Atlas, Agility Digit\nSL19c. Foundation models para robótica (Vision-Language-Action models)\nSL19d. Sim-to-real transfer y aprendizaje por imitación\n\nEMERGENTE CON CRECIMIENTO ACELERADO (TRL 5–6). Horizonte mediano–largo (>5 años). Gartner Top Strategic Trend 2026: Physical AI. Paper VLA fundacional: Google RT-2 (arXiv:2307.15818, jul-2023). NVIDIA Project GR00T anunciado en GTC mar-2024. IEEE 2026: 77% de encuestados cree que humanoides serán compañeros de trabajo comunes; 37% de empresas consideran implementarlos. Goldman Sachs proyecta mercado humanoides $38B para 2035. Empresas unicornio: Figure AI ($2.6B valuación, mar-2024), 1X Technologies, Agility Robotics. IMPLICACIÓN CEET: Brecha moderada. Monitoreo con pilotos conceptuales. Tema estratégico investigativo.",
+      "metadata": {
+        "fullName": "L19. IA Física y Robótica Humanoide",
+        "areaId": "A4",
+        "trlRange": "5-6",
+        "sublines": [
+          "Physical AI / Embodied AI (NVIDIA GR00T, DeepMind RT-2)",
+          "Humanoides: Tesla Optimus, Figure 02, Boston Dynamics Atlas, Agility Digit",
+          "Foundation models para robótica (Vision-Language-Action models)",
+          "Sim-to-real transfer y aprendizaje por imitación"
+        ],
+        "sublineIds": [
+          "SL19a",
+          "SL19b",
+          "SL19c",
+          "SL19d"
+        ],
+        "sublinesText": "SL19a. Physical AI / Embodied AI (NVIDIA GR00T, DeepMind RT-2)\nSL19b. Humanoides: Tesla Optimus, Figure 02, Boston Dynamics Atlas, Agility Digit\nSL19c. Foundation models para robótica (Vision-Language-Action models)\nSL19d. Sim-to-real transfer y aprendizaje por imitación",
+        "tendencias": "EMERGENTE CON CRECIMIENTO ACELERADO (TRL 5–6). Horizonte mediano–largo (>5 años). Gartner Top Strategic Trend 2026: Physical AI. Paper VLA fundacional: Google RT-2 (arXiv:2307.15818, jul-2023). NVIDIA Project GR00T anunciado en GTC mar-2024. IEEE 2026: 77% de encuestados cree que humanoides serán compañeros de trabajo comunes; 37% de empresas consideran implementarlos. Goldman Sachs proyecta mercado humanoides $38B para 2035. Empresas unicornio: Figure AI ($2.6B valuación, mar-2024), 1X Technologies, Agility Robotics. IMPLICACIÓN CEET: Brecha moderada. Monitoreo con pilotos conceptuales. Tema estratégico investigativo.",
+        "impact": "Medio",
+        "horizon": "Muy largo (>10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L20",
+      "code": "L20",
+      "name": "Interfaces Cerebro-Computador (BCI) y Neurotecnología",
+      "nameLines": [
+        "Interfaces",
+        "Cerebro-Computador",
+        "(BCI) y",
+        "Neurotecnología"
+      ],
+      "sectorId": "D4",
+      "ringId": "monitor",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 4
+      },
+      "description": "SL20a. BCI invasivos: Neuralink (aprobación FDA IDE may-2023), Synchron\nSL20b. BCI no invasivos: EEG-based (OpenBCI, Emotiv, Neurable)\nSL20c. Neuroethics y neurorights (Chile, ley 21.383 de 2021)\nSL20d. Aumento cognitivo y biometric authentication neural\n\nEMERGENTE (TRL 4–6). Horizonte largo (>5 años). Gartner Top 10 Trends 2025 (#10: Neurological Enhancement). Synchron primer implante humano comercial (EE.UU., 2022). Neuralink primer humano implantado ene-2024. Mercado BCI: $2.4B (2023) → $6.2B (2030) [MarketsandMarkets]. Chile fue primer país con neuroderechos en Constitución (2021); UNESCO Rec. sobre Neurotecnología en preparación para 2025. Referente: Miguel Nicolelis (Duke, h-index 110+). IMPLICACIÓN CEET: Brecha baja. Monitoreo estratégico. No prioritario para formación técnica a 10 años.",
+      "metadata": {
+        "fullName": "L20. Interfaces Cerebro-Computador (BCI) y Neurotecnología",
+        "areaId": "A4",
+        "trlRange": "4-6",
+        "sublines": [
+          "BCI invasivos: Neuralink (aprobación FDA IDE may-2023), Synchron",
+          "BCI no invasivos: EEG-based (OpenBCI, Emotiv, Neurable)",
+          "Neuroethics y neurorights (Chile, ley 21.383 de 2021)",
+          "Aumento cognitivo y biometric authentication neural"
+        ],
+        "sublineIds": [
+          "SL20a",
+          "SL20b",
+          "SL20c",
+          "SL20d"
+        ],
+        "sublinesText": "SL20a. BCI invasivos: Neuralink (aprobación FDA IDE may-2023), Synchron\nSL20b. BCI no invasivos: EEG-based (OpenBCI, Emotiv, Neurable)\nSL20c. Neuroethics y neurorights (Chile, ley 21.383 de 2021)\nSL20d. Aumento cognitivo y biometric authentication neural",
+        "tendencias": "EMERGENTE (TRL 4–6). Horizonte largo (>5 años). Gartner Top 10 Trends 2025 (#10: Neurological Enhancement). Synchron primer implante humano comercial (EE.UU., 2022). Neuralink primer humano implantado ene-2024. Mercado BCI: $2.4B (2023) → $6.2B (2030) [MarketsandMarkets]. Chile fue primer país con neuroderechos en Constitución (2021); UNESCO Rec. sobre Neurotecnología en preparación para 2025. Referente: Miguel Nicolelis (Duke, h-index 110+). IMPLICACIÓN CEET: Brecha baja. Monitoreo estratégico. No prioritario para formación técnica a 10 años.",
+        "impact": "Medio",
+        "horizon": "Muy largo (>10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L21",
+      "code": "L21",
+      "name": "Zero Trust y Ciberseguridad Preventiva con IA",
+      "nameLines": [
+        "Zero Trust y",
+        "Ciberseguridad",
+        "Preventiva con IA"
+      ],
+      "sectorId": "D5",
+      "ringId": "trial",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL21a. Zero Trust Architecture (NIST SP 800-207, NIST SP 1800-35)\nSL21b. AI SecOps y agentes de ciberseguridad autónomos (Microsoft Security Copilot, CrowdStrike Charlotte AI)\nSL21c. Preemptive cybersecurity: denial & deception, automated moving target defense\nSL21d. SASE/SSE y microsegmentación identity-driven\n\nCRECIMIENTO FUERTE (TRL 7–8). Horizonte actual–corto. NIST SP 800-207 (ago-2020) y NIST SP 1800-35 (jun-2025, 19 implementaciones de referencia). Executive Order 14028 (EE.UU., may-2021) mandató Zero Trust federal. EU NIS2 Directive (vigor ene-2023, transposición oct-2024). Gartner: 50% del gasto en seguridad será preventivo para 2030 (vs. <10% en 2024). Mercado Zero Trust: $31B (2023) → $95B (2030) [Fortune Business Insights]. Líderes Gartner MQ SSE 2024: Netskope, Zscaler, Palo Alto. Colombia: CONPES 3995 (Política Nacional de Confianza y Seguridad Digital, jul-2020) + MinTIC Guía de Zero Trust 2023. IMPLICACIÓN CEET: Brecha CRÍTICA. Oportunidad de perfil diferenciador ciberseguridad+IA. Stack open-source: Wireshark, Suricata, Zeek, Sigma.",
+      "metadata": {
+        "fullName": "L21. Zero Trust y Ciberseguridad Preventiva con IA",
+        "areaId": "A5",
+        "trlRange": "7-8",
+        "sublines": [
+          "Zero Trust Architecture (NIST SP 800-207, NIST SP 1800-35)",
+          "AI SecOps y agentes de ciberseguridad autónomos (Microsoft Security Copilot, CrowdStrike Charlotte AI)",
+          "Preemptive cybersecurity: denial & deception, automated moving target defense",
+          "SASE/SSE y microsegmentación identity-driven"
+        ],
+        "sublineIds": [
+          "SL21a",
+          "SL21b",
+          "SL21c",
+          "SL21d"
+        ],
+        "sublinesText": "SL21a. Zero Trust Architecture (NIST SP 800-207, NIST SP 1800-35)\nSL21b. AI SecOps y agentes de ciberseguridad autónomos (Microsoft Security Copilot, CrowdStrike Charlotte AI)\nSL21c. Preemptive cybersecurity: denial & deception, automated moving target defense\nSL21d. SASE/SSE y microsegmentación identity-driven",
+        "tendencias": "CRECIMIENTO FUERTE (TRL 7–8). Horizonte actual–corto. NIST SP 800-207 (ago-2020) y NIST SP 1800-35 (jun-2025, 19 implementaciones de referencia). Executive Order 14028 (EE.UU., may-2021) mandató Zero Trust federal. EU NIS2 Directive (vigor ene-2023, transposición oct-2024). Gartner: 50% del gasto en seguridad será preventivo para 2030 (vs. <10% en 2024). Mercado Zero Trust: $31B (2023) → $95B (2030) [Fortune Business Insights]. Líderes Gartner MQ SSE 2024: Netskope, Zscaler, Palo Alto. Colombia: CONPES 3995 (Política Nacional de Confianza y Seguridad Digital, jul-2020) + MinTIC Guía de Zero Trust 2023. IMPLICACIÓN CEET: Brecha CRÍTICA. Oportunidad de perfil diferenciador ciberseguridad+IA. Stack open-source: Wireshark, Suricata, Zeek, Sigma.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 18,
+      "labelDy": 27
+    },
+    {
+      "id": "L22",
+      "code": "L22",
+      "name": "Criptografía Post-Cuántica (PQC) y Crypto-Agility",
+      "nameLines": [
+        "Criptografía",
+        "Post-Cuántica (PQC) y",
+        "Crypto-Agility"
+      ],
+      "sectorId": "D5",
+      "ringId": "trial",
+      "angleOff": 0.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL22a. ML-KEM (FIPS 203, CRYSTALS-Kyber) — key encapsulation\nSL22b. ML-DSA (FIPS 204, CRYSTALS-Dilithium) y SLH-DSA (FIPS 205, SPHINCS+) — firmas digitales\nSL22c. HQC — 5º algoritmo PQC seleccionado por NIST (11-mar-2025)\nSL22d. Crypto-agility y CBOM (CycloneDX v1.6); migración híbrida clásica→PQ\n\nCRECIMIENTO URGENTE POR MANDATO NORMATIVO (TRL 7–8). Horizonte corto–mediano (≤5 años). NIST FIPS 203/204/205 publicados 13-ago-2024; HQC seleccionado 11-mar-2025. Amenaza «harvest-now-decrypt-later»: estados-nación almacenan datos cifrados esperando capacidad cuántica. NSA CNSA 2.0 (sep-2022) mandató transición PQC para sistemas de seguridad nacional antes de 2035. EO 14144 (EE.UU., ene-2025) acelera adopción PQC federal. Patentes: US11258582B2 (IBM, post-quantum digital signature). Referentes: Daniel J. Bernstein (UIC, h-index 60+), Tanja Lange (TU Eindhoven), autores de SPHINCS+. IBM Quantum Safe Explorer y Quantum Safe Transformation Services. Colombia: CCOC (Comando Conjunto Cibernético) evaluando roadmap PQC 2024–2025. IMPLICACIÓN CEET: Brecha alta. Competencia específica en cripto diferencia perfiles de ciberseguridad. Convergencia con L22 de Telecom.",
+      "metadata": {
+        "fullName": "L22. Criptografía Post-Cuántica (PQC) y Crypto-Agility",
+        "areaId": "A5",
+        "trlRange": "7-8",
+        "sublines": [
+          "ML-KEM (FIPS 203, CRYSTALS-Kyber) — key encapsulation",
+          "ML-DSA (FIPS 204, CRYSTALS-Dilithium) y SLH-DSA (FIPS 205, SPHINCS+) — firmas digitales",
+          "HQC — 5º algoritmo PQC seleccionado por NIST (11-mar-2025)",
+          "Crypto-agility y CBOM (CycloneDX v1.6); migración híbrida clásica→PQ"
+        ],
+        "sublineIds": [
+          "SL22a",
+          "SL22b",
+          "SL22c",
+          "SL22d"
+        ],
+        "sublinesText": "SL22a. ML-KEM (FIPS 203, CRYSTALS-Kyber) — key encapsulation\nSL22b. ML-DSA (FIPS 204, CRYSTALS-Dilithium) y SLH-DSA (FIPS 205, SPHINCS+) — firmas digitales\nSL22c. HQC — 5º algoritmo PQC seleccionado por NIST (11-mar-2025)\nSL22d. Crypto-agility y CBOM (CycloneDX v1.6); migración híbrida clásica→PQ",
+        "tendencias": "CRECIMIENTO URGENTE POR MANDATO NORMATIVO (TRL 7–8). Horizonte corto–mediano (≤5 años). NIST FIPS 203/204/205 publicados 13-ago-2024; HQC seleccionado 11-mar-2025. Amenaza «harvest-now-decrypt-later»: estados-nación almacenan datos cifrados esperando capacidad cuántica. NSA CNSA 2.0 (sep-2022) mandató transición PQC para sistemas de seguridad nacional antes de 2035. EO 14144 (EE.UU., ene-2025) acelera adopción PQC federal. Patentes: US11258582B2 (IBM, post-quantum digital signature). Referentes: Daniel J. Bernstein (UIC, h-index 60+), Tanja Lange (TU Eindhoven), autores de SPHINCS+. IBM Quantum Safe Explorer y Quantum Safe Transformation Services. Colombia: CCOC (Comando Conjunto Cibernético) evaluando roadmap PQC 2024–2025. IMPLICACIÓN CEET: Brecha alta. Competencia específica en cripto diferencia perfiles de ciberseguridad. Convergencia con L22 de Telecom.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": -30,
+      "labelDy": 27
+    },
+    {
+      "id": "L23",
+      "code": "L23",
+      "name": "Gobernanza de IA y Cumplimiento Regulatorio",
+      "nameLines": [
+        "Gobernanza de IA y",
+        "Cumplimiento",
+        "Regulatorio"
+      ],
+      "sectorId": "D5",
+      "ringId": "trial",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "SL23a. EU AI Act (Reg. UE 2024/1689): compliance por niveles de riesgo\nSL23b. AI Governance Platforms: Credo AI, Holistic AI, Fairly AI, IBM watsonx.governance\nSL23c. AI Model Cards, Datasheets y AI Bill of Materials (AIBOM)\nSL23d. Disinformation security y digital provenance (C2PA, content credentials)\n\nCRECIMIENTO URGENTE POR OBLIGACIÓN REGULATORIA (TRL 6–7). Horizonte actual–corto (≤2 años). EU AI Act en vigor 1-ago-2024 (obligaciones escalonadas 2025–2027); multas hasta 7% de facturación global. NIST AI RMF 1.0 (ene-2023) + Generative AI Profile (jul-2024). ISO/IEC 42001:2023 (AI Management System) — primer estándar certificable. OECD AI Principles (2019, actualizado 2024). C2PA (Coalition for Content Provenance and Authenticity) con Adobe, Microsoft, BBC, NYT. Gartner 2025 Top 10 Trend #2 (AI Governance Platforms) y #3 (Disinformation Security): 50% de empresas usarán herramientas de detección deepfake para 2028 (vs. 5% en 2024). Colombia: Proyecto de Ley 059/2023 (regulación IA) en trámite; CONPES IA en actualización. IMPLICACIÓN CEET: Brecha alta. Formación transversal obligatoria para todos los perfiles que desplieguen IA. Nuevo rol: AI Compliance Officer.",
+      "metadata": {
+        "fullName": "L23. Gobernanza de IA y Cumplimiento Regulatorio",
+        "areaId": "A5",
+        "trlRange": "6-7",
+        "sublines": [
+          "EU AI Act (Reg. UE 2024/1689): compliance por niveles de riesgo",
+          "AI Governance Platforms: Credo AI, Holistic AI, Fairly AI, IBM watsonx.governance",
+          "AI Model Cards, Datasheets y AI Bill of Materials (AIBOM)",
+          "Disinformation security y digital provenance (C2PA, content credentials)"
+        ],
+        "sublineIds": [
+          "SL23a",
+          "SL23b",
+          "SL23c",
+          "SL23d"
+        ],
+        "sublinesText": "SL23a. EU AI Act (Reg. UE 2024/1689): compliance por niveles de riesgo\nSL23b. AI Governance Platforms: Credo AI, Holistic AI, Fairly AI, IBM watsonx.governance\nSL23c. AI Model Cards, Datasheets y AI Bill of Materials (AIBOM)\nSL23d. Disinformation security y digital provenance (C2PA, content credentials)",
+        "tendencias": "CRECIMIENTO URGENTE POR OBLIGACIÓN REGULATORIA (TRL 6–7). Horizonte actual–corto (≤2 años). EU AI Act en vigor 1-ago-2024 (obligaciones escalonadas 2025–2027); multas hasta 7% de facturación global. NIST AI RMF 1.0 (ene-2023) + Generative AI Profile (jul-2024). ISO/IEC 42001:2023 (AI Management System) — primer estándar certificable. OECD AI Principles (2019, actualizado 2024). C2PA (Coalition for Content Provenance and Authenticity) con Adobe, Microsoft, BBC, NYT. Gartner 2025 Top 10 Trend #2 (AI Governance Platforms) y #3 (Disinformation Security): 50% de empresas usarán herramientas de detección deepfake para 2028 (vs. 5% en 2024). Colombia: Proyecto de Ley 059/2023 (regulación IA) en trámite; CONPES IA en actualización. IMPLICACIÓN CEET: Brecha alta. Formación transversal obligatoria para todos los perfiles que desplieguen IA. Nuevo rol: AI Compliance Officer.",
+        "impact": "Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 72,
+      "labelDy": -42
+    },
+    {
+      "id": "L24",
+      "code": "L24",
+      "name": "Computación Confidencial y Privacidad",
+      "nameLines": [
+        "Computación",
+        "Confidencial y",
+        "Privacidad"
+      ],
+      "sectorId": "D5",
+      "ringId": "assess",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 7
+      },
+      "description": "SL24a. Trusted Execution Environments (TEE): Intel SGX/TDX, AMD SEV-SNP, ARM CCA\nSL24b. Confidential VMs y confidential containers (Confidential Computing Consortium)\nSL24c. Fully Homomorphic Encryption (FHE): Microsoft SEAL, OpenFHE\nSL24d. Privacy Enhancing Technologies (PETs): zero-knowledge proofs (zk-SNARKs)\n\nCRECIMIENTO (TRL 6–8). Horizonte corto–mediano. Confidential Computing Consortium (Linux Foundation, 2019) con Intel, AMD, ARM, Microsoft, Google, IBM, Alibaba. Gartner Top Strategic Trend 2026: Confidential Computing. Publicaciones FHE: Gentry tesis 2009 (8000+ citas) → crecimiento sostenido. Patentes: US11764940B2 (Microsoft, confidential transaction processing). Mercado confidential computing: $5.3B (2023) → $184B (2032) [Everest Group / MarketsandMarkets]. Casos de uso críticos en salud y finanzas: Royal Bank of Canada, HSBC, NHS UK pilotos PET. UN PET Lab (Naciones Unidas, oct-2022). IMPLICACIÓN CEET: Brecha moderada–alta. Habilitador técnico para L05 (federated learning) y L23 (AI governance).",
+      "metadata": {
+        "fullName": "L24. Computación Confidencial y Privacidad",
+        "areaId": "A5",
+        "trlRange": "6-8",
+        "sublines": [
+          "Trusted Execution Environments (TEE): Intel SGX/TDX, AMD SEV-SNP, ARM CCA",
+          "Confidential VMs y confidential containers (Confidential Computing Consortium)",
+          "Fully Homomorphic Encryption (FHE): Microsoft SEAL, OpenFHE",
+          "Privacy Enhancing Technologies (PETs): zero-knowledge proofs (zk-SNARKs)"
+        ],
+        "sublineIds": [
+          "SL24a",
+          "SL24b",
+          "SL24c",
+          "SL24d"
+        ],
+        "sublinesText": "SL24a. Trusted Execution Environments (TEE): Intel SGX/TDX, AMD SEV-SNP, ARM CCA\nSL24b. Confidential VMs y confidential containers (Confidential Computing Consortium)\nSL24c. Fully Homomorphic Encryption (FHE): Microsoft SEAL, OpenFHE\nSL24d. Privacy Enhancing Technologies (PETs): zero-knowledge proofs (zk-SNARKs)",
+        "tendencias": "CRECIMIENTO (TRL 6–8). Horizonte corto–mediano. Confidential Computing Consortium (Linux Foundation, 2019) con Intel, AMD, ARM, Microsoft, Google, IBM, Alibaba. Gartner Top Strategic Trend 2026: Confidential Computing. Publicaciones FHE: Gentry tesis 2009 (8000+ citas) → crecimiento sostenido. Patentes: US11764940B2 (Microsoft, confidential transaction processing). Mercado confidential computing: $5.3B (2023) → $184B (2032) [Everest Group / MarketsandMarkets]. Casos de uso críticos en salud y finanzas: Royal Bank of Canada, HSBC, NHS UK pilotos PET. UN PET Lab (Naciones Unidas, oct-2022). IMPLICACIÓN CEET: Brecha moderada–alta. Habilitador técnico para L05 (federated learning) y L23 (AI governance).",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": 27
+    },
+    {
+      "id": "L25",
+      "code": "L25",
+      "name": "Soberanía Digital y Seguridad de Sistemas Agénticos",
+      "nameLines": [
+        "Soberanía Digital y",
+        "Seguridad de Sistemas",
+        "Agénticos"
+      ],
+      "sectorId": "D5",
+      "ringId": "assess",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 6
+      },
+      "description": "SL25a. Sovereign cloud: Gaia-X (Europa), Bleu (FR), Delos (DE), S3NS (FR)\nSL25b. Geopatriation y data residency por regulación\nSL25c. AI Security: protección contra prompt injection, data poisoning, model inversion (OWASP Top 10 LLM, MITRE ATLAS)\nSL25d. Agent security, identity resilience y robotics cybersecurity\n\nEMERGENTE CON CRECIMIENTO ACELERADO (TRL 5–7). Horizonte corto–mediano. Gartner Top Strategic Trend 2026: >75% de empresas EU/Medio Oriente geopatriarán workloads para 2030. Gaia-X Association (jun-2020) con 350+ miembros. OWASP Top 10 for LLM Applications v2.0 (nov-2024). MITRE ATLAS (Adversarial Threat Landscape for AI Systems) con 80+ técnicas documentadas. NIST AI 100-2 E2025 (adversarial ML taxonomy, ene-2025). IEEE 2025: 41% de empresas implementando ciberseguridad robótica; 33% completamente implementado. Colombia: Ley 1581/2012 de hábeas data; Circular Externa 007/2021 de la Superintendencia Financiera sobre ciberseguridad. IMPLICACIÓN CEET: Brecha alta. Perfil emergente de AI Security Engineer. Stack: PyRIT (Microsoft), Garak, Promptfoo, Rebuff.",
+      "metadata": {
+        "fullName": "L25. Soberanía Digital y Seguridad de Sistemas Agénticos",
+        "areaId": "A5",
+        "trlRange": "5-7",
+        "sublines": [
+          "Sovereign cloud: Gaia-X (Europa), Bleu (FR), Delos (DE), S3NS (FR)",
+          "Geopatriation y data residency por regulación",
+          "AI Security: protección contra prompt injection, data poisoning, model inversion (OWASP Top 10 LLM, MITRE ATLAS)",
+          "Agent security, identity resilience y robotics cybersecurity"
+        ],
+        "sublineIds": [
+          "SL25a",
+          "SL25b",
+          "SL25c",
+          "SL25d"
+        ],
+        "sublinesText": "SL25a. Sovereign cloud: Gaia-X (Europa), Bleu (FR), Delos (DE), S3NS (FR)\nSL25b. Geopatriation y data residency por regulación\nSL25c. AI Security: protección contra prompt injection, data poisoning, model inversion (OWASP Top 10 LLM, MITRE ATLAS)\nSL25d. Agent security, identity resilience y robotics cybersecurity",
+        "tendencias": "EMERGENTE CON CRECIMIENTO ACELERADO (TRL 5–7). Horizonte corto–mediano. Gartner Top Strategic Trend 2026: >75% de empresas EU/Medio Oriente geopatriarán workloads para 2030. Gaia-X Association (jun-2020) con 350+ miembros. OWASP Top 10 for LLM Applications v2.0 (nov-2024). MITRE ATLAS (Adversarial Threat Landscape for AI Systems) con 80+ técnicas documentadas. NIST AI 100-2 E2025 (adversarial ML taxonomy, ene-2025). IEEE 2025: 41% de empresas implementando ciberseguridad robótica; 33% completamente implementado. Colombia: Ley 1581/2012 de hábeas data; Circular Externa 007/2021 de la Superintendencia Financiera sobre ciberseguridad. IMPLICACIÓN CEET: Brecha alta. Perfil emergente de AI Security Engineer. Stack: PyRIT (Microsoft), Garak, Promptfoo, Rebuff.",
+        "impact": "Alto",
+        "horizon": "Largo (5-10 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ]
+      },
+      "labelDx": 0,
+      "labelDy": -45
+    },
+    {
+      "id": "L26",
+      "code": "L26",
+      "name": "Producción volumétrica y video 3D con passthrough MR",
+      "nameLines": [
+        "Producción volumétrica",
+        "y video 3D con",
+        "passthrough MR"
+      ],
+      "sectorId": "D6",
+      "ringId": "trial",
+      "angleOff": -23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL01a. Captura volumétrica multi-cámara (Microsoft Mixed Reality Capture Studios, Arcturus HoloSuite, 4DViews)\nSL01b. Video estereoscópico 8K/180° y 360° para HMDs (Apple Immersive Video, Meta 8K)\nSL01c. Passthrough MR de alta fidelidad (Apple Vision Pro, Meta Quest 3) que fusiona escenas físicas y virtuales en tiempo real\nSL01d. Formatos emergentes: MV-HEVC (Apple Spatial Video), ISO/IEC 23090-12 V3C/V-PCC para nubes de puntos\n\nCRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto-mediano (2-5 años). Evidencia bibliométrica: publicaciones sobre \"volumetric video\" + \"neural radiance fields\" pasaron de ~250 (2020) a >4.800 (2024) en Scopus; CAGR ~35%. Patentes: CPC H04N 13/00 (stereoscopic video) con >18.000 familias activas [EPO PATSTAT 2024]. Patente clave US11176699B2 (Microsoft, Mixed Reality Capture Studios). Estándares: ISO/IEC 23090-5 V-PCC (Video-based Point Cloud Compression, 2021), ISO/IEC 23090-12 V3C (Visual Volumetric Video-based Coding, 2023), MV-HEVC (ISO/IEC 23008-2 Annex G) adoptado por Apple Spatial Video. Referentes: Richard Szeliski (Facebook/Meta, h-index 120+, autor Computer Vision: Algorithms and Applications), Marc Pollefeys (ETH Zürich/Microsoft, h-index 110+). Mercado: volumetric video $2.8B (2024) → $14.7B (2030) [MarketsandMarkets, ene-2025]. Regulatorio: derechos de imagen y datos biométricos volumétricos bajo GDPR Art. 9 y EU AI Act Anexo III. IMPLICACIÓN CEET: Brecha alta. Formación en captura multi-cámara, pipelines V3C/MV-HEVC y postproducción volumétrica para deporte, eventos y patrimonio.",
+      "metadata": {
+        "fullName": "L01. Producción volumétrica y video 3D con passthrough MR",
+        "areaId": "A6",
+        "trlRange": "7-8",
+        "sublines": [
+          "Captura volumétrica multi-cámara (Microsoft Mixed Reality Capture Studios, Arcturus HoloSuite, 4DViews)",
+          "Video estereoscópico 8K/180° y 360° para HMDs (Apple Immersive Video, Meta 8K)",
+          "Passthrough MR de alta fidelidad (Apple Vision Pro, Meta Quest 3) que fusiona escenas físicas y virtuales en tiempo real",
+          "Formatos emergentes: MV-HEVC (Apple Spatial Video), ISO/IEC 23090-12 V3C/V-PCC para nubes de puntos"
+        ],
+        "sublineIds": [
+          "SL26a",
+          "SL26b",
+          "SL26c",
+          "SL26d"
+        ],
+        "sublinesText": "SL01a. Captura volumétrica multi-cámara (Microsoft Mixed Reality Capture Studios, Arcturus HoloSuite, 4DViews)\nSL01b. Video estereoscópico 8K/180° y 360° para HMDs (Apple Immersive Video, Meta 8K)\nSL01c. Passthrough MR de alta fidelidad (Apple Vision Pro, Meta Quest 3) que fusiona escenas físicas y virtuales en tiempo real\nSL01d. Formatos emergentes: MV-HEVC (Apple Spatial Video), ISO/IEC 23090-12 V3C/V-PCC para nubes de puntos",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto-mediano (2-5 años). Evidencia bibliométrica: publicaciones sobre \"volumetric video\" + \"neural radiance fields\" pasaron de ~250 (2020) a >4.800 (2024) en Scopus; CAGR ~35%. Patentes: CPC H04N 13/00 (stereoscopic video) con >18.000 familias activas [EPO PATSTAT 2024]. Patente clave US11176699B2 (Microsoft, Mixed Reality Capture Studios). Estándares: ISO/IEC 23090-5 V-PCC (Video-based Point Cloud Compression, 2021), ISO/IEC 23090-12 V3C (Visual Volumetric Video-based Coding, 2023), MV-HEVC (ISO/IEC 23008-2 Annex G) adoptado por Apple Spatial Video. Referentes: Richard Szeliski (Facebook/Meta, h-index 120+, autor Computer Vision: Algorithms and Applications), Marc Pollefeys (ETH Zürich/Microsoft, h-index 110+). Mercado: volumetric video $2.8B (2024) → $14.7B (2030) [MarketsandMarkets, ene-2025]. Regulatorio: derechos de imagen y datos biométricos volumétricos bajo GDPR Art. 9 y EU AI Act Anexo III. IMPLICACIÓN CEET: Brecha alta. Formación en captura multi-cámara, pipelines V3C/MV-HEVC y postproducción volumétrica para deporte, eventos y patrimonio.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L01",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL01a",
+          "SL01b",
+          "SL01c",
+          "SL01d"
+        ]
+      },
+      "labelDx": 6,
+      "labelDy": 75
+    },
+    {
+      "id": "L27",
+      "code": "L27",
+      "name": "Interacción háptica ligera y spatial UX",
+      "nameLines": [
+        "Interacción háptica",
+        "ligera y spatial UX"
+      ],
+      "sectorId": "D6",
+      "ringId": "trial",
+      "angleOff": -11.5,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL02a. Háptica ultrasónica sin contacto (Ultraleap STRATOS) y retroalimentación táctil por TDS\nSL02b. Spatial UX multimodal: gaze+pinch (Apple visionOS), hand-tracking markerless, voice input\nSL02c. Diseño para retail inmersivo, museos (IMERSA), aulas XR SENA y eventos en vivo\nSL02d. Guías HIG: Apple visionOS Human Interface Guidelines, Meta Presence Platform, Microsoft MRTK3\n\nCRECIMIENTO (TRL 6-8). Horizonte corto-mediano (2-5 años). Spatial UX consolidado con Apple visionOS (feb-2024) basado en gaze+pinch como paradigma nativo. Publicaciones \"spatial UI\" + \"gaze interaction\" CAGR ~28% 2020-2024 [ACM DL]. Referentes: Jeremy Bailenson (Stanford VHIL, h-index 85+, Infinite Reality 2018), Mark Billinghurst (U. South Australia, h-index 100+, pionero AR/MR). Estándares: OpenXR 1.1 (Khronos, abr-2024) con extensiones de hand-tracking y gaze; W3C WebXR Hand Input Module; IEEE 2048.4-2020 (VR comfort). Patentes: US11442542B2 (Apple, gaze-based UI), US11755108B2 (Meta, presence-based interaction). Háptica ultrasónica: Ultraleap STRATOS (arXiv:2104.02356, Carter et al.) con CAGR patentes ~40% 2021-2024. Mercado háptica: $3.1B (2023) → $12.5B (2032) [Fortune Business Insights]. Regulatorio: UNE-EN ISO 9241-11 (Usability), WCAG 2.2 con XR extensions. IMPLICACIÓN CEET: Brecha moderada-alta. UX Designer Espacial es perfil emergente. Stack: Figma+Unity, visionOS HIG, MRTK3, Adobe Aero.",
+      "metadata": {
+        "fullName": "L02. Interacción háptica ligera y spatial UX",
+        "areaId": "A6",
+        "trlRange": "6-8",
+        "sublines": [
+          "Háptica ultrasónica sin contacto (Ultraleap STRATOS) y retroalimentación táctil por TDS",
+          "Spatial UX multimodal: gaze+pinch (Apple visionOS), hand-tracking markerless, voice input",
+          "Diseño para retail inmersivo, museos (IMERSA), aulas XR SENA y eventos en vivo",
+          "Guías HIG: Apple visionOS Human Interface Guidelines, Meta Presence Platform, Microsoft MRTK3"
+        ],
+        "sublineIds": [
+          "SL27a",
+          "SL27b",
+          "SL27c",
+          "SL27d"
+        ],
+        "sublinesText": "SL02a. Háptica ultrasónica sin contacto (Ultraleap STRATOS) y retroalimentación táctil por TDS\nSL02b. Spatial UX multimodal: gaze+pinch (Apple visionOS), hand-tracking markerless, voice input\nSL02c. Diseño para retail inmersivo, museos (IMERSA), aulas XR SENA y eventos en vivo\nSL02d. Guías HIG: Apple visionOS Human Interface Guidelines, Meta Presence Platform, Microsoft MRTK3",
+        "tendencias": "CRECIMIENTO (TRL 6-8). Horizonte corto-mediano (2-5 años). Spatial UX consolidado con Apple visionOS (feb-2024) basado en gaze+pinch como paradigma nativo. Publicaciones \"spatial UI\" + \"gaze interaction\" CAGR ~28% 2020-2024 [ACM DL]. Referentes: Jeremy Bailenson (Stanford VHIL, h-index 85+, Infinite Reality 2018), Mark Billinghurst (U. South Australia, h-index 100+, pionero AR/MR). Estándares: OpenXR 1.1 (Khronos, abr-2024) con extensiones de hand-tracking y gaze; W3C WebXR Hand Input Module; IEEE 2048.4-2020 (VR comfort). Patentes: US11442542B2 (Apple, gaze-based UI), US11755108B2 (Meta, presence-based interaction). Háptica ultrasónica: Ultraleap STRATOS (arXiv:2104.02356, Carter et al.) con CAGR patentes ~40% 2021-2024. Mercado háptica: $3.1B (2023) → $12.5B (2032) [Fortune Business Insights]. Regulatorio: UNE-EN ISO 9241-11 (Usability), WCAG 2.2 con XR extensions. IMPLICACIÓN CEET: Brecha moderada-alta. UX Designer Espacial es perfil emergente. Stack: Figma+Unity, visionOS HIG, MRTK3, Adobe Aero.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L02",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL02a",
+          "SL02b",
+          "SL02c",
+          "SL02d"
+        ]
+      },
+      "labelDx": -60,
+      "labelDy": -33
+    },
+    {
+      "id": "L28",
+      "code": "L28",
+      "name": "Herramientas no-code / low-code para experiencias XR",
+      "nameLines": [
+        "Herramientas no-code /",
+        "low-code para",
+        "experiencias XR"
+      ],
+      "sectorId": "D6",
+      "ringId": "trial",
+      "angleOff": 0.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL03a. Plataformas WYSIWYG: Meta Spark Studio, Adobe Aero, 8th Wall (Niantic), Lens Studio (Snap)\nSL03b. WebXR y WebGPU para experiencias sin instalación (A-Frame, Three.js, Babylon.js, Model-Viewer)\nSL03c. Editores visuales para Unity/Unreal (Unity Visual Scripting, Blueprints UE5)\nSL03d. Integración con IA generativa para creación de activos 3D (Luma AI, Meshy, Tripo AI)\n\nCRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto (≤2 años). Democratización acelerada por convergencia con GenAI. 8th Wall (Niantic) reporta >50.000 desarrolladores WebAR (2024); Meta Spark alcanzó >600M usuarios AR (Meta Q3 2024). Publicaciones \"WebXR\" + \"no-code AR\" CAGR ~45% 2021-2024. Patentes: US11514082B1 (Snap, AR authoring platform), EP3995952A1 (Niantic, cloud AR authoring). Estándares: W3C WebXR Device API (CR ene-2024), WebGPU W3C Rec. abr-2024. Frameworks: A-Frame (20K+ estrellas GitHub), Babylon.js (Microsoft), Three.js (180K+ estrellas). Integración GenAI: Luma AI Genie, Meshy (text-to-3D), NVIDIA Edify 3D (2024) reducen creación de assets 3D de días a minutos. Mercado no-code dev platforms: $21.2B (2023) → $187B (2030) [Grand View Research]. Regulatorio: licenciamiento de activos IA-generados (USPTO AI Guidance feb-2024), privacidad en captura AR en espacios públicos. IMPLICACIÓN CEET: Brecha CRÍTICA. Oportunidad de formación masiva: aprendices pueden crear experiencias XR sin programación avanzada. Ruta corta al empleo.",
+      "metadata": {
+        "fullName": "L03. Herramientas no-code / low-code para experiencias XR",
+        "areaId": "A6",
+        "trlRange": "7-8",
+        "sublines": [
+          "Plataformas WYSIWYG: Meta Spark Studio, Adobe Aero, 8th Wall (Niantic), Lens Studio (Snap)",
+          "WebXR y WebGPU para experiencias sin instalación (A-Frame, Three.js, Babylon.js, Model-Viewer)",
+          "Editores visuales para Unity/Unreal (Unity Visual Scripting, Blueprints UE5)",
+          "Integración con IA generativa para creación de activos 3D (Luma AI, Meshy, Tripo AI)"
+        ],
+        "sublineIds": [
+          "SL28a",
+          "SL28b",
+          "SL28c",
+          "SL28d"
+        ],
+        "sublinesText": "SL03a. Plataformas WYSIWYG: Meta Spark Studio, Adobe Aero, 8th Wall (Niantic), Lens Studio (Snap)\nSL03b. WebXR y WebGPU para experiencias sin instalación (A-Frame, Three.js, Babylon.js, Model-Viewer)\nSL03c. Editores visuales para Unity/Unreal (Unity Visual Scripting, Blueprints UE5)\nSL03d. Integración con IA generativa para creación de activos 3D (Luma AI, Meshy, Tripo AI)",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto (≤2 años). Democratización acelerada por convergencia con GenAI. 8th Wall (Niantic) reporta >50.000 desarrolladores WebAR (2024); Meta Spark alcanzó >600M usuarios AR (Meta Q3 2024). Publicaciones \"WebXR\" + \"no-code AR\" CAGR ~45% 2021-2024. Patentes: US11514082B1 (Snap, AR authoring platform), EP3995952A1 (Niantic, cloud AR authoring). Estándares: W3C WebXR Device API (CR ene-2024), WebGPU W3C Rec. abr-2024. Frameworks: A-Frame (20K+ estrellas GitHub), Babylon.js (Microsoft), Three.js (180K+ estrellas). Integración GenAI: Luma AI Genie, Meshy (text-to-3D), NVIDIA Edify 3D (2024) reducen creación de assets 3D de días a minutos. Mercado no-code dev platforms: $21.2B (2023) → $187B (2030) [Grand View Research]. Regulatorio: licenciamiento de activos IA-generados (USPTO AI Guidance feb-2024), privacidad en captura AR en espacios públicos. IMPLICACIÓN CEET: Brecha CRÍTICA. Oportunidad de formación masiva: aprendices pueden crear experiencias XR sin programación avanzada. Ruta corta al empleo.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L03",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL03a",
+          "SL03b",
+          "SL03c",
+          "SL03d"
+        ]
+      },
+      "labelDx": -60,
+      "labelDy": -45
+    },
+    {
+      "id": "L29",
+      "code": "L29",
+      "name": "Motores 3D en tiempo real y pipelines de virtual production",
+      "nameLines": [
+        "Motores 3D en tiempo",
+        "real y pipelines de",
+        "virtual production"
+      ],
+      "sectorId": "D6",
+      "ringId": "adopt",
+      "angleOff": 0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 9
+      },
+      "description": "SL04a. Unreal Engine 5.4+ (Epic Games) con Nanite, Lumen y MetaHuman Animator\nSL04b. Unity 6 con HDRP, DOTS y Unity Sentis (inferencia IA on-device)\nSL04c. Virtual Production con LED walls (ILM StageCraft, Disney Mandalorian workflow), camera tracking (Mo-Sys, Vicon, stYpe)\nSL04d. nDisplay, Live Link, OSC, FreeD protocol para sincronización de cámaras y escenas\n\nMESETA DE ADOPCIÓN → CRECIMIENTO (TRL 8-9). Horizonte actual-corto. Virtual Production madura: ILM StageCraft (The Mandalorian desde 2019) estableció paradigma; Disney, Netflix, HBO con >40 volumes LED operativos en 2024. Unreal Engine 5.4 domina con ~65% de market share en virtual production [Epic State of Unreal 2024]. Publicaciones \"virtual production\" + \"real-time rendering\" CAGR ~32% 2020-2024 [Scopus + IEEE Xplore]. Patentes: CPC G06T 15/00 (3D image rendering) con >32.000 familias activas. Patente clave US10997786B2 (Epic Games, real-time lighting). Referentes: Tim Sweeney (Epic, creador Unreal), John Carmack (ex-Meta, padre 3D gaming). Estándares: SMPTE ST 2110 (professional media over IP), OpenUSD (AOUSD/Linux Foundation ago-2024 con Pixar, Adobe, Apple, Autodesk, NVIDIA). Mercado virtual production: $3.0B (2023) → $10.1B (2032) [Precedence Research]. Regulatorio: Hollywood AI Act (California SB 1047, 2024), WGA/SAG-AFTRA acuerdos sobre deepfakes y actores sintéticos (2023). IMPLICACIÓN CEET: Brecha CRÍTICA. Virtual Production Specialist es rol de alto valor. Stack obligatorio: Unreal Engine 5, DaVinci Resolve, Blender, Mo-Sys/stYpe tracking.",
+      "metadata": {
+        "fullName": "L04. Motores 3D en tiempo real y pipelines de virtual production",
+        "areaId": "A6",
+        "trlRange": "8-9",
+        "sublines": [
+          "Unreal Engine 5.4+ (Epic Games) con Nanite, Lumen y MetaHuman Animator",
+          "Unity 6 con HDRP, DOTS y Unity Sentis (inferencia IA on-device)",
+          "Virtual Production con LED walls (ILM StageCraft, Disney Mandalorian workflow), camera tracking (Mo-Sys, Vicon, stYpe)",
+          "nDisplay, Live Link, OSC, FreeD protocol para sincronización de cámaras y escenas"
+        ],
+        "sublineIds": [
+          "SL29a",
+          "SL29b",
+          "SL29c",
+          "SL29d"
+        ],
+        "sublinesText": "SL04a. Unreal Engine 5.4+ (Epic Games) con Nanite, Lumen y MetaHuman Animator\nSL04b. Unity 6 con HDRP, DOTS y Unity Sentis (inferencia IA on-device)\nSL04c. Virtual Production con LED walls (ILM StageCraft, Disney Mandalorian workflow), camera tracking (Mo-Sys, Vicon, stYpe)\nSL04d. nDisplay, Live Link, OSC, FreeD protocol para sincronización de cámaras y escenas",
+        "tendencias": "MESETA DE ADOPCIÓN → CRECIMIENTO (TRL 8-9). Horizonte actual-corto. Virtual Production madura: ILM StageCraft (The Mandalorian desde 2019) estableció paradigma; Disney, Netflix, HBO con >40 volumes LED operativos en 2024. Unreal Engine 5.4 domina con ~65% de market share en virtual production [Epic State of Unreal 2024]. Publicaciones \"virtual production\" + \"real-time rendering\" CAGR ~32% 2020-2024 [Scopus + IEEE Xplore]. Patentes: CPC G06T 15/00 (3D image rendering) con >32.000 familias activas. Patente clave US10997786B2 (Epic Games, real-time lighting). Referentes: Tim Sweeney (Epic, creador Unreal), John Carmack (ex-Meta, padre 3D gaming). Estándares: SMPTE ST 2110 (professional media over IP), OpenUSD (AOUSD/Linux Foundation ago-2024 con Pixar, Adobe, Apple, Autodesk, NVIDIA). Mercado virtual production: $3.0B (2023) → $10.1B (2032) [Precedence Research]. Regulatorio: Hollywood AI Act (California SB 1047, 2024), WGA/SAG-AFTRA acuerdos sobre deepfakes y actores sintéticos (2023). IMPLICACIÓN CEET: Brecha CRÍTICA. Virtual Production Specialist es rol de alto valor. Stack obligatorio: Unreal Engine 5, DaVinci Resolve, Blender, Mo-Sys/stYpe tracking.",
+        "impact": "Muy Alto",
+        "horizon": "Corto (1-2 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L04",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL04a",
+          "SL04b",
+          "SL04c",
+          "SL04d"
+        ]
+      },
+      "labelDx": 18,
+      "labelDy": 72
+    },
+    {
+      "id": "L30",
+      "code": "L30",
+      "name": "Mapeo espacial y anclajes persistentes en dispositivos de consumo",
+      "nameLines": [
+        "Mapeo espacial y",
+        "anclajes persistentes",
+        "en dispositivos de",
+        "consumo"
+      ],
+      "sectorId": "D6",
+      "ringId": "trial",
+      "angleOff": 11.5,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL05a. SLAM visual-inercial (ARKit 7, ARCore Geospatial, Meta Scene Understanding)\nSL05b. Anclajes persistentes en la nube (Google Cloud Anchors, Microsoft Azure Spatial Anchors, Niantic Lightship VPS)\nSL05c. Visual Positioning Systems (VPS) con precisión cm-level y OGC GeoPose 1.0 (2022)\nSL05d. Mapas semánticos 3D con deep learning (NeRF, 3D Gaussian Splatting) para reconstrucción de interiores\n\nCRECIMIENTO (TRL 7-8). Horizonte corto-mediano (2-5 años). SLAM visual-inercial maduro en dispositivos de consumo: ARKit (iOS 11+, 2017) con LiDAR desde iPhone 12 Pro; ARCore Geospatial API (Google, may-2022) cubre >100 países con Street View. Niantic Lightship VPS con >300.000 ubicaciones escaneadas (2024). Publicaciones \"visual SLAM\" + \"visual positioning\" CAGR ~25% 2020-2024 [IEEE Xplore]. Patentes: CPC G06T 7/73 (3D pose estimation) >12.000 familias; US10943401B2 (Niantic, cloud anchors), US11113599B2 (Google, VPS). Referentes: Andrew Davison (Imperial College, h-index 75+, MonoSLAM), Raul Mur-Artal (ORB-SLAM). Estándares: OGC GeoPose 1.0 (oct-2022) para interoperabilidad de pose geoespacial; IEEE P2784 (smart city digital twin). NeRF/3DGS disruptores: papers Mildenhall 2020 (NeRF, 5000+ citas) y Kerbl 2023 (3D Gaussian Splatting, 1500+ citas en 18 meses). Mercado indoor positioning: $11.8B (2023) → $43.5B (2030) [MarketsandMarkets]. Regulatorio: mapping de interiores bajo RGPD Art. 35 (DPIA), Ley 1581 Colombia habeas data. IMPLICACIÓN CEET: Brecha alta. Aplicación en turismo, retail, mantenimiento, formación técnica.",
+      "metadata": {
+        "fullName": "L05. Mapeo espacial y anclajes persistentes en dispositivos de consumo",
+        "areaId": "A6",
+        "trlRange": "7-8",
+        "sublines": [
+          "SLAM visual-inercial (ARKit 7, ARCore Geospatial, Meta Scene Understanding)",
+          "Anclajes persistentes en la nube (Google Cloud Anchors, Microsoft Azure Spatial Anchors, Niantic Lightship VPS)",
+          "Visual Positioning Systems (VPS) con precisión cm-level y OGC GeoPose 1.0 (2022)",
+          "Mapas semánticos 3D con deep learning (NeRF, 3D Gaussian Splatting) para reconstrucción de interiores"
+        ],
+        "sublineIds": [
+          "SL30a",
+          "SL30b",
+          "SL30c",
+          "SL30d"
+        ],
+        "sublinesText": "SL05a. SLAM visual-inercial (ARKit 7, ARCore Geospatial, Meta Scene Understanding)\nSL05b. Anclajes persistentes en la nube (Google Cloud Anchors, Microsoft Azure Spatial Anchors, Niantic Lightship VPS)\nSL05c. Visual Positioning Systems (VPS) con precisión cm-level y OGC GeoPose 1.0 (2022)\nSL05d. Mapas semánticos 3D con deep learning (NeRF, 3D Gaussian Splatting) para reconstrucción de interiores",
+        "tendencias": "CRECIMIENTO (TRL 7-8). Horizonte corto-mediano (2-5 años). SLAM visual-inercial maduro en dispositivos de consumo: ARKit (iOS 11+, 2017) con LiDAR desde iPhone 12 Pro; ARCore Geospatial API (Google, may-2022) cubre >100 países con Street View. Niantic Lightship VPS con >300.000 ubicaciones escaneadas (2024). Publicaciones \"visual SLAM\" + \"visual positioning\" CAGR ~25% 2020-2024 [IEEE Xplore]. Patentes: CPC G06T 7/73 (3D pose estimation) >12.000 familias; US10943401B2 (Niantic, cloud anchors), US11113599B2 (Google, VPS). Referentes: Andrew Davison (Imperial College, h-index 75+, MonoSLAM), Raul Mur-Artal (ORB-SLAM). Estándares: OGC GeoPose 1.0 (oct-2022) para interoperabilidad de pose geoespacial; IEEE P2784 (smart city digital twin). NeRF/3DGS disruptores: papers Mildenhall 2020 (NeRF, 5000+ citas) y Kerbl 2023 (3D Gaussian Splatting, 1500+ citas en 18 meses). Mercado indoor positioning: $11.8B (2023) → $43.5B (2030) [MarketsandMarkets]. Regulatorio: mapping de interiores bajo RGPD Art. 35 (DPIA), Ley 1581 Colombia habeas data. IMPLICACIÓN CEET: Brecha alta. Aplicación en turismo, retail, mantenimiento, formación técnica.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L05",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL05a",
+          "SL05b",
+          "SL05c",
+          "SL05d"
+        ]
+      },
+      "labelDx": -12,
+      "labelDy": -84
+    },
+    {
+      "id": "L31",
+      "code": "L31",
+      "name": "Motion/face/eye tracking markerless y analytics XR",
+      "nameLines": [
+        "Motion/face/eye",
+        "tracking markerless y",
+        "analytics XR"
+      ],
+      "sectorId": "D6",
+      "ringId": "trial",
+      "angleOff": 23.0,
+      "maturity": {
+        "scaleId": "trl",
+        "value": 8
+      },
+      "description": "SL06a. Body tracking markerless con deep learning (MediaPipe Holistic, NVIDIA Maxine, Apple Vision Pro body pose)\nSL06b. Face tracking ARKit Face Mesh 52 blendshapes, Meta Avatars SDK\nSL06c. Eye tracking foveated (Tobii, Apple Vision Pro, Meta Quest Pro) con foveated rendering\nSL06d. Analytics XR: heatmaps de mirada, métricas de atención/presencia (Cognitive3D, Varjo Insights)\n\nCRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto (≤2 años). Motion/face tracking markerless como commodity: MediaPipe (Google, open source, 25K+ estrellas GitHub), Apple Vision Pro hand tracking a 30Hz sub-milímetro, Meta Quest 3 body tracking sin sensores extra. Publicaciones \"markerless motion capture\" + \"eye tracking\" CAGR ~30% 2020-2024 [Scopus]. Patentes: CPC G06V 40/20 (human body recognition) >8.500 familias; US11532131B1 (Meta, body pose without external sensors), US11669155B2 (Apple, eye tracking Vision Pro). Referentes: Christian Theobalt (MPI Informatik, h-index 90+, performance capture), Pascal Fua (EPFL, h-index 95+, computer vision). Foveated rendering con eye tracking reduce carga GPU 30-50% [NVIDIA Research 2024]. Estándares: ISO/IEC 30107 (biometric presentation attack detection), IEEE 2048.6 (body tracking). Mercado eye tracking: $1.2B (2023) → $5.1B (2030) [Fortune Business Insights]. Regulatorio CRÍTICO: datos biométricos son \"categoría especial\" bajo GDPR Art. 9; Illinois BIPA con demandas por >$650M (2020-2024); EU AI Act Art. 5 prohíbe inferencia emocional en lugares de trabajo y educación (vigor feb-2025). IMPLICACIÓN CEET: Brecha alta. Convergencia con L20 BCI de Teleinformática. Formación en MediaPipe + PyTorch + consentimiento informado.",
+      "metadata": {
+        "fullName": "L06. Motion/face/eye tracking markerless y analytics XR",
+        "areaId": "A6",
+        "trlRange": "7-8",
+        "sublines": [
+          "Body tracking markerless con deep learning (MediaPipe Holistic, NVIDIA Maxine, Apple Vision Pro body pose)",
+          "Face tracking ARKit Face Mesh 52 blendshapes, Meta Avatars SDK",
+          "Eye tracking foveated (Tobii, Apple Vision Pro, Meta Quest Pro) con foveated rendering",
+          "Analytics XR: heatmaps de mirada, métricas de atención/presencia (Cognitive3D, Varjo Insights)"
+        ],
+        "sublineIds": [
+          "SL31a",
+          "SL31b",
+          "SL31c",
+          "SL31d"
+        ],
+        "sublinesText": "SL06a. Body tracking markerless con deep learning (MediaPipe Holistic, NVIDIA Maxine, Apple Vision Pro body pose)\nSL06b. Face tracking ARKit Face Mesh 52 blendshapes, Meta Avatars SDK\nSL06c. Eye tracking foveated (Tobii, Apple Vision Pro, Meta Quest Pro) con foveated rendering\nSL06d. Analytics XR: heatmaps de mirada, métricas de atención/presencia (Cognitive3D, Varjo Insights)",
+        "tendencias": "CRECIMIENTO ACELERADO (TRL 7-8). Horizonte corto (≤2 años). Motion/face tracking markerless como commodity: MediaPipe (Google, open source, 25K+ estrellas GitHub), Apple Vision Pro hand tracking a 30Hz sub-milímetro, Meta Quest 3 body tracking sin sensores extra. Publicaciones \"markerless motion capture\" + \"eye tracking\" CAGR ~30% 2020-2024 [Scopus]. Patentes: CPC G06V 40/20 (human body recognition) >8.500 familias; US11532131B1 (Meta, body pose without external sensors), US11669155B2 (Apple, eye tracking Vision Pro). Referentes: Christian Theobalt (MPI Informatik, h-index 90+, performance capture), Pascal Fua (EPFL, h-index 95+, computer vision). Foveated rendering con eye tracking reduce carga GPU 30-50% [NVIDIA Research 2024]. Estándares: ISO/IEC 30107 (biometric presentation attack detection), IEEE 2048.6 (body tracking). Mercado eye tracking: $1.2B (2023) → $5.1B (2030) [Fortune Business Insights]. Regulatorio CRÍTICO: datos biométricos son \"categoría especial\" bajo GDPR Art. 9; Illinois BIPA con demandas por >$650M (2020-2024); EU AI Act Art. 5 prohíbe inferencia emocional en lugares de trabajo y educación (vigor feb-2025). IMPLICACIÓN CEET: Brecha alta. Convergencia con L20 BCI de Teleinformática. Formación en MediaPipe + PyTorch + consentimiento informado.",
+        "impact": "Muy Alto",
+        "horizon": "Medio (2-5 años)",
+        "derivedFields": [
+          "impact",
+          "horizon"
+        ],
+        "originalCode": "L06",
+        "originalDriver": "D2",
+        "originalAreaId": "A1",
+        "originalSublineIds": [
+          "SL06a",
+          "SL06b",
+          "SL06c",
+          "SL06d"
+        ]
+      },
+      "labelDx": -12,
+      "labelDy": -102
+    }
+  ],
+  "scales": [
+    {
+      "id": "trl",
+      "label": "Technology Readiness Level",
+      "min": 1,
+      "max": 9,
+      "buckets": [
+        {
+          "rangeStart": 1,
+          "rangeEnd": 3,
+          "label": "Básica",
+          "color": "#4FC3F7"
+        },
+        {
+          "rangeStart": 4,
+          "rangeEnd": 6,
+          "label": "Aplicada",
+          "color": "#FFB74D"
+        },
+        {
+          "rangeStart": 7,
+          "rangeEnd": 9,
+          "label": "Madura",
+          "color": "#66BB6A"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "viewBoxWidth": 1200,
+    "viewBoxHeight": 1060,
+    "centerX": 600,
+    "centerY": 520,
+    "outerRadius": 400
+  },
+  "metadata": {
+    "sourceApps": {
+      "software": {
+        "titulo": "Radar Tecnológico — Teleinformática CEET 2026–2036",
+        "subtitulo": "Vigilancia Científico-Tecnológica · CEET-GICS · SENA",
+        "version": "v2.0",
+        "horizonte": "2026-2036",
+        "regional": "Distrito Capital",
+        "centro": "Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA",
+        "grupo": "GICS — Grupo de Investigación del CEET",
+        "vision_2035": "En 2036, el CEET será reconocido como el principal formador de talento humano especializado en teleinformática avanzada en Colombia y la región Andina, contribuyendo a posicionar a Bogotá-Región como hub latinoamericano en IA aplicada, ingeniería de datos, software inteligente y ciberseguridad, con egresados capaces de diseñar, operar y gobernar sistemas ciberfísicos confiables y soberanos.",
+        "metodologia": [
+          "UNE 166006:2018 (Vigilancia Tecnológica)",
+          "ISO 56006:2021 (Gestión de Inteligencia Estratégica)",
+          "TRL ISO 16290:2013",
+          "Marco PESTEL/STEEP"
+        ],
+        "taxonomias": [
+          "IPC/CPC (patentes · EPO/USPTO/WIPO)",
+          "Scopus ASJC / WoS Categories (literatura)",
+          "3GPP/IEEE/NIST/ISO (estándares)"
+        ],
+        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "autores": [
+          "Víctor Claudio Vladimir Cortés Arévalo - Vigía Tecnológico"
+        ]
+      },
+      "digitalContent": {
+        "titulo": "Radar Tecnológico — Producción de Contenidos Digitales CEET 2026–2036",
+        "subtitulo": "Vigilancia Científico-Tecnológica · CEET-GICS · SENA",
+        "version": "v2.0",
+        "horizonte": "2026-2036",
+        "regional": "Distrito Capital",
+        "centro": "Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA",
+        "grupo": "GICS — Grupo de Investigación del CEET",
+        "vision_2035": "En 2036, el CEET será reconocido como referente nacional y latinoamericano en la formación de talento humano para la producción de contenidos digitales inmersivos, experiencias espaciales y entornos virtuales interactivos, contribuyendo a posicionar a Bogotá-Región como hub creativo y tecnológico en XR, metaversos, virtual production e industrias creativas 4.0, con egresados capaces de diseñar, producir y operar experiencias inmersivas confiables, accesibles y éticamente responsables.",
+        "metodologia": [
+          "UNE 166006:2018 (Vigilancia Tecnológica)",
+          "ISO 56006:2021 (Gestión de Inteligencia Estratégica)",
+          "TRL ISO 16290:2013",
+          "Marco PESTEL/STEEP"
+        ],
+        "taxonomias": [
+          "IPC/CPC (patentes · EPO/USPTO/WIPO)",
+          "Scopus ASJC / WoS Categories (literatura)",
+          "OpenXR/W3C/ISO-MPEG/Khronos (estándares)"
+        ],
+        "fuente": "Elaboración propia basada en ejercicio VCyT CEET-GICS (2025). Metodología tipo Gartner Technology Radar.",
+        "autores": [
+          "Jhon Fernando Suárez Suárez. Vigía Tecnológico"
+        ]
+      }
+    },
+    "sectorAreas": {
+      "D1": [
+        "Inteligencia Artificial y Aprendizaje Automático"
+      ],
+      "D2": [
+        "Ingeniería de Datos y Analítica Avanzada"
+      ],
+      "D3": [
+        "Desarrollo y Operación de Software con IA"
+      ],
+      "D4": [
+        "Interfaces Inmersivas y Sistemas Ciberfísicos"
+      ],
+      "D5": [
+        "Ciberseguridad, Gobernanza y Soberanía Digital"
+      ],
+      "D6": [
+        "Realidad Extendida (XR) y Metaversos"
+      ]
+    },
+    "areas": {
+      "D1": {
+        "id": "A1",
+        "label": "Inteligencia Artificial y Aprendizaje Automático",
+        "description": "Inteligencia Artificial y Aprendizaje Automático\n\nCampo que abarca el diseño, desarrollo e implementación de sistemas basados en IA/ML, modelos fundacionales, IA generativa y agentes autónomos.\n\nClasificación:\n• IPC/CPC: G06N 3/00 (neural networks), G06N 5/00 (knowledge-based), G06N 20/00 (machine learning)\n• Scopus ASJC: 1702 (Artificial Intelligence), 1712 (Software)\n• ACM CCS: Computing methodologies → Artificial intelligence",
+        "fullDriverName": "D1. ACELERACIÓN DE LA INTELIGENCIA ARTIFICIAL (Superciclo IA)",
+        "driverDescription": "D1. ACELERACIÓN DE LA INTELIGENCIA ARTIFICIAL (Superciclo IA)\n\nIntegración de IA/ML como componente arquitectónico fundamental del software empresarial y los sistemas ciberfísicos. Transición de sistemas que «usan» IA como herramienta a sistemas «nativos» en IA con capacidad agéntica.\n\nCAGR publicaciones: ~38% [est., Scopus ASJC 1702 «AI» 2020–2024] · CAGR patentes: ~32% [est., CPC G06N 2020–2024, EPO PATSTAT]\nTRL agregado: 4–8 · Volumen: ~520k publicaciones y ~180k familias de patentes acumuladas (Lens.org, cons. 2025)\n\nEl direccionador de mayor dinamismo global. Permea D2 (MLOps para datos), D3 (AI-native dev), D4 (IA física) y D5 (AI governance).",
+        "originalDriver": "D1",
+        "originalAreaId": "A1"
+      },
+      "D2": {
+        "id": "A2",
+        "label": "Ingeniería de Datos y Analítica Avanzada",
+        "description": "Ingeniería de Datos y Analítica Avanzada\n\nCampo que abarca el diseño, construcción y operación de plataformas de datos, pipelines, analítica avanzada y sistemas decisionales autónomos.\n\nClasificación:\n• IPC/CPC: G06F 16/00 (information retrieval), G06F 16/25 (integration of heterogeneous data), G06Q 10/04 (forecasting)\n• Scopus ASJC: 1710, 1802 (Management Science)\n• ACM CCS: Information systems → Data management systems",
+        "fullDriverName": "D2. DATO COMO INFRAESTRUCTURA ESTRATÉGICA",
+        "driverDescription": "D2. DATO COMO INFRAESTRUCTURA ESTRATÉGICA\n\nConsolidación del dato como activo productivo y estratégico: arquitecturas unificadas (Lakehouse), operaciones automáticas (MLOps/DataOps), analítica aumentada con IA y gobernanza como código. El dato pasa de subproducto a infraestructura crítica para la decisión autónoma.\n\nCAGR publicaciones: ~28% [est., Scopus ASJC 1710 «Information Systems» 2020–2024] · CAGR patentes: ~22% [est., CPC G06F 16/00]\nTRL agregado: 6–9 · Mercado global Big Data Analytics: $348B (2024) [IDC WW Big Data Spending Guide]\n\nHabilitador transversal de D1 (dato para entrenar IA), D3 (observabilidad) y D5 (gobernanza).",
+        "originalDriver": "D2",
+        "originalAreaId": "A2"
+      },
+      "D3": {
+        "id": "A3",
+        "label": "Desarrollo y Operación de Software con IA",
+        "description": "Desarrollo y Operación de Software con IA\n\nCampo que abarca la transformación del SDLC mediante asistentes de IA, plataformas de desarrollo interno, automatización de pruebas, observabilidad inteligente y optimización financiera de la nube.\n\nClasificación:\n• IPC/CPC: G06F 8/00 (software development), G06F 11/36 (software testing), G06F 9/50 (resource allocation)\n• Scopus ASJC: 1712 (Software), 1706 (Computer Science Applications)\n• ACM CCS: Software and its engineering",
+        "fullDriverName": "D3. INGENIERÍA DE SOFTWARE AUMENTADA POR IA",
+        "driverDescription": "D3. INGENIERÍA DE SOFTWARE AUMENTADA POR IA\n\nRedefinición integral del ciclo de vida de desarrollo de software (SDLC) con IA embebida: desde generación de código por lenguaje natural hasta observabilidad predictiva, plataformas internas de desarrollo y FinOps. El software se produce, prueba, despliega y opera con asistencia IA nativa.\n\nCAGR publicaciones: ~24% [est., Scopus ASJC 1712 «Software» 2020–2024] · CAGR patentes: ~20% [est., CPC G06F 8/00]\nTRL agregado: 6–9\n\nHabilitado por D1 (LLMs) y D2 (datos de telemetría); condicionado por D5 (supply-chain security).",
+        "originalDriver": "D3",
+        "originalAreaId": "A3"
+      },
+      "D4": {
+        "id": "A4",
+        "label": "Interfaces Inmersivas y Sistemas Ciberfísicos",
+        "description": "Interfaces Inmersivas y Sistemas Ciberfísicos\n\nCampo que abarca gemelos digitales, computación espacial, XR, robótica autónoma, IA física e interfaces humano-máquina avanzadas.\n\nClasificación:\n• IPC/CPC: G05B 17/02 (simulation), B25J 9/16 (robot control with AI), G06F 3/01 (user interfaces), A61B 5/24 (neural interfaces)\n• Scopus ASJC: 2207 (Control and Systems Engineering), 1707 (Computer Vision and Graphics)\n• ACM CCS: Human-centered computing → Human computer interaction (HCI)",
+        "fullDriverName": "D4. CONVERGENCIA CIBERFÍSICA Y AUMENTO HUMANO",
+        "driverDescription": "D4. CONVERGENCIA CIBERFÍSICA Y AUMENTO HUMANO\n\nFusión del mundo digital y físico mediante gemelos digitales, realidad extendida, robótica colaborativa, IA física e interfaces neurales. Los sistemas ciberfísicos integran sensado, cómputo, actuación y aprendizaje en entornos reales.\n\nCAGR publicaciones: ~26% [est., Scopus «digital twin» + «cyber-physical systems» 2020–2024] · CAGR patentes: ~20% [est., CPC G05B 17/02, B25J]\nTRL agregado: 4–9 (amplio rango: gemelos maduros, BCI emergente)\n\nEscala D1 (IA aplicada a mundo físico) y D3 (software para control); regulado por D5 (seguridad ciberfísica).",
+        "originalDriver": "D4",
+        "originalAreaId": "A4"
+      },
+      "D5": {
+        "id": "A5",
+        "label": "Ciberseguridad, Gobernanza y Soberanía Digital",
+        "description": "Ciberseguridad, Gobernanza y Soberanía Digital\n\nCampo que abarca la protección de sistemas, datos y modelos IA; la criptografía de nueva generación; la gobernanza regulatoria y la soberanía digital en el contexto geopolítico.\n\nClasificación:\n• IPC/CPC: H04L 9/00 (cryptographic mechanisms), G06F 21/00 (security arrangements), H04L 63/00 (network security)\n• Scopus ASJC: 1711 (Signal Processing), 1705 (Computer Networks and Communications)\n• ACM CCS: Security and privacy",
+        "fullDriverName": "D5. CONFIANZA DIGITAL, SOBERANÍA Y GOBERNANZA",
+        "driverDescription": "D5. CONFIANZA DIGITAL, SOBERANÍA Y GOBERNANZA\n\nRequisitos transversales elevados a estratégicos: ciberseguridad preventiva con IA, criptografía resistente a computación cuántica, computación confidencial, gobernanza de IA y soberanía digital. Respuesta integrada a la amenaza cuántica, a la proliferación de shadow AI y a las tensiones geopolíticas.\n\nCAGR publicaciones: ~30% [est., Scopus «cybersecurity» + «post-quantum» 2020–2024] · CAGR patentes: ~25% [est., CPC H04L 9/00, G06F 21/00]\nTRL agregado: 5–9\n\nDireccionador donde la regulación (EU AI Act, NIS2, NIST PQC, Ley 1581 Colombia) impulsa la innovación tanto como el mercado.",
+        "originalDriver": "D5",
+        "originalAreaId": "A5"
+      },
+      "D6": {
+        "id": "A6",
+        "label": "Realidad Extendida (XR) y Metaversos",
+        "description": "Realidad Extendida (XR) y Metaversos\n\nCampo que abarca las tecnologías de representación visual inmersiva y la construcción de entornos virtuales interactivos tridimensionales, incluyendo realidad virtual (VR), realidad aumentada (AR), realidad mixta (MR) y plataformas metaversales, así como la infraestructura de computación espacial, virtual production y tecnologías de seguimiento y captura que las soportan.\n\nSubcategorías internas:\n• Realidad Virtual (VR), Realidad Aumentada (AR) y Realidad Mixta (MR\n• Spatial Computing\n• Tecnologías de Seguimiento y Captura\n\nClasificación:\n• IPC/CPC: G06T 19/00 (manipulación 3D), G06T 15/00 (rendering 3D), H04N 13/00 (estereoscópico), G06T 7/73 (3D pose estimation), G06V 40/20 (human body recognition), G06F 3/011 (input basado en movimiento del usuario)\n• Scopus ASJC: 1707 (Computer Graphics and Computer-Aided Design), 1711 (Signal Processing), 1712 (Software), 3107 (Human-Computer Interaction), 2207 (Control and Systems Engineering)\n• ACM CCS: Human-centered computing → Mixed / augmented reality, Virtual reality; Computing methodologies → Computer graphics; Tracking",
+        "fullDriverName": "D2. Experiencias Inmersivas y Espaciales",
+        "driverDescription": "D2. Experiencias Inmersivas y Espaciales\n\nDireccionador estratégico que articula la transición del CEET hacia la formación de talento humano en producción de contenidos digitales inmersivos, experiencias espaciales y entornos virtuales interactivos. Integra tecnologías XR (VR/AR/MR), computación espacial, gemelos digitales de contenido, captura volumétrica, virtual production y herramientas de creación asistida por IA. Habilita la convergencia entre industrias creativas (cine, música, gaming), sectores productivos (retail, manufactura, salud, educación) y patrimonio cultural.\n\nCAGR publicaciones: ~32% [est., Scopus «extended reality» + «spatial computing» 2020-2024] · CAGR patentes: ~28% [est., CPC G06T 19/00, H04N 13/00]\nTRL agregado: 6-9 · Mercado XR global: $41B (2023) → $252B (2028) [IDC WW AR/VR Forecast 2024]\n\nConvergencia directa con D1 (IA generativa para assets 3D), D3 (motores 3D en tiempo real), D4 (interfaces espaciales y ciberfísicas) y D5 (gobernanza de biometría y deepfakes).",
+        "originalDriver": "D2",
+        "originalAreaId": "A1"
+      }
+    }
+  }
+}

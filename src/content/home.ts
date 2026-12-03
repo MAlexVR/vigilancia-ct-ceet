@@ -35,7 +35,7 @@ export interface HomeContent {
 export const homeContent: HomeContent = {
   // Diapositivas: "Taller de Prospectiva y Vigilancia: Herramientas para fortalecimiento de la pertinencia y calidad de la FPI" y "Agenda"
   hero: {
-    title: "Prospectiva y Vigilancia Tecnológica para el fortalecimiento de la FPI",
+    title: "Prospectiva y Vigilancia Científico-Tecnológica para el fortalecimiento de la FPI",
     lead: "Metodología basada en los lineamientos del sistema PREVIOS del SENA para anticipar cambios del entorno, reducir la incertidumbre y orientar decisiones que fortalezcan la pertinencia, calidad y transformación de la Formación Profesional Integral en el CEET.",
   },
 
@@ -152,8 +152,8 @@ export const homeContent: HomeContent = {
       "Modernización de la infraestructura física y tecnológica.",
       "Identificación de tecnologías y ocupaciones emergentes.",
       "Definición del tipo de formación, servicios tecnológicos y/o de innovación.",
-      "Formulación de proyectos de I+D+i.",
-      "Impulso al emprendimiento.",
+      "Proyectos de I+D+i.",
+      "Emprendimiento.",
     ],
   },
 };

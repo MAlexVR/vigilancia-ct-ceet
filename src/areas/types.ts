@@ -1,5 +1,6 @@
 import type { RadarData } from "@/lib/radar-data";
 import type { TrajectoryConfig, TrajectoryDataset } from "@/lib/trajectory";
+import type { RadarMaturityBand } from "@/types/radar";
 
 export type AreaId = "electricidad" | "electronica" | "telecomunicaciones" | "teleinformatica";
 
@@ -33,6 +34,7 @@ export interface AreaContent {
   /** e.g. "2026-2036" */
   horizon: string;
   radar: RadarData;
+  radarMaturityBands?: RadarMaturityBand[];
   trajectory: {
     config: TrajectoryConfig;
     build: () => TrajectoryDataset;

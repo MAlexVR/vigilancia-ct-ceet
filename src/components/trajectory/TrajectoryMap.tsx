@@ -26,7 +26,7 @@ import type { TrajectoryConfig, TrajectoryDataset, TrajectoryItem } from "@/lib/
 import { byDriver, byLayer } from "@/lib/trajectory";
 import { TrajectoryProvider } from "./TrajectoryProvider";
 import { TrajectoryLane } from "./TrajectoryLane";
-import { TrajectoryLegend } from "./TrajectoryLegend";
+import { TrajectoryLegend, TrajectoryMaturityLegend } from "./TrajectoryLegend";
 
 // ── Props ─────────────────────────────────────────────────────────────────────
 
@@ -139,6 +139,12 @@ export function TrajectoryMap({
 
             return (
               <TabsContent key={driver.key} value={driver.key}>
+                {driver.description && <p className="mb-3 text-xs text-muted-foreground">{driver.description}</p>}
+                {config.maturityLegend && (
+                  <div className="mb-3 lg:hidden">
+                    <TrajectoryMaturityLegend levels={config.maturityLegend} />
+                  </div>
+                )}
                 <div className="flex gap-4">
                   {/* Main grid — sole horizontal scroller (touch swipe to reveal all horizon columns) */}
                   <div

@@ -59,6 +59,7 @@ export function TrajectoryDetail({ item, config, onClose, className }: Trajector
     if (custom) return <>{custom}</>;
   }
 
+  const maturity = config.maturityLegend?.find((level) => level.id === item.maturity);
   const layerLabel =
     config.layers.find((l) => l.key === item.layer)?.label ?? item.layer;
   const horizonLabel =
@@ -95,6 +96,11 @@ export function TrajectoryDetail({ item, config, onClose, className }: Trajector
             <Badge variant="outline" className="text-xs">
               {horizonLabel}
             </Badge>
+            {maturity && (
+              <Badge variant="outline" className="text-xs" style={{ borderColor: maturity.color }}>
+                {maturity.label}
+              </Badge>
+            )}
             {item.gap && (
               <Badge variant="secondary" className="text-xs">
                 {item.gap}
@@ -107,7 +113,7 @@ export function TrajectoryDetail({ item, config, onClose, className }: Trajector
       <Separator className="my-3" />
 
       {/* Detail text */}
-      <p className="text-sm text-muted-foreground">{item.detail}</p>
+      {item.detail && <p className="text-sm text-muted-foreground">{item.detail}</p>}
 
       {/* Metric */}
       {item.metric && (
