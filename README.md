@@ -70,7 +70,7 @@ En la integración su horizonte se actualiza a **2026–2036** (`public/data/cee
 
 ### 4. Teleinformática (`2026–2036` — Software y Contenidos Digitales consolidados)
 
-Consolida en un único radar y mapa de trayectoria (`public/data/ceet-teleinformatica.json`) los módulos previos de **Software** (D1–D5, líneas L01–L25, 100 sublíneas) y **Contenidos Digitales** (reasignado como **D6** con color `#00838F` para evitar colisión con D4, líneas **L26–L31** y sublíneas `SL26a–SL31d`, conservando los códigos originales `L01–L06` e IDs previos en metadatos sin alterar nombres, anillos, TRL ni textos de sublíneas).
+Consolida en un único radar y mapa de trayectoria (`public/data/ceet-teleinformatica.json`) los módulos previos de **Software** (D1–D5, líneas L01–L25, 100 sublíneas) y **Contenidos Digitales** (reasignado como **D6** con color `#6D4C41` para evitar colisión con D4, líneas **L26–L31** y sublíneas `SL26a–SL31d`, conservando los códigos originales `L01–L06` e IDs previos en metadatos sin alterar nombres, anillos, TRL ni textos de sublíneas).
 
 - **Direccionadores y líneas (6 direccionadores, 31 líneas L01–L31, 124 sublíneas):**
   - **D1:** Aceleración de la Inteligencia Artificial (Superciclo IA) (L01–L05 · 5 líneas)
@@ -265,7 +265,7 @@ npm run build-storybook  # Compilación estática de Storybook (storybook build)
   - `v2.2.0` – `v2.3.0` (2026): Integración del Mapa de Trayectoria (motor genérico + dataset del informe de vigilancia) y ampliación de cobertura en L2–L4 hasta 72 ítems totales, manteniendo el horizonte 2025–2035.
 - **Teleinformática:**
   - `v2.0.0` (2026, aplicaciones independientes de Software y Contenidos Digitales): Rediseño en Next.js 16 / React 19 / Tailwind CSS v4 sobre adaptador propio (`database.json`) con 25 líneas en Software (D1–D5) y 6 líneas en Contenidos Digitales (etiquetado originalmente como D2).
-  - **Consolidación en `vigilancia-ct-ceet` (2026):** Unificación bajo un solo esquema compartido (`ceet-teleinformatica.json` y `trajectory-data.teleinformatica.ts`), integrando Contenidos Digitales como D6 (L26–L31, color `#00838F`) y conservando los 116 ítems únicos de trayectoria.
+  - **Consolidación en `vigilancia-ct-ceet` (2026):** Unificación bajo un solo esquema compartido (`ceet-teleinformatica.json` y `trajectory-data.teleinformatica.ts`), integrando Contenidos Digitales como D6 (L26–L31, color `#6D4C41`) y conservando los 116 ítems únicos de trayectoria.
 
 ## Uso de inteligencia artificial en el ejercicio investigativo
 

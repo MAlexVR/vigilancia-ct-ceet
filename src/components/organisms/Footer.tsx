@@ -36,7 +36,8 @@ export function Footer() {
           </p>
           <p className="text-xs md:text-sm text-white/90 mt-1 leading-snug">
             {t("center")}
-            &middot; {t("region")}
+            {" · "}
+            {t("region")}
           </p>
         </div>
       </div>

@@ -27,7 +27,7 @@ describe.skipIf(!existsSync(sources))("Teleinformática source parity", () => {
         `D${index + 1}`, driver.nombre, -120 + 60 * index,
       ]),
     );
-    expect(schema.sectors[5].color).toBe("#00838F");
+    expect(schema.sectors[5].color).toBe("#6D4C41");
     expect(schema.rings.map(({ id, label, outerRadius }) => [id, label, outerRadius])).toEqual(
       software.anillos.map((ring: { id: string; nombre: string }, index: number) => [
         phases[ring.id], ring.nombre, 160 + 80 * index,
