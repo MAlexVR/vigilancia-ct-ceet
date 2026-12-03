@@ -15,9 +15,9 @@ export const electricidad: ReadyArea = {
     trajectory: {
       config: electricidadConfig,
       build: buildElectricidadTrajectory,
-      fileName: "Mapa_Trayectoria_Electricidad_CEET",
+      fileName: "Mapa_Trayectoria_CEET_Electricidad",
     },
-    radarFileName: "Radar_Tecnologico_CEET_2026-2036",
+    radarFileName: "Radar_Tecnologico_CEET_Electricidad_2026-2036",
     authors: [
       {
         title: "Autora:",

@@ -15,9 +15,9 @@ export const telecomunicaciones: ReadyArea = {
     trajectory: {
       config: telecomConfig,
       build: buildTelecomTrajectory,
-      fileName: "Mapa_Trayectoria_CEET",
+      fileName: "Mapa_Trayectoria_CEET_Telecomunicaciones",
     },
-    radarFileName: "Radar_Tecnologico_CEET_2025-2035",
+    radarFileName: "Radar_Tecnologico_CEET_Telecomunicaciones_2025-2035",
     authors: [
       {
         title: "Autor:",

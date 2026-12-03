@@ -8,7 +8,7 @@ import type { ReadyArea } from "./types";
 export const electronica: ReadyArea = {
   id: "electronica",
   name: "Electrónica",
-  accent: "#39a900",
+  accent: "#14532d",
   content: {
     horizon: "2026-2036",
     radar: electronicaRadar,
