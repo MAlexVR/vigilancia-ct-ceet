@@ -84,17 +84,19 @@ export function MobileLayout({
               {texts.mobileIntro}
             </p>
             <Separator className="my-2 opacity-50" />
-            <p className="font-semibold text-sena-blue mb-1">Guía Rápida</p>
+            <details>
+              <summary className="font-semibold text-sena-blue cursor-pointer">Guía Rápida</summary>
             <ul className="list-disc list-inside space-y-0.5">
               <li>Usa <strong className="text-sena-green">dos dedos para zoom</strong> o los botones (+/-).</li>
               <li>Arrastra para mover el mapa.</li>
               <li>Toca un punto para ver detalles.</li>
               <li>Explora con "Filtros" y "Leyenda".</li>
             </ul>
+            </details>
           </div>
 
-          <Card>
-            <CardContent className="p-0.5">
+          <Card className="-mx-3 rounded-none border-x-0">
+            <CardContent className="p-0">
               <div
                 ref={setMobileRef}
                 className="relative overflow-hidden aspect-square flex items-center justify-center bg-sena-gray-light/40 rounded-lg border touch-none"

@@ -1,7 +1,7 @@
 {
   "name": "vigilancia-ct-ceet",
   "version": "2.0.0",
-  "description": "Radar Tecnológico Interactivo — Electrónica CEET 2026-2036 | SENA",
+  "description": "Radar Tecnol\u00f3gico Interactivo \u2014 Electr\u00f3nica CEET 2026-2036 | SENA",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
@@ -71,5 +71,9 @@
     "typescript": "^6.0.3",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "minimatch": "^10.2.5"
   }
 }

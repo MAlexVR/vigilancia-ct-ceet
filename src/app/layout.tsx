@@ -22,14 +22,11 @@ export const metadata: Metadata = {
     "Vigilancia científico-tecnológica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA 2026-2036.",
   keywords: ["radar tecnológico", "vigilancia tecnológica", "SENA", "CEET", "GICS"],
   authors: [{ name: "Mauricio Alexander Vargas Rodríguez" }],
-  icons: {
-    icon: "/favicon/favicon.ico",
-  },
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Radar Tech",
+    title: "VT CEET",
   },
 };
 

@@ -1,15 +1,20 @@
 {
-  "name": "Radar Tecnológico CEET",
-  "short_name": "Radar Tech",
-  "description": "Radar de vigilancia tecnológica del área de electrónica — CEET SENA 2026-2036",
+  "name": "Vigilancia Tecnológica CEET",
+  "short_name": "VT CEET",
+  "description": "Vigilancia científico-tecnológica y prospectiva del CEET — SENA",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#020617",
+  "background_color": "#ffffff",
   "theme_color": "#39a900",
   "icons": [
     {
-      "src": "/logo-sena.png",
+      "src": "/icons/icon-192.png",
       "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
