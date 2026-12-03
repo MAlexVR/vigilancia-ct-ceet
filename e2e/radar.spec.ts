@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Radar Tecnológico — Página principal", () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/electronica");
   });
 
   test("carga la página con el título del radar", async ({ page }) => {
@@ -45,6 +45,20 @@ test.describe("Radar Tecnológico — Página principal", () => {
       el.dispatchEvent(new WheelEvent("wheel", { deltaY: -100 }))
     );
     await expect(container).toBeVisible();
+  });
+});
+
+test.describe("Inicio y selector", () => {
+  test("el inicio enlaza al radar de electrónica", async ({ page }) => {
+    await page.goto("/");
+    await page.getByRole("main").getByRole("link", { name: "Electrónica" }).click();
+    await expect(page).toHaveURL(/\/electronica$/);
+  });
+
+  test("el selector muestra las vigilancias", async ({ page }) => {
+    await page.goto("/electronica");
+    await page.getByRole("button", { name: /Seleccionar vigilancia/ }).click();
+    await expect(page.getByRole("navigation", { name: "Vigilancias" })).toBeVisible();
   });
 });
 

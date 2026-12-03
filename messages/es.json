@@ -1,7 +1,5 @@
 {
   "radar": {
-    "title": "Radar Tecnológico — Electrónica CEET 2026-2036",
-    "source": "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
     "selectTech": "Selecciona una tecnología",
     "selectTechHint": "Haz clic en un punto del radar o en la tabla de nomenclaturas para ver detalles, madurez (TRL) y recomendaciones.",
     "trlLevel": "Nivel de TRL",
@@ -40,7 +38,6 @@
     "tabLegend": "Leyenda",
     "exportPNGShort": "Exportar PNG",
     "exportPDFShort": "Exportar PDF",
-    "appDescription": "Aplicación web interactiva de vigilancia científico-tecnológica para el área de electrónica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA.",
     "notMapped": "No Graficadas / Excluidas",
     "ringsTitle": "Anillos (fase de adopción CEET)",
     "sectorsTitle": "Sectores (Direccionadores)"
@@ -89,17 +86,17 @@
   },
   "header": {
     "title": "Vigilancia Tecnológica CEET",
-    "subtitle": "Radar y Mapa de Trayectoria · Electrónica · SENA",
     "help": "Ayuda",
     "about": "Acerca de",
     "trajectory": "Mapa de Trayectoria Tecnológica",
-    "menu": "Menú"
+    "menu": "Menú",
+    "home": "Inicio",
+    "homeLogo": "Ir al inicio",
+    "homeSubtitle": "Radar y Mapa de Trayectoria · SENA"
   },
   "trajectory": {
     "title": "Mapa de Trayectoria Tecnológica",
     "description": "Visualización de la hoja de ruta tecnológica CEET 2026-2036 por direccionadores estratégicos y capas de acción.",
-    "introTitle": "Mapa de Trayectoria Tecnológica del área de Electrónica",
-    "introText": "Esta visualización proyecta en el tiempo (2026–2036) la evolución de las capacidades del área de Electrónica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET). Es un producto del ejercicio de Vigilancia Científico-Tecnológica y de la prospectiva tecnológica del Centro: organiza, por direccionador estratégico y horizonte de adopción, las tecnologías, la infraestructura, el talento, los proyectos de I+D+i y las alianzas que el área requiere para anticipar el cambio tecnológico, cerrar brechas de formación y orientar las decisiones estratégicas hacia una oferta formativa pertinente y a la vanguardia del sector.",
     "sourcesTitle": "Fuentes teóricas",
     "exportPDF": "Exportar PDF",
     "exportingPDF": "Exportando…",

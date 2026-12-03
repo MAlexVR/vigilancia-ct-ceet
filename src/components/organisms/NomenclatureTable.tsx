@@ -3,13 +3,8 @@
 import { useContext } from "react";
 import { useStore } from "zustand/react";
 import { Technology } from "@/types/radar";
-import {
-  RINGS,
-  SECTORS,
-  TECHNOLOGIES,
-  EXCLUDED_TECHNOLOGIES,
-  getTrlColor,
-} from "@/lib/radar-data";
+import { getTrlColor } from "@/lib/radar-data";
+import { useArea } from "@/areas/context";
 import { RadarStoreContext } from "@/core/store";
 import { useRadarSelection, useRadarFilters } from "@/core/hooks";
 import type { RadarRing, RadarSector, RadarItem } from "@/core";
@@ -227,14 +222,15 @@ function NomenclatureTablePropsImpl({
   selectedTech,
   onSelect,
 }: Required<NomenclatureTableProps>) {
+  const { radar } = useArea().content;
   return (
     <NomenclatureTableRender
       filteredTechs={filteredTechs}
       selectedTech={selectedTech}
       onSelect={onSelect}
-      rings={RINGS}
-      sectors={SECTORS}
-      excludedTechnologies={EXCLUDED_TECHNOLOGIES}
+      rings={radar.rings}
+      sectors={radar.sectors}
+      excludedTechnologies={radar.excluded}
     />
   );
 }

@@ -1,8 +1,8 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import { useContext } from "react";
 import { useStore } from "zustand/react";
-import { RINGS, SECTORS } from "@/lib/radar-data";
 import { RadarStoreContext } from "@/core/store";
 import type { RadarRing, RadarSector } from "@/core";
 import type { Ring, Sector } from "@/types/radar";
@@ -125,6 +125,7 @@ function RadarLegendStoreImpl() {
 
 export function RadarLegend({ rings, sectors }: RadarLegendProps = {}) {
   const store = useContext(RadarStoreContext);
+  const { radar } = useArea().content;
 
   if (rings && sectors) {
     return <RadarLegendPropsImpl rings={rings} sectors={sectors} />;
@@ -134,5 +135,5 @@ export function RadarLegend({ rings, sectors }: RadarLegendProps = {}) {
     return <RadarLegendStoreImpl />;
   }
 
-  return <RadarLegendRender rings={RINGS} sectors={SECTORS} />;
+  return <RadarLegendRender rings={radar.rings} sectors={radar.sectors} />;
 }

@@ -1,5 +1,7 @@
 "use client";
 
+import { Fragment } from "react";
+import { useArea } from "@/areas/context";
 import Image from "next/image";
 import {
   Dialog,
@@ -9,7 +11,6 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { APP_VERSION } from "@/lib/version";
-import { SECTORS, TECHNOLOGIES } from "@/lib/radar-data";
 
 interface AboutModalProps {
   open: boolean;
@@ -17,6 +18,7 @@ interface AboutModalProps {
 }
 
 export function AboutModal({ open, onOpenChange }: AboutModalProps) {
+  const { radar, authors, texts } = useArea().content;
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent
@@ -71,38 +73,33 @@ export function AboutModal({ open, onOpenChange }: AboutModalProps) {
             <p className="flex justify-between items-center border-b border-sena-gray-light pb-1.5">
               <span className="font-semibold text-sena-blue">Datos</span>
               <span className="text-right text-xs">
-                {TECHNOLOGIES.length} tecnologías · {SECTORS.length} direccionadores
+                {radar.technologies.length} tecnologías · {radar.sectors.length} direccionadores
               </span>
             </p>
             <p className="flex justify-between items-center pb-0.5 pt-1">
               <span className="font-semibold text-sena-blue">Actualización</span>
-              <span className="text-right text-xs">Diciembre 2026</span>
+              <span className="text-right text-xs">{texts.updated}</span>
             </p>
           </div>
 
           <p className="text-[11px] text-sena-gray-dark leading-relaxed bg-sena-gray-light/20 px-3 py-3 rounded-xl border border-sena-gray-light/50">
-            Herramienta web de vigilancia científico-tecnológica y prospectiva
-            del área de electrónica. Visualiza la madurez y adopción de
-            tecnologías clave para el horizonte 2026-2036, organizadas por nivel
-            TRL y direccionadores estratégicos.
+            {texts.aboutIntro}
           </p>
 
           <div className="bg-sena-green/10 rounded-xl p-3 border border-sena-green/20 mt-2 text-left space-y-2">
-            <div>
-              <p className="text-xs font-semibold text-sena-green mb-1">Autores:</p>
-              <p className="text-[11px] text-sena-gray-dark leading-tight">
-                Ing. Óscar Andrés Pulido Casallas <br />
-                Ing. Diana Cristina Limas Ramirez <br />
-                Instructores — Área de Electrónica
-              </p>
-            </div>
-            <div className="border-t border-sena-green/20 pt-2">
-              <p className="text-xs font-semibold text-sena-green mb-1">Coautor:</p>
-              <p className="text-[11px] text-sena-gray-dark leading-tight">
-                Ing. Mauricio Alexander Vargas Rodríguez, MSc., MBA Esp. PM. <br />
-                Instructor G14 — Área de Telecomunicaciones
-              </p>
-            </div>
+            {authors.map((group, i) => (
+              <div key={group.title} className={i > 0 ? "border-t border-sena-green/20 pt-2" : undefined}>
+                <p className="text-xs font-semibold text-sena-green mb-1">{group.title}</p>
+                <p className="text-[11px] text-sena-gray-dark leading-tight">
+                  {group.lines.map((line, j) => (
+                    <Fragment key={j}>
+                      {j > 0 && <br />}
+                      {line}
+                    </Fragment>
+                  ))}
+                </p>
+              </div>
+            ))}
           </div>
 
           <div className="flex justify-center flex-col items-center gap-1 pt-3 pb-2 border-t border-sena-gray-light/50">

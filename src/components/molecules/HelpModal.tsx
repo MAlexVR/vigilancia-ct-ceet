@@ -1,5 +1,6 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import {
   Dialog,
   DialogContent,
@@ -9,7 +10,6 @@ import {
 } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { HelpCircle } from "lucide-react";
-import { RINGS } from "@/lib/radar-data";
 
 interface HelpModalProps {
   open: boolean;
@@ -44,6 +44,10 @@ const TRL_LEVELS = [
 ];
 
 export function HelpModal({ open, onOpenChange }: HelpModalProps) {
+  const { radar, texts, horizon, trajectory } = useArea().content;
+  const codes = radar.technologies.map((t) => t.code).sort();
+  const lineRange = `${codes[0]}–${codes[codes.length - 1]}`;
+  const driverRange = `${radar.sectors[0].id}–${radar.sectors[radar.sectors.length - 1].id}`;
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent
@@ -60,7 +64,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
             id="help-modal-description"
             className="text-sena-gray-dark/80 mt-1"
           >
-            Conceptos clave del Radar Tecnológico de Electrónica
+            {texts.helpDescription}
           </DialogDescription>
         </DialogHeader>
 
@@ -122,7 +126,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              {[...RINGS].reverse().map((ring) => (
+              {[...radar.rings].reverse().map((ring) => (
                 <div key={ring.id} className="space-y-1">
                   <div className="flex items-center gap-2">
                     <div
@@ -158,27 +162,21 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
               Mapa de Trayectoria Tecnológica
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Visualiza la <strong>evolución de capacidades del área de Electrónica del
-              CEET en el tiempo</strong> (horizonte 2026-2036) organizada por
-              direccionadores estratégicos (D1–D4) y cuatro capas de acción.
+              Visualiza la <strong>{texts.helpTrajectoryScope}</strong> (horizonte {horizon}) organizada por
+              direccionadores estratégicos ({driverRange}) y cuatro capas de acción.
             </p>
 
             {/* 4 capas */}
             <div className="grid gap-2 border border-sena-gray-light rounded-lg p-3 bg-sena-gray-light/20">
               <p className="text-xs font-semibold text-sena-blue mb-1">4 Capas de Acción</p>
-              {[
-                { code: "L1", label: "Tecnologías",      color: "#1565C0" },
-                { code: "L2", label: "Infraestructura",  color: "#2E7D32" },
-                { code: "L3", label: "Talento & I+D+i",  color: "#6A1B9A" },
-                { code: "L4", label: "Alianzas",         color: "#00838F" },
-              ].map((layer) => (
-                <div key={layer.code} className="flex items-center gap-2">
+              {trajectory.config.layers.map((layer) => (
+                <div key={layer.key} className="flex items-center gap-2">
                   <div
                     className="w-4 h-4 rounded-sm shrink-0"
                     style={{ backgroundColor: layer.color }}
                   />
                   <span className="text-xs font-semibold" style={{ color: layer.color }}>
-                    {layer.code}
+                    {layer.key}
                   </span>
                   <span className="text-xs text-muted-foreground">{layer.label}</span>
                 </div>
@@ -187,7 +185,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
 
             <p className="text-xs text-muted-foreground leading-relaxed">
               Las capas L1–L4 no deben confundirse con los códigos de línea
-              tecnológica (L01–L26) del radar: cada nodo de la capa Tecnologías
+              tecnológica ({lineRange}) del radar: cada nodo de la capa Tecnologías
               corresponde a una línea.
             </p>
             {/* Cómo usarlo */}
@@ -204,7 +202,7 @@ export function HelpModal({ open, onOpenChange }: HelpModalProps) {
                 <li className="flex items-start gap-1.5">
                   <span className="text-sena-green font-bold mt-0.5">→</span>
                   <span>
-                    <strong>Navegar:</strong> selecciona el direccionador estratégico (D1–D4)
+                    <strong>Navegar:</strong> selecciona el direccionador estratégico ({driverRange})
                     con los tabs superiores; las filas representan las capas de acción.
                   </span>
                 </li>

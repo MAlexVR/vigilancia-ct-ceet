@@ -1,8 +1,8 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import { useState, useRef, useCallback, useEffect } from "react";
 import { Technology, ActiveFilters } from "@/types/radar";
-import { TECHNOLOGIES } from "@/lib/radar-data";
 import { Header } from "@/components/organisms/Header";
 import { Footer } from "@/components/organisms/Footer";
 import { RadarChart } from "@/components/organisms/RadarChart";
@@ -20,15 +20,15 @@ import { useZoomPan } from "@/hooks/useZoomPan";
 
 /* ─── Export helpers ─────────────────────────────────────────── */
 
-async function downloadPNG(svgEl: SVGSVGElement) {
+async function downloadPNG(svgEl: SVGSVGElement, fileName: string) {
   const canvas = await svgToCanvas(svgEl, 3);
   const link = document.createElement("a");
-  link.download = "Radar_Tecnologico_CEET_Electronica_2026-2036.png";
+  link.download = `${fileName}.png`;
   link.href = canvas.toDataURL("image/png");
   link.click();
 }
 
-async function downloadPDF(svgEl: SVGSVGElement) {
+async function downloadPDF(svgEl: SVGSVGElement, fileName: string) {
   const canvas = await svgToCanvas(svgEl, 3);
   const imgData = canvas.toDataURL("image/png");
   const { jsPDF } = await import("jspdf");
@@ -36,7 +36,7 @@ async function downloadPDF(svgEl: SVGSVGElement) {
   const pageW = pdf.internal.pageSize.getWidth();
   const pageH = pdf.internal.pageSize.getHeight();
 
-  // Calculate image size maintaining original aspect ratio (viewBox: 1200 × 1060)
+  // Calculate image size maintaining the viewBox aspect ratio
   const imgMaxW = pageW - 20;
   const imgMaxH = pageH - 20;
   const imgRatio = canvas.width / canvas.height; // 3600/3180 ≈ 1.13
@@ -52,7 +52,7 @@ async function downloadPDF(svgEl: SVGSVGElement) {
   const yOff = (pageH - imgH) / 2;
 
   pdf.addImage(imgData, "PNG", xOff, yOff, imgW, imgH);
-  pdf.save("Radar_Tecnologico_CEET_Electronica_2026-2036.pdf");
+  pdf.save(`${fileName}.pdf`);
 }
 
 /* ─── Main Component ─────────────────────────────────────────── */
@@ -60,10 +60,11 @@ async function downloadPDF(svgEl: SVGSVGElement) {
 export function RadarTemplate() {
   const [selectedTech, setSelectedTech] = useState<Technology | null>(null);
   const [hoveredTech, setHoveredTech] = useState<Technology | null>(null);
-  const [filters, setFilters] = useState<ActiveFilters>({
-    sectors: new Set([0, 1, 2, 3, 4]),
-    rings: new Set([0, 1, 2, 3]),
-  });
+  const { radar, radarFileName } = useArea().content;
+  const [filters, setFilters] = useState<ActiveFilters>(() => ({
+    sectors: new Set(radar.sectors.map((_, i) => i)),
+    rings: new Set(radar.rings.map((_, i) => i)),
+  }));
   const [exporting, setExporting] = useState(false);
 
   const {
@@ -83,7 +84,7 @@ export function RadarTemplate() {
   const [mobileNode, setMobileNode] = useState<HTMLDivElement | null>(null);
   const svgRef = useRef<SVGSVGElement>(null);
 
-  const filteredTechs = TECHNOLOGIES.filter(
+  const filteredTechs = radar.technologies.filter(
     (t) => filters.sectors.has(t.sector) && filters.rings.has(t.ring),
   );
 
@@ -147,11 +148,11 @@ export function RadarTemplate() {
     setMobileNode(node);
   }, []);
 
-  const handleExport = async (fn: (svg: SVGSVGElement) => Promise<void>) => {
+  const handleExport = async (fn: (svg: SVGSVGElement, fileName: string) => Promise<void>) => {
     if (!svgRef.current || exporting) return;
     setExporting(true);
     try {
-      await fn(svgRef.current);
+      await fn(svgRef.current, radarFileName);
     } catch (err) {
       console.error("Export failed:", err);
     }

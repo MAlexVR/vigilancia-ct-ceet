@@ -1,5 +1,6 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import { useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -57,6 +58,7 @@ export function MobileLayout({
   setMobileRef,
 }: MobileLayoutProps) {
   const [mobileTab, setMobileTab] = useState("radar");
+  const { texts } = useArea().content;
 
   return (
     <main className="flex-1 container-sena py-3 md:hidden overflow-y-auto">
@@ -79,7 +81,7 @@ export function MobileLayout({
         <TabsContent value="radar">
           <div className="mb-3 bg-sena-gray-light/50 border border-sena-gray-light rounded-lg p-3 text-xs text-sena-gray-dark shadow-sm">
             <p className="mb-2 leading-relaxed text-sena-blue font-medium text-[11px]">
-              Vigilancia científico-tecnológica — Electrónica CEET 2026-2036
+              {texts.mobileIntro}
             </p>
             <Separator className="my-2 opacity-50" />
             <p className="font-semibold text-sena-blue mb-1">Guía Rápida</p>

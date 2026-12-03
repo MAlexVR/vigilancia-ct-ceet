@@ -3,20 +3,14 @@
 /**
  * TrajectoryModal — Radix Dialog wrapper for the Trajectory Map.
  *
- * Integration layer: this molecule is allowed to import the domain adapter
- * (trajectory-data.electronica) because it sits outside the motor/engine
- * architectural boundary enforced by arch.test.ts.
+ * Integration layer: config, dataset and texts come from the current area
+ * (useArea), keeping the engine free of domain imports (arch.test.ts).
  *
  * Layout:
  *   - Mobile: full-screen (like AboutModal / HelpModal)
  *   - Desktop: nearly full-screen (w-[98vw] max-w-[1400px] h-[92vh]) with flex-col
  *   - Right panel: TrajectoryDetail when an item is selected (desktop side-by-side,
  *     mobile stacked below the map)
- *
- * Ported from vigilancia-telecomunicaciones' TrajectoryModal.tsx; the only
- * domain-specific swap is the config/dataset import (electronica instead of
- * telecom). The theoretical sources footer is kept verbatim (domain-neutral
- * methodology references).
  */
 
 import { useState, useRef, useCallback, useMemo } from "react";
@@ -31,10 +25,7 @@ import {
 } from "@/components/ui/dialog";
 import { TrajectoryMap, TrajectoryDetail } from "@/components/trajectory";
 import type { TrajectoryItem } from "@/lib/trajectory";
-import {
-  electronicaConfig,
-  buildElectronicaTrajectory,
-} from "@/lib/trajectory-data.electronica";
+import { useArea } from "@/areas/context";
 import { downloadElementAsPDF } from "@/core";
 
 // ── Props ─────────────────────────────────────────────────────────────────────
@@ -50,8 +41,9 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
   const t = useTranslations("trajectory");
   const tHeader = useTranslations("header");
 
-  // Build dataset once — electronicaConfig and buildElectronicaTrajectory are pure
-  const dataset = useMemo(() => buildElectronicaTrajectory(), []);
+  const { trajectory, texts } = useArea().content;
+  // Build dataset once per area — builders are pure
+  const dataset = useMemo(() => trajectory.build(), [trajectory]);
 
   // Local selection state — toggling the same item deselects it
   const [selected, setSelected] = useState<TrajectoryItem | null>(null);
@@ -76,14 +68,14 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
     try {
       await downloadElementAsPDF(mapContainerRef.current, {
         title: tHeader("trajectory"),
-        filename: "Mapa_Trayectoria_CEET_Electronica",
+        filename: trajectory.fileName,
       });
     } catch {
       setExportError(t("exportError"));
     } finally {
       setExporting(false);
     }
-  }, [t, tHeader]);
+  }, [t, tHeader, trajectory]);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -161,14 +153,14 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
                 {/* Contextual introduction — frames the map as a VCyT / prospectiva product */}
                 <div className="mb-4 rounded-lg border-l-4 border-sena-green bg-sena-green/5 px-4 py-3">
                   <h3 className="text-sm font-bold text-sena-blue">
-                    {t("introTitle")}
+                    {texts.trajectoryIntroTitle}
                   </h3>
                   <p className="mt-1 text-xs leading-relaxed text-sena-gray-dark/90 md:text-[13px]">
-                    {t("introText")}
+                    {texts.trajectoryIntroText}
                   </p>
                 </div>
                 <TrajectoryMap
-                  config={electronicaConfig}
+                  config={trajectory.config}
                   dataset={dataset}
                   onSelect={handleSelect}
                   selectedId={selected?.id ?? null}
@@ -229,7 +221,7 @@ export function TrajectoryModal({ open, onOpenChange }: TrajectoryModalProps) {
             >
               <TrajectoryDetail
                 item={selected}
-                config={electronicaConfig}
+                config={trajectory.config}
                 onClose={() => setSelected(null)}
               />
             </div>

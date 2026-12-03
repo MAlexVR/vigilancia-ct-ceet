@@ -17,20 +17,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Radar Tecnológico — Electrónica CEET | SENA",
+  title: "Vigilancia Tecnológica CEET | SENA",
   description:
-    "Radar interactivo de vigilancia científico-tecnológica del área de electrónica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA 2026-2036.",
-  keywords: [
-    "radar tecnológico",
-    "electrónica",
-    "vigilancia tecnológica",
-    "IIoT",
-    "microelectrónica",
-    "IA",
-    "SENA",
-    "CEET",
-    "GICS",
-  ],
+    "Vigilancia científico-tecnológica del Centro de Electricidad, Electrónica y Telecomunicaciones (CEET) — SENA 2026-2036.",
+  keywords: ["radar tecnológico", "vigilancia tecnológica", "SENA", "CEET", "GICS"],
   authors: [{ name: "Mauricio Alexander Vargas Rodríguez" }],
   icons: {
     icon: "/favicon/favicon.ico",

@@ -1,7 +1,7 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import { Separator } from "@/components/ui/separator";
-import { SECTORS, RINGS, TECHNOLOGIES } from "@/lib/radar-data";
 import type { ActiveFilters } from "@/types/radar";
 import { Filter, Gauge } from "lucide-react";
 
@@ -18,6 +18,8 @@ export function MobileFilters({
   toggleRing,
   filteredCount,
 }: MobileFiltersProps) {
+  const { radar } = useArea().content;
+  const { rings: RINGS, sectors: SECTORS, technologies: TECHNOLOGIES } = radar;
   return (
     <div className="mt-4 space-y-4">
       {/* Sector chips */}

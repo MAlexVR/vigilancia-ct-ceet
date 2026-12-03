@@ -3,13 +3,8 @@
 import { useContext } from "react";
 import { useStore } from "zustand/react";
 import { Technology } from "@/types/radar";
-import {
-  RINGS,
-  SECTORS,
-  getTrlColor,
-  getTrlLabel,
-  TECHNOLOGIES,
-} from "@/lib/radar-data";
+import { getTrlColor, getTrlLabel } from "@/lib/radar-data";
+import { useArea } from "@/areas/context";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -276,12 +271,13 @@ interface TechDetailProps {
 }
 
 function TechDetailPropsImpl({ tech }: TechDetailProps) {
+  const { radar } = useArea().content;
   return (
     <TechDetailRender
       tech={tech ?? null}
-      rings={RINGS}
-      sectors={SECTORS}
-      technologies={TECHNOLOGIES}
+      rings={radar.rings}
+      sectors={radar.sectors}
+      technologies={radar.technologies}
     />
   );
 }

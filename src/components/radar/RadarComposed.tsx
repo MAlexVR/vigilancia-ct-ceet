@@ -16,7 +16,7 @@ import {
 import { TechDetail } from "@/components/organisms/TechDetail";
 import { NomenclatureTable } from "@/components/organisms/NomenclatureTable";
 import { RadarLegend as DefaultRadarLegend } from "@/components/organisms/RadarLegend";
-import { TECHNOLOGIES, RINGS, SECTORS } from "@/lib/radar-data";
+import { useArea } from "@/areas/context";
 import type { Technology } from "@/types/radar";
 
 /**
@@ -114,15 +114,18 @@ export function RadarRoot({
 
 // ── Helpers ────────────────────────────────────────────────────
 
-function findLegacyTech(id: string | null): Technology | null {
-  if (!id) return null;
-  return TECHNOLOGIES.find((t) => t.id === id) ?? null;
+function useFindTech() {
+  const { technologies } = useArea().content.radar;
+  return (id: string | null): Technology | null =>
+    technologies.find((t) => t.id === id) ?? null;
 }
 
 // ── Chart ─────────────────────────────────────────────────────
 
 export function RadarChart({ className }: { className?: string }) {
   const ctx = useRadarContext();
+  const { technologies } = useArea().content.radar;
+  const findTech = useFindTech();
   const store = useRadarStoreContext();
   const filters = useStore(store, (s) => s.filters);
 
@@ -142,12 +145,12 @@ export function RadarChart({ className }: { className?: string }) {
           Array.from(filters.rings).map((id) => ringIdToIndex.get(id) ?? -1),
         );
 
-  const filteredTechs = TECHNOLOGIES.filter(
+  const filteredTechs = technologies.filter(
     (t) => activeSectors.has(t.sector) && activeRings.has(t.ring),
   );
 
-  const selected = findLegacyTech(ctx.selectedItemId);
-  const hovered = findLegacyTech(ctx.hoveredItemId);
+  const selected = findTech(ctx.selectedItemId);
+  const hovered = findTech(ctx.hoveredItemId);
 
   return (
     <div className={className}>
@@ -168,12 +171,13 @@ export function RadarChart({ className }: { className?: string }) {
 
 export function RadarFilters({ className }: { className?: string }) {
   const { activeSectorIds, activeRingIds, toggleSector, toggleRing } = useRadarFilters();
+  const { rings, sectors } = useArea().content.radar;
 
   return (
     <div className={className}>
       <div className="space-y-1">
         <p className="text-xs font-bold uppercase">Direccionadores</p>
-        {SECTORS.map((s) => {
+        {sectors.map((s) => {
           const isOn =
             activeSectorIds.size === 0 || activeSectorIds.has(s.id);
           return (
@@ -190,7 +194,7 @@ export function RadarFilters({ className }: { className?: string }) {
       </div>
       <div className="space-y-1 mt-3">
         <p className="text-xs font-bold uppercase">Fase de Adopción</p>
-        {RINGS.map((r) => {
+        {rings.map((r) => {
           const isOn = activeRingIds.size === 0 || activeRingIds.has(r.id);
           return (
             <button
@@ -212,7 +216,8 @@ export function RadarFilters({ className }: { className?: string }) {
 
 export function RadarDetail({ className }: { className?: string }) {
   const ctx = useRadarContext();
-  const tech = findLegacyTech(ctx.selectedItemId) ?? findLegacyTech(ctx.hoveredItemId);
+  const findTech = useFindTech();
+  const tech = findTech(ctx.selectedItemId) ?? findTech(ctx.hoveredItemId);
   return (
     <div className={className}>
       <TechDetail tech={tech} />
@@ -234,11 +239,12 @@ export function RadarLegend({ className }: { className?: string }) {
 
 export function RadarNomenclatureTable({ className }: { className?: string }) {
   const ctx = useRadarContext();
+  const findTech = useFindTech();
   const { filteredItems } = useRadarFilters();
   const filteredTechs = filteredItems
-    .map((i) => findLegacyTech(i.id))
+    .map((i) => findTech(i.id))
     .filter((t): t is Technology => t !== null);
-  const selected = findLegacyTech(ctx.selectedItemId);
+  const selected = findTech(ctx.selectedItemId);
 
   return (
     <div className={className}>

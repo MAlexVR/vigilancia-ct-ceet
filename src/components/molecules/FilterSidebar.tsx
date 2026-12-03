@@ -1,10 +1,10 @@
 "use client";
 
+import { useArea } from "@/areas/context";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Filter, Gauge, FileImage, FileText } from "lucide-react";
-import { RINGS, SECTORS, TECHNOLOGIES } from "@/lib/radar-data";
 import { RadarLegend } from "@/components/organisms/RadarLegend";
 import type { ActiveFilters } from "@/types/radar";
 
@@ -27,12 +27,12 @@ export function FilterSidebar({
   onExportPDF,
   exporting,
 }: FilterSidebarProps) {
+  const { radar, texts } = useArea().content;
+  const { rings: RINGS, sectors: SECTORS, technologies: TECHNOLOGIES } = radar;
   return (
     <aside className="w-[220px] flex-shrink-0 border-r bg-card/50 p-3 space-y-4 overflow-y-auto">
       <div className="text-[10px] text-muted-foreground leading-relaxed italic">
-        Aplicación web interactiva de vigilancia científico-tecnológica para
-        el área de electrónica del Centro de Electricidad,
-        Electrónica y Telecomunicaciones (CEET) — SENA.
+        {texts.sidebarDescription}
       </div>
 
       <Separator />

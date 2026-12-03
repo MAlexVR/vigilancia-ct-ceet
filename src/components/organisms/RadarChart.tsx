@@ -1,18 +1,9 @@
 "use client";
 
 import React, { forwardRef, useState, useCallback, useRef, useEffect } from "react";
-import { useTranslations } from "next-intl";
 import { Technology } from "@/types/radar";
-import {
-  RINGS,
-  SECTORS,
-  SECTOR_ANGLE,
-  RADAR_LAYOUT,
-  polarToXY,
-  getTechPosition,
-} from "@/lib/radar-data";
-
-const { viewBoxWidth: SVG_W, viewBoxHeight: SVG_H, centerX: CX, centerY: CY } = RADAR_LAYOUT;
+import { polarToXY } from "@/lib/radar-data";
+import { useArea } from "@/areas/context";
 
 interface RadarChartProps {
   filteredTechs: Technology[];
@@ -37,7 +28,10 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
     },
     ref,
   ) {
-    const t = useTranslations("radar");
+    const { radar, texts } = useArea().content;
+    const { rings: RINGS, sectors: SECTORS, sectorAngle: SECTOR_ANGLE, getTechPosition } = radar;
+    const { viewBoxWidth: SVG_W, viewBoxHeight: SVG_H, centerX: CX, centerY: CY } = radar.layout;
+    const outerRadius = RINGS[RINGS.length - 1].radius;
     const [focusedIndex, setFocusedIndex] = useState<number>(-1);
     const dotRefs = useRef<(SVGGElement | null)[]>([]);
 
@@ -110,7 +104,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
           dotRefs.current[nextIndex]?.focus();
         }
       },
-      [sortedTechs, selectedTech, onSelect],
+      [sortedTechs, selectedTech, onSelect, SECTORS.length],
     );
 
     useEffect(() => {
@@ -140,7 +134,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
           fontWeight={700}
           letterSpacing="0.5"
         >
-          {t("title")}
+          {texts.radarTitle}
         </text>
 
         {/* Ring fills — outermost first */}
@@ -176,7 +170,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
 
         {/* Sector dividers — dashed gray */}
         {SECTORS.map((s) => {
-          const outer = polarToXY(CX, CY, RINGS[3].radius + 12, s.startAngle);
+          const outer = polarToXY(CX, CY, outerRadius + 12, s.startAngle);
           const segments: React.JSX.Element[] = [];
           const steps = 40;
           for (let i = 0; i < steps; i += 2) {
@@ -205,7 +199,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
         {/* Sector labels */}
         {SECTORS.map((s, si) => {
           const midAngle = s.startAngle + SECTOR_ANGLE / 2;
-          const labelR = RINGS[3].radius + 30;
+          const labelR = outerRadius + 30;
           const pos = polarToXY(CX, CY, labelR, midAngle);
 
           let textX = pos.x;
@@ -406,7 +400,7 @@ export const RadarChart = forwardRef<SVGSVGElement, RadarChartProps>(
           fontSize={12}
           fontWeight={500}
         >
-          {t("source")}
+          {texts.radarSource}
         </text>
       </svg>
     );
