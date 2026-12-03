@@ -146,7 +146,6 @@ describe("electricidad source parity", () => {
   it("uses the corrected horizon in titles without changing line horizons", () => {
     expect(electricidad.content.horizon).toBe("2026-2036");
     expect(electricidad.content.texts.radarTitle).toContain("2026-2036");
-    expect(electricidad.content.texts.headerSubtitle).toContain("2026-2036");
     expect(electricidad.content.radar.schema.title).toContain("2026-2036");
     expect(electricidad.content.radar.technologies.some((line) => line.horizon.includes("2025-2030"))).toBe(true);
   });

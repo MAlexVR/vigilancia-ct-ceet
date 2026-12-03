@@ -51,7 +51,7 @@ export const electricidad: ReadyArea = {
         "CEET",
         "GICS",
       ],
-      headerSubtitle: "Electricidad · Radar y Mapa de Trayectoria · SENA · 2026-2036",
+      headerSubtitle: "Radar y Mapa de Trayectoria · Electricidad · SENA",
       radarTitle: "Radar Tecnológico — Electricidad CEET 2026-2036",
       radarSource:
         "Fuente: Elaboración propia basada en ejercicio VCyT CEET-GICS (2026). Metodología tipo Gartner Technology Radar.",
