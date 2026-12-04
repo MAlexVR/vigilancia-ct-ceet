@@ -11,6 +11,23 @@ function readSource(area: string, file: string) {
   ), "utf8"));
 }
 
+// The only authorized differences from the sources: AI models and assistants are described as concepts.
+const CONCEPTS: [string, string][] = [
+  ["Large Language Models (LLMs) de propósito general (GPT-5, Claude 4, Gemini 2, Llama 4)", "Large Language Models (LLMs) de propósito general"],
+  ["Small Language Models (SLMs) para edge/on-device (Phi-3, Gemma, Mistral 7B)", "Small Language Models (SLMs) para edge/on-device"],
+  ["Domain-Specific Language Models (finanzas: BloombergGPT; salud: Med-PaLM 2; legal: Harvey)", "Domain-Specific Language Models (finanzas, salud, legal)"],
+  ["Modelos multimodales (texto–imagen–audio–video): Sora, Veo, GPT-4o", "Modelos multimodales (texto–imagen–audio–video)"],
+  ["Conversational Analytics / NL-to-SQL: Microsoft Copilot, Tableau AI, Gemini en Looker", "Conversational Analytics / NL-to-SQL: asistentes analíticos integrados en plataformas de BI"],
+  ["AI pair programming: GitHub Copilot, Cursor, Windsurf, Codeium", "AI pair programming: asistentes de programación con IA en el entorno de desarrollo"],
+  ["Agent-mode coding: GitHub Copilot Agent Mode (feb-2025), Devin (Cognition)", "Agent-mode coding: agentes de programación autónomos"],
+  ["Code LLMs especializados: Code Llama, DeepSeek-Coder, StarCoder", "Code LLMs especializados en generación de código"],
+  ["Claude 4 Opus alcanza ~72% (2025) vs. ~2% de GPT-4 (2023)", "los modelos líderes alcanzan ~72% (2025) vs. ~2% en 2023"],
+  ["(arXiv:2107.03374, base de Codex, 2500+ citas)", "(arXiv:2107.03374, 2500+ citas)"],
+  ["Stack: VS Code + Copilot, Cursor, revisión de PR asistida.", "Stack: editor de código con asistentes de IA y revisión de PR asistida."],
+  ["AI SecOps y agentes de ciberseguridad autónomos (Microsoft Security Copilot, CrowdStrike Charlotte AI)", "AI SecOps y agentes de ciberseguridad autónomos"],
+];
+const asConcepts = (text: string) => CONCEPTS.reduce((value, [from, to]) => value.replaceAll(from, to), text);
+
 describe.skipIf(!existsSync(sources))("Teleinformática source parity", () => {
   it("consolidates both radars without changing drivers, line content, phases or TRL", () => {
     const { schema, sectorAngle } = teleinformatica.content.radar;
@@ -48,9 +65,9 @@ describe.skipIf(!existsSync(sources))("Teleinformática source parity", () => {
         maturity: { scaleId: "trl", value: line.trl_valor },
         metadata: {
           trlRange: line.trl_rango,
-          sublines: line.sublineas.map((sub: { nombre: string }) => sub.nombre),
+          sublines: line.sublineas.map((sub: { nombre: string }) => asConcepts(sub.nombre)),
           sublineIds: sublineIds.map((id) => `S${code}${id.slice(-1)}`),
-          tendencias: line.tendencias_evidencia,
+          tendencias: asConcepts(line.tendencias_evidencia),
           ...(index < 25 ? {} : {
             originalCode: line.id,
             originalDriver: line.direccionador_id,
